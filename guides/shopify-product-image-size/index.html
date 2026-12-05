@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shopify Product Image Size and Fixing Uneven Aspect Ratios</title>
+<meta name="description" content="Shopify's image limits, the 2048 x 2048 square guideline, and how to fix product photos that show at different heights: theme setting, crop, or bulk resize.">
+<link rel="canonical" href="https://earntolink.com/guides/shopify-product-image-size/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="EarnToLink">
+<meta property="og:title" content="Shopify Product Image Size and Fixing Uneven Aspect Ratios">
+<meta property="og:description" content="Shopify's image limits, the 2048 x 2048 square guideline, and how to fix product photos that show at different heights: theme setting, crop, or bulk resize.">
+<meta property="og:url" content="https://earntolink.com/guides/shopify-product-image-size/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:image" content="https://earntolink.com/assets/img/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="EarnToLink 언투링크">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shopify Product Image Size and Fixing Uneven Aspect Ratios">
+<meta name="twitter:description" content="Shopify's image limits, the 2048 x 2048 square guideline, and how to fix product photos that show at different heights: theme setting, crop, or bulk resize.">
+<meta name="twitter:image" content="https://earntolink.com/assets/img/og-en.png">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0c0f" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="EarnToLink News" href="/en/feed.xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/assets/css/site.css?v=mx9ud2c7">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Shopify product image size, and how to fix uneven aspect ratios","description":"Shopify's image limits, the 2048 x 2048 square guideline, and how to fix product photos that show at different heights: theme setting, crop, or bulk resize.","url":"https://earntolink.com/guides/shopify-product-image-size/","mainEntityOfPage":"https://earntolink.com/guides/shopify-product-image-size/","inLanguage":"en","datePublished":"2026-11-29","dateModified":"2026-11-29","author":{"@id":"https://earntolink.com/#org"},"publisher":{"@id":"https://earntolink.com/#org"},"about":"shopify image aspect ratio inconsistent"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Make Shopify product images the same aspect ratio","description":"Check the theme image ratio setting first, then crop images in the media editor or pad them to one canvas.","totalTime":"PT20M","step":[{"@type":"HowToStep","position":1,"name":"Find the odd images","text":"Open a collection and note which product images are taller or wider than the rest.","url":"https://earntolink.com/guides/shopify-product-image-size/#fix"},{"@type":"HowToStep","position":2,"name":"Try the theme setting","text":"In the theme editor, open the collection template and set the product grid image ratio to Square or Portrait if your theme has it.","url":"https://earntolink.com/guides/shopify-product-image-size/#fix"},{"@type":"HowToStep","position":3,"name":"Crop a few images","text":"In the product, click the image, choose Crop and transform, pick Square, frame the product and click Apply, then Save.","url":"https://earntolink.com/guides/shopify-product-image-size/#fix"},{"@type":"HowToStep","position":4,"name":"Pad instead of crop","text":"For products that must not be cut off, place each photo on a square or 4:5 canvas with a plain background before uploading.","url":"https://earntolink.com/guides/shopify-product-image-size/#fix"},{"@type":"HowToStep","position":5,"name":"Re-upload in bulk","text":"Replace the images and keep the originals so you can go back.","url":"https://earntolink.com/guides/shopify-product-image-size/#fix"},{"@type":"HowToStep","position":6,"name":"Check on a phone","text":"Reload the collection on a phone and check the grid lines up.","url":"https://earntolink.com/guides/shopify-product-image-size/#fix"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What size should Shopify product images be?","acceptedAnswer":{"@type":"Answer","text":"Shopify accepts up to 5000 x 5000 px (25 megapixels) and files under 20 MB, and says 2048 x 2048 px usually displays best for square images."}},{"@type":"Question","name":"Why are my Shopify product images different sizes?","acceptedAnswer":{"@type":"Answer","text":"They have different aspect ratios. The grid shows each image at its own shape unless the theme forces one ratio. Bring all main images to one ratio, or use the theme image ratio setting."}},{"@type":"Question","name":"Should Shopify product images be square?","acceptedAnswer":{"@type":"Answer","text":"Square is the common choice and suits most themes. Clothing stores often use portrait 4:5 to show more of the garment. Pick one and use it for every main image."}},{"@type":"Question","name":"Does Shopify resize images automatically?","acceptedAnswer":{"@type":"Answer","text":"Shopify creates smaller copies for different parts of your theme, but it does not change the aspect ratio of the image you upload."}},{"@type":"Question","name":"Can I undo a crop in Shopify?","acceptedAnswer":{"@type":"Answer","text":"Yes. Images edited in the Shopify media editor have a Revert to original option, even after saving."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://earntolink.com/en/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://earntolink.com/guides/"},{"@type":"ListItem","position":3,"name":"Product image size","item":"https://earntolink.com/guides/shopify-product-image-size/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="/en/" aria-label="EarnToLink home"><svg class="logo-mark" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="currentColor"/><g fill="none" stroke="var(--logo-ink,#fff)" stroke-width="2.6" stroke-linecap="round"><path d="M13.6 18.4a4.2 4.2 0 0 1 0-5.9l2.6-2.6a4.2 4.2 0 0 1 5.9 5.9l-1.3 1.3"/><path d="M18.4 13.6a4.2 4.2 0 0 1 0 5.9l-2.6 2.6a4.2 4.2 0 0 1-5.9-5.9l1.3-1.3"/></g></svg><span>EarnToLink</span><small>언투링크</small></a>
+    <nav class="nav" id="nav" aria-label="Main"><a href="/en/services/">Services</a><a href="/en/about/">About</a><a href="/en/principles/">How we work</a><a href="/en/news/">News</a><a href="/en/contact/">Contact</a></nav>
+    <div class="hdr-tools">
+      <details class="lsw"><summary class="lang" aria-label="Language"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></svg><span>English</span></summary><div class="lsw-menu"><a href="/" hreflang="ko" lang="ko">한국어</a><a href="/en/" hreflang="en" lang="en" aria-current="true">English</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/zh-cn/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/zh-tw/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/pt/" hreflang="pt" lang="pt">Português</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/th/" hreflang="th" lang="th">ไทย</a><a href="/ru/" hreflang="ru" lang="ru">Русский</a></div></details>
+      <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false"><span class="sr">Menu</span><svg class="ic ic-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ic ic-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="phead"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/en/">Home</a><span aria-hidden="true">/</span><a href="/guides/">Guides</a><span aria-hidden="true">/</span><span aria-current="page">Product image size</span></nav>
+<h1 class="h-1" style="margin-top:28px">Shopify product image size, and how to fix uneven aspect ratios</h1><p class="lead">Most "my product images are different sizes" problems are about aspect ratio, not pixels. This guide gives the numbers Shopify publishes, then three ways to make a collection grid line up.</p><p class="muted small" style="margin-top:14px">Updated <time datetime="2026-11-29">November 29, 2026</time>. Shopify admin steps checked against the Shopify Help Center on that date. Written by EarnToLink, the developer of Fitframe.</p></div></section>
+<div class="wrap doc"><nav class="toc" aria-label="On this page"><a href="#quick-steps">Quick steps</a><a href="#numbers">The numbers Shopify publishes</a><a href="#ratio">Why images show at different heights</a><a href="#fix">Three ways to fix it</a><a href="#app">Fixing a whole catalog with an app</a><a href="#tips">Photo tips that save rework</a><a href="#faq">FAQ</a><a href="#related">Related</a></nav><article class="prose">
+<h2 id="quick-steps">Quick steps: Make Shopify product images the same aspect ratio</h2>
+<ol><li><strong>Find the odd images.</strong> Open a collection and note which product images are taller or wider than the rest.</li><li><strong>Try the theme setting.</strong> In the theme editor, open the collection template and set the product grid image ratio to Square or Portrait if your theme has it.</li><li><strong>Crop a few images.</strong> In the product, click the image, choose Crop and transform, pick Square, frame the product and click Apply, then Save.</li><li><strong>Pad instead of crop.</strong> For products that must not be cut off, place each photo on a square or 4:5 canvas with a plain background before uploading.</li><li><strong>Re-upload in bulk.</strong> Replace the images and keep the originals so you can go back.</li><li><strong>Check on a phone.</strong> Reload the collection on a phone and check the grid lines up.</li></ol>
+<p>Details, limits and other methods follow below.</p>
+<h2 id="numbers">The numbers Shopify publishes</h2>
+<p>From the Shopify Help Center article on product media types, checked 29 Nov 2026:</p>
+<div class="table-scroll"><table><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody>
+<tr><td>Maximum size</td><td>5000 x 5000 px or 25 megapixels</td></tr>
+<tr><td>Maximum file size</td><td>Under 20 MB</td></tr>
+<tr><td>Recommended for square images</td><td>2048 x 2048 px "usually displays best"</td></tr>
+<tr><td>Accepted formats</td><td>PNG, JPEG (best for most), also TIFF, BMP, GIF, SVG, HEIC, WebP</td></tr>
+</tbody></table></div>
+<p>Shopify makes smaller copies of each image for different parts of the theme and serves a modern format when the browser supports it, so you do not need to upload separate thumbnails. Upload one good large image per view.</p>
+<h2 id="ratio">Why images show at different heights</h2>
+<p>Aspect ratio is width divided by height. A 2000 x 2000 photo is 1:1, a 1600 x 2000 photo is 4:5. When a collection grid shows each image at its own shape, a mix of square, portrait and landscape photos gives a ragged grid, even if every file is "high resolution".</p>
+<p>Shopify's media editor article says the same: images of one type need the same aspect ratio to display at the same size side by side. So the fix is to pick one ratio for all product images, usually square (1:1) or portrait (4:5 for clothing), and bring every main image to it.</p>
+<h2 id="fix">Three ways to fix it</h2>
+<h3>1. Let the theme crop to one shape</h3>
+<p>Many themes can force one shape in the grid. In Dawn, the product grid section on the collection template has an <strong>Image ratio</strong> setting with <em>Adapt to image</em>, <em>Portrait</em> and <em>Square</em>; other themes name it differently. Go to <strong>Online Store</strong> &gt; <strong>Themes</strong> &gt; <strong>Customize</strong>, open a collection, click the product grid and look for it. Featured collection sections often have their own copy of the setting.</p>
+<p>This is instant and free, but the theme crops: a tall bottle in a square frame may lose its cap. Check every product after changing it.</p>
+<h3>2. Crop in the Shopify media editor</h3>
+<ol>
+<li>Open the product and click the image thumbnail to open the editor.</li>
+<li>Click <strong>Crop and transform</strong>, then <strong>Square</strong> (or <strong>Freeform</strong> for another ratio).</li>
+<li>Frame the product and click <strong>Apply</strong>, then <strong>Save</strong>.</li>
+</ol>
+<p>Shopify keeps the original: the editor has <strong>Revert to original</strong>. It works one image at a time, so it suits a handful of fixes, not a catalog.</p>
+<h3>3. Pad every image onto one canvas</h3>
+<p>Instead of cutting the product, place it on a square or 4:5 canvas with a white or matching background, centred, with the same margin. Nothing is cut off and the grid lines up. Do this before uploading with our free <a href="https://tools.earntolink.com/square-image-resizer/">square image resizer</a> (runs in the browser, nothing is uploaded), in a photo editor, or with an app that processes images already in Shopify.</p>
+<h2 id="app">Fixing a whole catalog with an app</h2>
+<p>Downloading, padding and re-uploading hundreds of images by hand is slow and easy to get wrong. Image resizer apps work on images already in your store: they pick products by filter, pad or crop to a ratio, and keep the originals. When comparing them, check how many images the free plan covers, whether originals can be restored, and whether new uploads can be processed automatically.</p>
+<p>We make <a href="/shopify-apps/fitframe/">Fitframe</a>. As of 29 Nov 2026 its free plan includes 400 images a month, eight ratios or an exact size, filters by vendor, type and status, a ratio audit and restore originals. The paid plan adds unlimited images, automatic resizing of new uploads, trimming to a set margin and one solid backdrop colour for every photo. <a href="https://apps.shopify.com/search?q=image%20resizer" rel="noopener">Other image resizer apps</a> are listed in the App Store.</p>
+<h2 id="tips">Photo tips that save rework</h2>
+<ul>
+<li>Shoot with space around the product. You can always crop in, never out.</li>
+<li>Use the same camera distance and background for a product line, so items look the same size relative to each other.</li>
+<li>Keep the main image clean. Badges and text belong in a later image, and marketplaces often reject them.</li>
+<li>Compress before uploading if files are several MB. Our <a href="https://tools.earntolink.com/image-compression-preview/">image compression preview</a> shows the quality at each setting.</li>
+<li>Write alt text while you are at it. See <a href="/guides/shopify-bulk-alt-text/">how to add alt text in bulk</a>.</li>
+</ul>
+<h2 id="faq">FAQ</h2>
+<h3>What size should Shopify product images be?</h3><p>Shopify accepts up to 5000 x 5000 px (25 megapixels) and files under 20 MB, and says 2048 x 2048 px usually displays best for square images.</p>
+<h3>Why are my Shopify product images different sizes?</h3><p>They have different aspect ratios. The grid shows each image at its own shape unless the theme forces one ratio. Bring all main images to one ratio, or use the theme image ratio setting.</p>
+<h3>Should Shopify product images be square?</h3><p>Square is the common choice and suits most themes. Clothing stores often use portrait 4:5 to show more of the garment. Pick one and use it for every main image.</p>
+<h3>Does Shopify resize images automatically?</h3><p>Shopify creates smaller copies for different parts of your theme, but it does not change the aspect ratio of the image you upload.</p>
+<h3>Can I undo a crop in Shopify?</h3><p>Yes. Images edited in the Shopify media editor have a Revert to original option, even after saving.</p>
+<h2 id="related">Related</h2>
+<ul><li><a href="https://tools.earntolink.com/square-image-resizer/">Square image resizer</a> (free, runs in your browser)</li><li><a href="https://tools.earntolink.com/image-compression-preview/">Image compression preview</a> (free, runs in your browser)</li><li><a href="/shopify-apps/fitframe/">Fitframe: Bulk Image Resizer</a>, our app (<a href="https://apps.shopify.com/fitframe-photo-resizer?utm_source=earntolink&utm_medium=referral&utm_campaign=guide-shopify-product-image-size" rel="noopener">Shopify App Store listing</a>)</li><li><a href="/guides/shopify-bulk-alt-text/">How to add alt text to Shopify product images in bulk</a></li><li><a href="/guides/shopify-watermark-product-images/">How to add a watermark to Shopify product images</a></li><li><a href="/guides/">All Shopify how-to guides</a></li></ul>
+<p class="meta" style="margin-top:28px">Disclosure: EarnToLink makes Fitframe and earns money from its paid plan. It is listed above as one option next to the built-in method and other apps. Shopify is a trademark of Shopify Inc.; EarnToLink is an independent developer and not affiliated with Shopify. Corrections: <a href="mailto:hello@earntolink.com">hello@earntolink.com</a>.</p>
+</article></div>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-top">
+      <div>
+        <a class="brand" href="/en/"><svg class="logo-mark" width="26" height="26" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="currentColor"/><g fill="none" stroke="var(--logo-ink,#fff)" stroke-width="2.6" stroke-linecap="round"><path d="M13.6 18.4a4.2 4.2 0 0 1 0-5.9l2.6-2.6a4.2 4.2 0 0 1 5.9 5.9l-1.3 1.3"/><path d="M18.4 13.6a4.2 4.2 0 0 1 0 5.9l-2.6 2.6a4.2 4.2 0 0 1-5.9-5.9l1.3-1.3"/></g></svg><span>EarnToLink</span><small>언투링크</small></a>
+        <p class="tag">Ad revenue consulting for websites, apps and commerce</p>
+      </div>
+      <div><h2>Services</h2><ul><li><a href="/en/services/strategy/">Ad revenue assessment and strategy</a></li><li><a href="/en/services/web/">Website and media monetization</a></li><li><a href="/en/services/app/">App monetization</a></li><li><a href="/en/services/retail/">Retail media and ad platform development</a></li><li><a href="/en/services/policy/">Ad policy and privacy compliance</a></li><li><a href="/en/services/ops/">Ad operations and reporting advisory</a></li></ul></div>
+      <div><h2>Products</h2><ul><li><a href="/en/products/#mobile">Mobile apps</a></li><li><a href="/en/products/#desktop">Desktop apps</a></li><li><a href="/shopify-apps/" lang="en">Shopify apps</a></li></ul>
+        <h2 style="margin-top:22px">Company</h2><ul>
+        <li><a href="/en/about/">About</a></li>
+        <li><a href="/en/principles/">How we work</a></li>
+        <li><a href="/en/news/">News</a></li>
+        <li><a href="/en/contact/">Contact</a></li></ul></div>
+      <div><h2>Policies</h2><ul>
+        <li><a href="/en/privacy/">Privacy Policy</a></li>
+        <li><a href="/en/terms/">Terms</a></li>
+        <li><a href="/en/feed.xml">RSS</a></li></ul></div>
+    </div>
+    <div class="biz">
+      <span><b>Business name</b>EarnToLink (언투링크)</span>
+      <span><b>Representative</b>Juhwan Ma</span>
+      <span><b>Business registration no.</b>310-59-00749</span>
+      <span><b>Tax type</b>General taxpayer (Korea)</span>
+      <span><b>Business</b>Application software development and supply (primary), E-commerce retail, E-commerce retail brokerage</span>
+      <span><b>Email</b><a href="mailto:hello@earntolink.com">hello@earntolink.com</a></span>
+    </div>
+    <nav class="ftr-langs" aria-label="Language"><a href="/" hreflang="ko" lang="ko">한국어</a><a href="/en/" hreflang="en" lang="en" aria-current="true">English</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/zh-cn/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/zh-tw/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/pt/" hreflang="pt" lang="pt">Português</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/th/" hreflang="th" lang="th">ไทย</a><a href="/ru/" hreflang="ru" lang="ru">Русский</a></nav>
+    <div class="copy"><span>© 2026 EarnToLink. All rights reserved.</span><span>This page is a translation. If it differs from the Korean original, the Korean original prevails.</span></div>
+  </div>
+</footer>
+<script src="/assets/js/site.js?v=mx9ud2c7" defer></script>
+</body>
+</html>

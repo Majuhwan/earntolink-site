@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shopify Recent Sales Popup: Real Orders Only, Set Up Right</title>
+<meta name="description" content="How recent sales popups work on Shopify, why they should come from real orders, which settings matter (delay, frequency, privacy), and free alternatives.">
+<link rel="canonical" href="https://earntolink.com/guides/shopify-recent-sales-popup/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="EarnToLink">
+<meta property="og:title" content="Shopify Recent Sales Popup: Real Orders Only, Set Up Right">
+<meta property="og:description" content="How recent sales popups work on Shopify, why they should come from real orders, which settings matter (delay, frequency, privacy), and free alternatives.">
+<meta property="og:url" content="https://earntolink.com/guides/shopify-recent-sales-popup/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:image" content="https://earntolink.com/assets/img/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="EarnToLink 언투링크">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shopify Recent Sales Popup: Real Orders Only, Set Up Right">
+<meta name="twitter:description" content="How recent sales popups work on Shopify, why they should come from real orders, which settings matter (delay, frequency, privacy), and free alternatives.">
+<meta name="twitter:image" content="https://earntolink.com/assets/img/og-en.png">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0c0f" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="EarnToLink News" href="/en/feed.xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/assets/css/site.css?v=mx9ud2c7">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to add a recent sales popup to Shopify, using real orders","description":"How recent sales popups work on Shopify, why they should come from real orders, which settings matter (delay, frequency, privacy), and free alternatives.","url":"https://earntolink.com/guides/shopify-recent-sales-popup/","mainEntityOfPage":"https://earntolink.com/guides/shopify-recent-sales-popup/","inLanguage":"en","datePublished":"2026-11-29","dateModified":"2026-11-29","author":{"@id":"https://earntolink.com/#org"},"publisher":{"@id":"https://earntolink.com/#org"},"about":"shopify recent sales notification"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Set up a recent sales popup on Shopify from real orders","description":"Install a popup app that reads real orders, choose what to show, and add its app embed in the theme editor.","totalTime":"PT15M","step":[{"@type":"HowToStep","position":1,"name":"Pick an app that reads orders","text":"Choose a popup app that builds notifications from your real orders and does not invent them.","url":"https://earntolink.com/guides/shopify-recent-sales-popup/#setup"},{"@type":"HowToStep","position":2,"name":"Choose what to show","text":"Show the product, a rough time and a city or country. Leave out customer names.","url":"https://earntolink.com/guides/shopify-recent-sales-popup/#setup"},{"@type":"HowToStep","position":3,"name":"Set delay and frequency","text":"Wait several seconds before the first popup and space them out so they do not interrupt reading.","url":"https://earntolink.com/guides/shopify-recent-sales-popup/#setup"},{"@type":"HowToStep","position":4,"name":"Place it on mobile","text":"Pick a position that does not cover the add to cart button or the chat widget.","url":"https://earntolink.com/guides/shopify-recent-sales-popup/#setup"},{"@type":"HowToStep","position":5,"name":"Turn on the app embed","text":"In Online Store > Themes > Customize, open App embeds and switch on the app.","url":"https://earntolink.com/guides/shopify-recent-sales-popup/#setup"},{"@type":"HowToStep","position":6,"name":"Check with a real order","text":"Place a test order and confirm the popup reflects it.","url":"https://earntolink.com/guides/shopify-recent-sales-popup/#setup"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Shopify have a recent sales popup?","acceptedAnswer":{"@type":"Answer","text":"No. It needs an app, which usually loads through an app embed in the theme editor."}},{"@type":"Question","name":"Are fake sales popups allowed?","acceptedAnswer":{"@type":"Answer","text":"Showing orders that did not happen misleads shoppers, and consumer protection rules in many countries cover deceptive claims like this. Use real orders only."}},{"@type":"Question","name":"Should the popup show customer names?","acceptedAnswer":{"@type":"Answer","text":"It does not need to. Product, time and city or country give the same signal without personal names."}},{"@type":"Question","name":"Will a popup slow my store?","acceptedAnswer":{"@type":"Answer","text":"Any extra script adds some load. Check page speed before and after installing, and pick an app that loads after the main content."}},{"@type":"Question","name":"How do I remove a popup app completely?","acceptedAnswer":{"@type":"Answer","text":"Turn off its app embed, uninstall the app, and check the theme code for leftover snippets if the app added any."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://earntolink.com/en/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://earntolink.com/guides/"},{"@type":"ListItem","position":3,"name":"Recent sales popup","item":"https://earntolink.com/guides/shopify-recent-sales-popup/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="/en/" aria-label="EarnToLink home"><svg class="logo-mark" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="currentColor"/><g fill="none" stroke="var(--logo-ink,#fff)" stroke-width="2.6" stroke-linecap="round"><path d="M13.6 18.4a4.2 4.2 0 0 1 0-5.9l2.6-2.6a4.2 4.2 0 0 1 5.9 5.9l-1.3 1.3"/><path d="M18.4 13.6a4.2 4.2 0 0 1 0 5.9l-2.6 2.6a4.2 4.2 0 0 1-5.9-5.9l1.3-1.3"/></g></svg><span>EarnToLink</span><small>언투링크</small></a>
+    <nav class="nav" id="nav" aria-label="Main"><a href="/en/services/">Services</a><a href="/en/about/">About</a><a href="/en/principles/">How we work</a><a href="/en/news/">News</a><a href="/en/contact/">Contact</a></nav>
+    <div class="hdr-tools">
+      <details class="lsw"><summary class="lang" aria-label="Language"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></svg><span>English</span></summary><div class="lsw-menu"><a href="/" hreflang="ko" lang="ko">한국어</a><a href="/en/" hreflang="en" lang="en" aria-current="true">English</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/zh-cn/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/zh-tw/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/pt/" hreflang="pt" lang="pt">Português</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/th/" hreflang="th" lang="th">ไทย</a><a href="/ru/" hreflang="ru" lang="ru">Русский</a></div></details>
+      <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false"><span class="sr">Menu</span><svg class="ic ic-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ic ic-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="phead"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/en/">Home</a><span aria-hidden="true">/</span><a href="/guides/">Guides</a><span aria-hidden="true">/</span><span aria-current="page">Recent sales popup</span></nav>
+<h1 class="h-1" style="margin-top:28px">How to add a recent sales popup to Shopify, using real orders</h1><p class="lead">A recent sales popup shows a small "someone in Lyon bought this 12 minutes ago" note. Shopify has no built-in version, so it needs an app. This guide covers the honest way to run one, the settings that matter, and free alternatives.</p><p class="muted small" style="margin-top:14px">Updated <time datetime="2026-11-29">November 29, 2026</time>. Shopify admin steps checked against the Shopify Help Center on that date. Written by EarnToLink, the developer of Realsold.</p></div></section>
+<div class="wrap doc"><nav class="toc" aria-label="On this page"><a href="#quick-steps">Quick steps</a><a href="#what">What a sales popup does, and what it should not do</a><a href="#before">Do you need one?</a><a href="#setup">Setting one up</a><a href="#app">Choosing an app</a><a href="#measure">Measuring whether it helps</a><a href="#troubleshooting">Troubleshooting</a><a href="#faq">FAQ</a><a href="#related">Related</a></nav><article class="prose">
+<h2 id="quick-steps">Quick steps: Set up a recent sales popup on Shopify from real orders</h2>
+<ol><li><strong>Pick an app that reads orders.</strong> Choose a popup app that builds notifications from your real orders and does not invent them.</li><li><strong>Choose what to show.</strong> Show the product, a rough time and a city or country. Leave out customer names.</li><li><strong>Set delay and frequency.</strong> Wait several seconds before the first popup and space them out so they do not interrupt reading.</li><li><strong>Place it on mobile.</strong> Pick a position that does not cover the add to cart button or the chat widget.</li><li><strong>Turn on the app embed.</strong> In Online Store &gt; Themes &gt; Customize, open App embeds and switch on the app.</li><li><strong>Check with a real order.</strong> Place a test order and confirm the popup reflects it.</li></ol>
+<p>Details, limits and other methods follow below.</p>
+<h2 id="what">What a sales popup does, and what it should not do</h2>
+<p>The popup reads recent orders and shows them one at a time: a product image, its name, a city or country and how long ago. The idea is the same as a busy shop floor: other people buy here.</p>
+<p>It only works if it is true. Some apps let you show made-up orders or loop old ones as if they were new. That misleads shoppers, and rules against deceptive marketing in many countries cover it. Look for an app that only uses real orders and lets you limit how old an order can be.</p>
+<h2 id="before">Do you need one?</h2>
+<p>A popup needs enough orders to show. A store with two orders a week will either show the same two orders over and over or show nothing for days. Popups also compete with chat buttons, cookie banners and email signup forms for the same corner of a phone screen.</p>
+<p>Free alternatives that also use real data:</p>
+<ul>
+<li>Product reviews from real buyers, shown on the product page.</li>
+<li>A low stock message. Dawn and many free themes have an <em>Inventory status</em> block on the product page that can show a low stock note below a threshold you set.</li>
+<li>A real sale deadline. If a sale ends on a date, a countdown that matches that date is honest. Our <a href="https://tools.earntolink.com/countdown-timer-generator/">countdown timer generator</a> makes one that ends at the same moment for everyone.</li>
+</ul>
+<h2 id="setup">Setting one up</h2>
+<ol>
+<li>Install the app from the Shopify App Store and approve its access to orders and products. A popup app needs order access to show real orders; be wary of one that does not.</li>
+<li>Choose the fields. Product, approximate time and city or country are enough. Customer first names add little and raise privacy questions in some regions.</li>
+<li>Set timing: a first delay of several seconds, a gap between popups, and a maximum per visit. One every few seconds is distracting.</li>
+<li>Exclude what should not be shown: gift cards, samples, a donation product, wholesale orders.</li>
+<li>Pick positions for desktop and phone separately. On phones, check it does not cover the add to cart button.</li>
+<li>Go to <strong>Online Store</strong> &gt; <strong>Themes</strong> &gt; <strong>Customize</strong>, click <strong>App embeds</strong> and switch the app on, then save. Most popup apps load through an app embed.</li>
+<li>Place a test order and watch the popup appear.</li>
+</ol>
+<h2 id="app">Choosing an app</h2>
+<p>Popup apps differ in where the data comes from (real orders only, or anything), what they show, how much they slow the page, and what they report. Ask: can it invent or recycle orders, and can I switch that off? Can I hide products? Does it show stats so I can tell whether it helps?</p>
+<p>We make <a href="/shopify-apps/realsold/">Realsold</a>, which builds popups only from real orders. As of 30 Nov 2026 its free plan includes timing, colours and phone position, low-stock and bought-recently popups, a "sold in the last 24 hours" block, hiding products, choosing pages and devices, 3 sale countdown timers, country rules, one A/B test at a time against no popup and 30 days of stats. The paid plan adds targeting by UTM or new and returning visitors, text per language, the results of earlier A/B tests and popups and timers only on chosen days and hours. <a href="https://apps.shopify.com/search?q=sales%20popup" rel="noopener">Other sales popup apps</a> have many more reviews; check whether they allow fake orders before you choose.</p>
+<h2 id="measure">Measuring whether it helps</h2>
+<p>Do not assume a popup raises sales. Compare conversion rate for two or three weeks with it on and off, at similar traffic, or use an app that splits visitors. If the numbers do not move, remove it: one less script makes the page lighter.</p>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<ul>
+<li><strong>The popup does not appear.</strong> Check that the app embed is switched on in the theme you are viewing, that the page type is included in the app settings, and that there are recent orders inside the time window the app uses.</li>
+<li><strong>It shows the same order again and again.</strong> Your order volume is lower than the popup frequency. Space popups further apart, widen the time window honestly ("in the last 7 days"), or switch the popup off until you have more orders.</li>
+<li><strong>It covers buttons on phones.</strong> Move it to the top, shrink it, or turn it off on mobile. A popup that blocks add to cart costs more sales than it brings.</li>
+<li><strong>Test orders show up.</strong> Exclude test orders and staff orders in the app, or archive them before switching the popup on.</li>
+</ul>
+<h2 id="faq">FAQ</h2>
+<h3>Does Shopify have a recent sales popup?</h3><p>No. It needs an app, which usually loads through an app embed in the theme editor.</p>
+<h3>Are fake sales popups allowed?</h3><p>Showing orders that did not happen misleads shoppers, and consumer protection rules in many countries cover deceptive claims like this. Use real orders only.</p>
+<h3>Should the popup show customer names?</h3><p>It does not need to. Product, time and city or country give the same signal without personal names.</p>
+<h3>Will a popup slow my store?</h3><p>Any extra script adds some load. Check page speed before and after installing, and pick an app that loads after the main content.</p>
+<h3>How do I remove a popup app completely?</h3><p>Turn off its app embed, uninstall the app, and check the theme code for leftover snippets if the app added any.</p>
+<h2 id="related">Related</h2>
+<ul><li><a href="https://tools.earntolink.com/countdown-timer-generator/">Countdown timer generator</a> (free, runs in your browser)</li><li><a href="/shopify-apps/realsold/">Realsold: Sales Popup</a>, our app (<a href="https://apps.shopify.com/realsold-sales-popup?utm_source=earntolink&utm_medium=referral&utm_campaign=guide-shopify-recent-sales-popup" rel="noopener">Shopify App Store listing</a>)</li><li><a href="/guides/shopify-tiered-pricing/">How to set up buy more, save more pricing on Shopify</a></li><li><a href="/guides/shopify-qr-code-utm/">How to track Shopify QR code scans with UTM parameters</a></li><li><a href="/guides/">All Shopify how-to guides</a></li></ul>
+<p class="meta" style="margin-top:28px">Disclosure: EarnToLink makes Realsold and earns money from its paid plan. It is listed above as one option next to the built-in method and other apps. Shopify is a trademark of Shopify Inc.; EarnToLink is an independent developer and not affiliated with Shopify. Corrections: <a href="mailto:hello@earntolink.com">hello@earntolink.com</a>.</p>
+</article></div>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-top">
+      <div>
+        <a class="brand" href="/en/"><svg class="logo-mark" width="26" height="26" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="currentColor"/><g fill="none" stroke="var(--logo-ink,#fff)" stroke-width="2.6" stroke-linecap="round"><path d="M13.6 18.4a4.2 4.2 0 0 1 0-5.9l2.6-2.6a4.2 4.2 0 0 1 5.9 5.9l-1.3 1.3"/><path d="M18.4 13.6a4.2 4.2 0 0 1 0 5.9l-2.6 2.6a4.2 4.2 0 0 1-5.9-5.9l1.3-1.3"/></g></svg><span>EarnToLink</span><small>언투링크</small></a>
+        <p class="tag">Ad revenue consulting for websites, apps and commerce</p>
+      </div>
+      <div><h2>Services</h2><ul><li><a href="/en/services/strategy/">Ad revenue assessment and strategy</a></li><li><a href="/en/services/web/">Website and media monetization</a></li><li><a href="/en/services/app/">App monetization</a></li><li><a href="/en/services/retail/">Retail media and ad platform development</a></li><li><a href="/en/services/policy/">Ad policy and privacy compliance</a></li><li><a href="/en/services/ops/">Ad operations and reporting advisory</a></li></ul></div>
+      <div><h2>Products</h2><ul><li><a href="/en/products/#mobile">Mobile apps</a></li><li><a href="/en/products/#desktop">Desktop apps</a></li><li><a href="/shopify-apps/" lang="en">Shopify apps</a></li></ul>
+        <h2 style="margin-top:22px">Company</h2><ul>
+        <li><a href="/en/about/">About</a></li>
+        <li><a href="/en/principles/">How we work</a></li>
+        <li><a href="/en/news/">News</a></li>
+        <li><a href="/en/contact/">Contact</a></li></ul></div>
+      <div><h2>Policies</h2><ul>
+        <li><a href="/en/privacy/">Privacy Policy</a></li>
+        <li><a href="/en/terms/">Terms</a></li>
+        <li><a href="/en/feed.xml">RSS</a></li></ul></div>
+    </div>
+    <div class="biz">
+      <span><b>Business name</b>EarnToLink (언투링크)</span>
+      <span><b>Representative</b>Juhwan Ma</span>
+      <span><b>Business registration no.</b>310-59-00749</span>
+      <span><b>Tax type</b>General taxpayer (Korea)</span>
+      <span><b>Business</b>Application software development and supply (primary), E-commerce retail, E-commerce retail brokerage</span>
+      <span><b>Email</b><a href="mailto:hello@earntolink.com">hello@earntolink.com</a></span>
+    </div>
+    <nav class="ftr-langs" aria-label="Language"><a href="/" hreflang="ko" lang="ko">한국어</a><a href="/en/" hreflang="en" lang="en" aria-current="true">English</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/zh-cn/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/zh-tw/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/pt/" hreflang="pt" lang="pt">Português</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/th/" hreflang="th" lang="th">ไทย</a><a href="/ru/" hreflang="ru" lang="ru">Русский</a></nav>
+    <div class="copy"><span>© 2026 EarnToLink. All rights reserved.</span><span>This page is a translation. If it differs from the Korean original, the Korean original prevails.</span></div>
+  </div>
+</footer>
+<script src="/assets/js/site.js?v=mx9ud2c7" defer></script>
+</body>
+</html>
