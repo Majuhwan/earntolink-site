@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Block Countries on Shopify: Checkout vs Storefront</title>
+<meta name="description" content="Stop orders from a country with Markets and shipping zones, or block visitors from viewing the store with an app. Includes the Googlebot warning.">
+<link rel="canonical" href="https://earntolink.com/guides/shopify-block-countries/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="EarnToLink">
+<meta property="og:title" content="How to Block Countries on Shopify: Checkout vs Storefront">
+<meta property="og:description" content="Stop orders from a country with Markets and shipping zones, or block visitors from viewing the store with an app. Includes the Googlebot warning.">
+<meta property="og:url" content="https://earntolink.com/guides/shopify-block-countries/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:image" content="https://earntolink.com/assets/img/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="EarnToLink 언투링크">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Block Countries on Shopify: Checkout vs Storefront">
+<meta name="twitter:description" content="Stop orders from a country with Markets and shipping zones, or block visitors from viewing the store with an app. Includes the Googlebot warning.">
+<meta name="twitter:image" content="https://earntolink.com/assets/img/og-en.png">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0c0f" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="EarnToLink News" href="/en/feed.xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/assets/css/site.css?v=mxczljvs">
+<script>(function(){var T='G-VS8H2JF9YM',M={"barcode-price-labels":"labelry","priceshift-bulk-price-edit":"priceshift","kindcart-donations-round-up":"kindcart","rowsmith-bulk-editor":"rowsmith","bulkbreak-tiered-discounts":"bulkbreak","stock-scan-inventory-count":"scanwise","qrafty-product-qr-codes":"qrafty","size-charts-fit-guide":"tailorly","gift-wrap-gift-message":"wrapsy","huelink-color-swatches":"huelink","lookframe-lookbook-gallery":"lookframe","slimpix-image-optimizer":"slimpix","fitframe-photo-resizer":"fitframe","stampix-image-watermark":"stampix","borderly-country-blocker":"borderly","realsold-sales-popup":"realsold"},E='https://www.google-analytics.com/g/collect';
+document.cookie.split(';').forEach(function(c){var k=c.split('=')[0].trim();if(k.indexOf('_ga')===0)['','.earntolink.com'].forEach(function(d){document.cookie=k+'=; Max-Age=0; path=/'+(d?'; domain='+d:'')})});
+var now=Math.floor(Date.now()/1000),cid=Math.floor(Math.random()*2147483647)+'.'+now,n=0,t0=Date.now(),dbg=location.search.indexOf('debug_mode=1')>-1;
+function kind(p){return p==='/shopify-apps/'?'app_list':p.indexOf('/shopify-apps/')===0?'app':p.indexOf('/guides/')===0?'guide':'other'}
+function send(en,ep){n++;var q=new URLSearchParams({v:'2',tid:T,cid:cid,sid:String(now),sct:'1',seg:n>1?'1':'0',_p:String(Math.floor(Math.random()*1e9)),dl:location.href,dt:document.title,ul:(navigator.language||'').toLowerCase(),sr:screen.width+'x'+screen.height,npa:'1',en:en,_s:String(n)});
+if(n===1){q.set('_ss','1');q.set('_fv','1');q.set('_nsi','1');if(document.referrer)q.set('dr',document.referrer)}else q.set('_et',String(Date.now()-t0));
+if(dbg)q.set('_dbg','1');for(var k in ep)q.set('ep.'+k,ep[k]);var u=E+'?'+q.toString();
+try{if(navigator.sendBeacon&&navigator.sendBeacon(u))return}catch(x){}try{fetch(u,{method:'POST',keepalive:true,mode:'no-cors',credentials:'omit'})}catch(x){}}
+send('page_view',{});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="apps.shopify.com"]');if(!a)return;var u;try{u=new URL(a.href)}catch(x){return}if(u.hostname!=='apps.shopify.com')return;var h=u.pathname.split('/')[1]||'',p=location.pathname;
+send('app_store_click',{app_slug:M[h]||(h==='search'?'(search)':h),app_handle:h,page_path:p,page_type:kind(p),link_url:u.origin+u.pathname})},true)})();</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to block countries on Shopify (checkout or the whole store)","description":"Stop orders from a country with Markets and shipping zones, or block visitors from viewing the store with an app. Includes the Googlebot warning.","url":"https://earntolink.com/guides/shopify-block-countries/","mainEntityOfPage":"https://earntolink.com/guides/shopify-block-countries/","inLanguage":"en","datePublished":"2026-11-29","dateModified":"2026-11-29","author":{"@id":"https://earntolink.com/#org"},"publisher":{"@id":"https://earntolink.com/#org"},"about":"how to block countries shopify"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Stop orders from a country in Shopify without an app","description":"Remove the country from your active markets and shipping zones so it cannot be selected at checkout.","totalTime":"PT10M","step":[{"@type":"HowToStep","position":1,"name":"Open Markets","text":"From your Shopify admin, go to Markets and open the market that includes the country.","url":"https://earntolink.com/guides/shopify-block-countries/#checkout"},{"@type":"HowToStep","position":2,"name":"Remove the country","text":"In the Includes section, deselect the country and click Save.","url":"https://earntolink.com/guides/shopify-block-countries/#checkout"},{"@type":"HowToStep","position":3,"name":"Check shipping zones","text":"In Settings > Shipping and delivery, open each shipping profile and remove the country from any zone.","url":"https://earntolink.com/guides/shopify-block-countries/#checkout"},{"@type":"HowToStep","position":4,"name":"Test the checkout","text":"Start a checkout and confirm the country is no longer in the shipping address list.","url":"https://earntolink.com/guides/shopify-block-countries/#checkout"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I block a country on Shopify without an app?","acceptedAnswer":{"@type":"Answer","text":"You can stop orders from it by removing it from your active markets and shipping zones. Visitors can still view the store; hiding the store needs an app."}},{"@type":"Question","name":"Will blocking countries hurt my SEO?","acceptedAnswer":{"@type":"Answer","text":"It can if the block catches search engine crawlers. Googlebot crawls mostly from the US, so never block the US without a crawler allow-list."}},{"@type":"Question","name":"Can customers get around a country block?","acceptedAnswer":{"@type":"Answer","text":"Yes, with a VPN. IP blocking stops casual visits only."}},{"@type":"Question","name":"How do I block a single IP address on Shopify?","acceptedAnswer":{"@type":"Answer","text":"Shopify has no IP block setting for the storefront. Apps offer it, and Shopify Plus stores can request checkout bot protection for flash sales."}},{"@type":"Question","name":"Why can a blocked country still order?","acceptedAnswer":{"@type":"Answer","text":"Check that the country is not in any active market or shipping zone, and that local pickup or digital products are not open to it."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://earntolink.com/en/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://earntolink.com/guides/"},{"@type":"ListItem","position":3,"name":"Block countries","item":"https://earntolink.com/guides/shopify-block-countries/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="/en/" aria-label="EarnToLink home"><svg class="logo-mark" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="currentColor"/><g fill="none" stroke="var(--logo-ink,#fff)" stroke-width="2.6" stroke-linecap="round"><path d="M13.6 18.4a4.2 4.2 0 0 1 0-5.9l2.6-2.6a4.2 4.2 0 0 1 5.9 5.9l-1.3 1.3"/><path d="M18.4 13.6a4.2 4.2 0 0 1 0 5.9l-2.6 2.6a4.2 4.2 0 0 1-5.9-5.9l1.3-1.3"/></g></svg><span>EarnToLink</span><small>언투링크</small></a>
+    <nav class="nav" id="nav" aria-label="Main"><a href="/en/services/">Services</a><a href="/en/about/">About</a><a href="/en/principles/">How we work</a><a href="/en/news/">News</a><a href="/en/contact/">Contact</a></nav>
+    <div class="hdr-tools">
+      <details class="lsw"><summary class="lang" aria-label="Language"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></svg><span>English</span></summary><div class="lsw-menu"><a href="/" hreflang="ko" lang="ko">한국어</a><a href="/en/" hreflang="en" lang="en" aria-current="true">English</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/zh-cn/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/zh-tw/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/pt/" hreflang="pt" lang="pt">Português</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/th/" hreflang="th" lang="th">ไทย</a><a href="/ru/" hreflang="ru" lang="ru">Русский</a></div></details>
+      <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false"><span class="sr">Menu</span><svg class="ic ic-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ic ic-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="phead"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/en/">Home</a><span aria-hidden="true">/</span><a href="/guides/">Guides</a><span aria-hidden="true">/</span><span aria-current="page">Block countries</span></nav>
+<h1 class="h-1" style="margin-top:28px">How to block countries on Shopify (checkout or the whole store)</h1><p class="lead">There are two different goals: stop orders from a country, or stop people in that country from seeing the store at all. Shopify handles the first with Markets and shipping zones. The second needs an app, and comes with a search engine risk.</p><p class="muted small" style="margin-top:14px">Updated <time datetime="2026-11-29">November 29, 2026</time>. Shopify admin steps checked against the Shopify Help Center on that date. Written by EarnToLink, the developer of Borderly.</p></div></section>
+<div class="wrap doc"><nav class="toc" aria-label="On this page"><a href="#quick-steps">Quick steps</a><a href="#goals">Which kind of blocking do you need?</a><a href="#checkout">Stop orders from a country (built in)</a><a href="#storefront">Block visitors from seeing the store (app)</a><a href="#app">Choosing a country blocker app</a><a href="#after">After you block</a><a href="#troubleshooting">Troubleshooting</a><a href="#faq">FAQ</a><a href="#related">Related</a></nav><article class="prose">
+<h2 id="quick-steps">Quick steps: Stop orders from a country in Shopify without an app</h2>
+<ol><li><strong>Open Markets.</strong> From your Shopify admin, go to Markets and open the market that includes the country.</li><li><strong>Remove the country.</strong> In the Includes section, deselect the country and click Save.</li><li><strong>Check shipping zones.</strong> In Settings &gt; Shipping and delivery, open each shipping profile and remove the country from any zone.</li><li><strong>Test the checkout.</strong> Start a checkout and confirm the country is no longer in the shipping address list.</li></ol>
+<p>Details, limits and other methods follow below.</p>
+<h2 id="goals">Which kind of blocking do you need?</h2>
+<div class="table-scroll"><table><thead><tr><th>Goal</th><th>Tool</th><th>Visitors can still browse?</th></tr></thead><tbody>
+<tr><td>Do not ship or sell to a country</td><td>Markets and shipping zones</td><td>Yes</td></tr>
+<tr><td>Stop orders by more detailed rules (region, PO box, email)</td><td>Checkout rules, often an app</td><td>Yes</td></tr>
+<tr><td>Hide the store from a country</td><td>Storefront blocking app</td><td>No</td></tr>
+</tbody></table></div>
+<p>If your problem is fraud or fake orders, blocking whole countries is a blunt tool. Shopify's fraud analysis and payment provider settings are often the better first step.</p>
+<h2 id="checkout">Stop orders from a country (built in)</h2>
+<p>Shopify's help is clear on the rule: customers can only complete a purchase when their country is in an active market <em>and</em> in a shipping zone with rates. Customers from countries outside every active market can still browse, but cannot buy.</p>
+<ol>
+<li>From your Shopify admin, go to <strong>Markets</strong> and open the market that includes the country.</li>
+<li>In the <strong>Includes</strong> section, click the edit icon, search for the country, deselect it and click <strong>Save</strong>.</li>
+<li>Go to <strong>Settings</strong> &gt; <strong>Shipping and delivery</strong>, open each shipping profile and remove the country from any zone that still lists it.</li>
+<li>Start a test checkout and confirm the country is not in the address list.</li>
+</ol>
+<p>Removing a country from a market can change which other markets are active; Shopify's market help explains that a market left with the same conditions as another can be set to draft. Read the message on save. Local pickup and digital products may still be orderable depending on your setup, so test those too.</p>
+<h2 id="storefront">Block visitors from seeing the store (app)</h2>
+<p>Shopify has no setting that hides the storefront from a country. Apps do it by checking the visitor's country from their IP address and showing a block page or redirecting. Things to know before you turn it on:</p>
+<ul>
+<li><strong>Search engines.</strong> Googlebot crawls mostly from US IP addresses. Blocking the United States, or a block that catches crawler networks, can stop Google from seeing your pages, and they can drop out of search. Any app you use should let search engine crawlers through.</li>
+<li><strong>VPNs.</strong> IP-based blocking is easy to get around. It discourages casual visitors, not a determined one.</li>
+<li><strong>Real customers abroad.</strong> Travellers and people in border areas get blocked too. Consider showing a message instead of a blank page.</li>
+<li><strong>Payment and checkout.</strong> A storefront block does not by itself stop a checkout started by a direct link. Remove the country from markets as well.</li>
+</ul>
+<p>Before blocking, check your list with our <a href="https://tools.earntolink.com/country-block-checker/">country block list checker</a>, which flags countries where search engines and common services operate.</p>
+<h2 id="app">Choosing a country blocker app</h2>
+<p>Look for: a preview or test mode that blocks nobody, a crawler allow-list, a log of blocked visits, and separate storefront and checkout rules. Check what the free plan blocks, and whether IP or network blocking is extra.</p>
+<p>We make <a href="/shopify-apps/borderly/">Borderly</a>. As of 30 Nov 2026 its free plan includes a block page with your own title and message, blocking any number of countries, a rule simulator, image and text copy protection, IP and CIDR blocking, a team IP allow-list, a list of blocked visits for 30 days and a preview-only mode. The paid plan adds redirects, also per country, checkout rules, per-product country limits, scheduled blocking and a 90-day log with CSV. <a href="https://apps.shopify.com/search?q=country%20blocker" rel="noopener">Other country blocker apps</a> are in the App Store.</p>
+<h2 id="after">After you block</h2>
+<ul>
+<li>Check Search Console in the following weeks for crawl errors or a drop in indexed pages.</li>
+<li>Keep a note of why each country is blocked and review it every few months.</li>
+<li>Say on your shipping policy page which countries you ship to. It answers the question before a customer has to ask.</li>
+</ul>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<ul>
+<li><strong>A blocked country still sees the store.</strong> Markets and shipping zones only stop checkout. Viewing the store is blocked only by an app or a service in front of the store.</li>
+<li><strong>Your own team is blocked.</strong> Staff travelling or using a VPN may match a blocked country. Use the app's allow-list or preview mode before going live.</li>
+<li><strong>Pages dropped out of Google.</strong> Use URL Inspection in Search Console on an affected page. If Google reports it could not reach the page, the block is catching the crawler; add an exception and request indexing again.</li>
+<li><strong>Shipping rates disappeared for a country you still serve.</strong> Removing a country from one market can move or draft another market. Recheck Markets after every change.</li>
+<li><strong>Orders arrive from a country you removed.</strong> Look at the order's shipping address and sales channel. Orders from other channels, draft orders created by staff and local pickup follow their own settings.</li>
+</ul>
+<h2 id="faq">FAQ</h2>
+<h3>Can I block a country on Shopify without an app?</h3><p>You can stop orders from it by removing it from your active markets and shipping zones. Visitors can still view the store; hiding the store needs an app.</p>
+<h3>Will blocking countries hurt my SEO?</h3><p>It can if the block catches search engine crawlers. Googlebot crawls mostly from the US, so never block the US without a crawler allow-list.</p>
+<h3>Can customers get around a country block?</h3><p>Yes, with a VPN. IP blocking stops casual visits only.</p>
+<h3>How do I block a single IP address on Shopify?</h3><p>Shopify has no IP block setting for the storefront. Apps offer it, and Shopify Plus stores can request checkout bot protection for flash sales.</p>
+<h3>Why can a blocked country still order?</h3><p>Check that the country is not in any active market or shipping zone, and that local pickup or digital products are not open to it.</p>
+<h2 id="related">Related</h2>
+<ul><li><a href="https://tools.earntolink.com/country-block-checker/">Country block list checker</a> (free, runs in your browser)</li><li><a href="/shopify-apps/borderly/">Borderly: Country Blocker</a>, our app (<a href="https://apps.shopify.com/borderly-country-blocker?utm_source=earntolink&utm_medium=referral&utm_campaign=guide-shopify-block-countries&utm_content=guide-shopify-block-countries" rel="noopener">Shopify App Store listing</a>)</li><li><a href="/guides/shopify-recent-sales-popup/">How to add a recent sales popup to Shopify, using real orders</a></li><li><a href="/guides/shopify-qr-code-utm/">How to track Shopify QR code scans with UTM parameters</a></li><li><a href="/guides/">All Shopify how-to guides</a></li></ul>
+<p class="meta" style="margin-top:28px">Disclosure: EarnToLink makes Borderly and earns money from its paid plan. It is listed above as one option next to the built-in method and other apps. Shopify is a trademark of Shopify Inc.; EarnToLink is an independent developer and not affiliated with Shopify. Corrections: <a href="mailto:hello@earntolink.com">hello@earntolink.com</a>.</p>
+</article></div>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-top">
+      <div>
+        <a class="brand" href="/en/"><svg class="logo-mark" width="26" height="26" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" fill="currentColor"/><g fill="none" stroke="var(--logo-ink,#fff)" stroke-width="2.6" stroke-linecap="round"><path d="M13.6 18.4a4.2 4.2 0 0 1 0-5.9l2.6-2.6a4.2 4.2 0 0 1 5.9 5.9l-1.3 1.3"/><path d="M18.4 13.6a4.2 4.2 0 0 1 0 5.9l-2.6 2.6a4.2 4.2 0 0 1-5.9-5.9l1.3-1.3"/></g></svg><span>EarnToLink</span><small>언투링크</small></a>
+        <p class="tag">Ad revenue consulting for websites, apps and commerce</p>
+      </div>
+      <div><h2>Services</h2><ul><li><a href="/en/services/strategy/">Ad revenue assessment and strategy</a></li><li><a href="/en/services/web/">Website and media monetization</a></li><li><a href="/en/services/app/">App monetization</a></li><li><a href="/en/services/retail/">Retail media and ad platform development</a></li><li><a href="/en/services/policy/">Ad policy and privacy compliance</a></li><li><a href="/en/services/ops/">Ad operations and reporting advisory</a></li></ul></div>
+      <div><h2>Products</h2><ul><li><a href="/en/products/#mobile">Mobile apps</a></li><li><a href="/en/products/#desktop">Desktop apps</a></li><li><a href="/shopify-apps/" lang="en">Shopify apps</a></li></ul>
+        <h2 style="margin-top:22px">Company</h2><ul>
+        <li><a href="/en/about/">About</a></li>
+        <li><a href="/en/principles/">How we work</a></li>
+        <li><a href="/en/news/">News</a></li>
+        <li><a href="/en/contact/">Contact</a></li></ul></div>
+      <div><h2>Policies</h2><ul>
+        <li><a href="/en/privacy/">Privacy Policy</a></li>
+        <li><a href="/en/terms/">Terms</a></li>
+        <li><a href="/en/feed.xml">RSS</a></li></ul></div>
+    </div>
+    <div class="biz">
+      <span><b>Business name</b>EarnToLink (언투링크)</span>
+      <span><b>Representative</b>Juhwan Ma</span>
+      <span><b>Business registration no.</b>310-59-00749</span>
+      <span><b>Tax type</b>General taxpayer (Korea)</span>
+      <span><b>Business</b>Application software development and supply (primary), E-commerce retail, E-commerce retail brokerage</span>
+      <span><b>Email</b><a href="mailto:hello@earntolink.com">hello@earntolink.com</a></span>
+    </div>
+    <nav class="ftr-langs" aria-label="Language"><a href="/" hreflang="ko" lang="ko">한국어</a><a href="/en/" hreflang="en" lang="en" aria-current="true">English</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/zh-cn/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/zh-tw/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/pt/" hreflang="pt" lang="pt">Português</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/th/" hreflang="th" lang="th">ไทย</a><a href="/ru/" hreflang="ru" lang="ru">Русский</a></nav>
+    <div class="copy"><span>© 2026 EarnToLink. All rights reserved.</span><span>This page is a translation. If it differs from the Korean original, the Korean original prevails.</span></div>
+  </div>
+</footer>
+<script src="/assets/js/site.js?v=mxczljvs" defer></script>
+</body>
+</html>
