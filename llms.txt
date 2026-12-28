@@ -1,0 +1,56 @@
+# EarnToLink
+
+> EarnToLink is a sole proprietorship in Korea that builds single-purpose Shopify apps, free browser tools for store owners and step-by-step Shopify guides. Every app has a Free plan; Pro is $2.99 a month with a 7-day free trial (checked on each Shopify App Store listing on 28 Dec 2026).
+
+- Developer name on the Shopify App Store: EarnToLink. Support: hello@earntolink.com.
+- Two app names are also used by other developers' apps (Labelry, Priceshift); ours are listed as "by EarnToLink".
+- Each app has a setup guide at <app>.earntolink.com/guide, linked below on every app page.
+
+## Shopify apps
+
+- [Labelry: Print Barcode Labels by EarnToLink](https://earntolink.com/shopify-apps/labelry/): Create missing barcodes, then print labels on sheets or rolls. App Store: https://apps.shopify.com/barcode-price-labels
+- [Priceshift: Bulk Price Editor by EarnToLink](https://earntolink.com/shopify-apps/priceshift/): Run sales on schedule and get every price back exactly. App Store: https://apps.shopify.com/priceshift-bulk-price-edit
+- [Kindcart: Donations & Round-up](https://earntolink.com/shopify-apps/kindcart/): Charity donations and round-up in the cart, paid at checkout. App Store: https://apps.shopify.com/kindcart-donations-round-up
+- [Rowsmith: Bulk Product Editor](https://earntolink.com/shopify-apps/rowsmith/): Bulk edit products in a spreadsheet grid, then undo any job. App Store: https://apps.shopify.com/rowsmith-bulk-editor
+- [Bulkbreak: Volume Discounts](https://earntolink.com/shopify-apps/bulkbreak/): Reward bigger orders with discounts that apply at checkout. App Store: https://apps.shopify.com/bulkbreak-tiered-discounts
+- [Scanwise: Inventory Stock Take](https://earntolink.com/shopify-apps/scanwise/): Review and approve stock count differences, see stock value. App Store: https://apps.shopify.com/stock-scan-inventory-count
+- [Qrafty: QR Code Generator](https://earntolink.com/shopify-apps/qrafty/): Print QR codes once and change where they lead anytime. App Store: https://apps.shopify.com/qrafty-product-qr-codes
+- [Tailorly: Size Chart & Guide](https://earntolink.com/shopify-apps/tailorly/): Size charts and a size finder so shoppers order the right size. App Store: https://apps.shopify.com/size-charts-fit-guide
+- [Wrapsy: Gift Wrap & Message](https://earntolink.com/shopify-apps/wrapsy/): Gift wrap, gift notes and receipts in the cart and on products. App Store: https://apps.shopify.com/gift-wrap-gift-message
+- [Huelink: Color Swatches](https://earntolink.com/shopify-apps/huelink/): Let shoppers pick any color, even when each is its own product. App Store: https://apps.shopify.com/huelink-color-swatches
+- [Lookframe: Lookbook & Gallery](https://earntolink.com/shopify-apps/lookframe/): Turn your photos into shoppable lookbooks and galleries. App Store: https://apps.shopify.com/lookframe-lookbook-gallery
+- [Slimpix: Image Optimization](https://earntolink.com/shopify-apps/slimpix/): Compress product images for lighter pages; originals are kept. App Store: https://apps.shopify.com/slimpix-image-optimizer
+- [Fitframe: Resize & Compress](https://earntolink.com/shopify-apps/fitframe/): Resize or compress product images, with originals kept. App Store: https://apps.shopify.com/fitframe-photo-resizer
+- [Stampix: Image Watermark](https://earntolink.com/shopify-apps/stampix/): Add a text or logo watermark to product photos, originals kept. App Store: https://apps.shopify.com/stampix-image-watermark
+- [Borderly: Country & IP Blocker](https://earntolink.com/shopify-apps/borderly/): Block countries, IPs and bots; search engines stay welcome. App Store: https://apps.shopify.com/borderly-country-blocker
+- [Realsold: Sales Popup & FOMO](https://earntolink.com/shopify-apps/realsold/): Social proof popups from real orders, anonymized. App Store: https://apps.shopify.com/realsold-sales-popup
+
+## Shopify how-to guides
+
+- [How to add gift wrapping to Shopify (3 ways)](https://earntolink.com/guides/shopify-gift-wrap/): Add gift wrap to a Shopify store with a gift wrap product, a cart note for messages, or an app. Steps, costs and what each method cannot do.
+- [How to change Shopify prices by a percentage and revert them](https://earntolink.com/guides/shopify-bulk-price-change/): Raise or cut Shopify prices by a percentage, set compare-at prices for a sale, and put the old prices back afterwards. Bulk editor, CSV and app methods.
+- [How to set up buy more, save more pricing on Shopify](https://earntolink.com/guides/shopify-tiered-pricing/): Set up buy more, save more pricing on Shopify with stacked automatic discounts, B2B quantity price breaks or an app. Steps and a tier calculator.
+- [Shopify product image size, and how to fix uneven aspect ratios](https://earntolink.com/guides/shopify-product-image-size/): Shopify's image limits, the 2048 x 2048 square guideline, and how to fix product photos that show at different heights: theme setting, crop, or bulk resize.
+- [Editing Shopify products like a spreadsheet: bulk editor, CSV or app](https://earntolink.com/guides/shopify-bulk-edit-spreadsheet/): Edit Shopify products like a spreadsheet: what the built-in bulk editor does, when a CSV round trip is safer, and what spreadsheet editor apps add.
+- [How to accept donations on Shopify: tipping, donation product or round-up](https://earntolink.com/guides/shopify-round-up-donations/): Three ways to collect donations on Shopify: relabel checkout tipping, sell a donation product, or add a round-up box with an app. Limits and steps.
+- [How to add a recent sales popup to Shopify, using real orders](https://earntolink.com/guides/shopify-recent-sales-popup/): How recent sales popups work on Shopify, why they should come from real orders, which settings matter (delay, frequency, privacy), and free alternatives.
+- [How to block countries on Shopify (checkout or the whole store)](https://earntolink.com/guides/shopify-block-countries/): Stop orders from a country with Markets and shipping zones, or block visitors from viewing the store with an app. Includes the Googlebot warning.
+- [How to track Shopify QR code scans with UTM parameters](https://earntolink.com/guides/shopify-qr-code-utm/): Make QR codes for Shopify products and collections that show up as their own source in analytics. UTM naming, printing and testing, free and app options.
+- [How to add alt text to Shopify product images in bulk](https://earntolink.com/guides/shopify-bulk-alt-text/): Find Shopify product images with missing alt text and fill them in bulk with a CSV file, the media editor or an app. Good alt text examples included.
+- [How to add a watermark to Shopify product images](https://earntolink.com/guides/shopify-watermark-product-images/): Shopify has no watermark setting. Watermark product photos before upload with a free bulk tool, or inside Shopify with an app. Placement, opacity, trade-offs.
+- [How to show colour variants as separate products on Shopify](https://earntolink.com/guides/shopify-color-variants-separate-products/): Split colours into separate Shopify products and link them with swatches: Combined Listings on Plus, metafields and theme blocks, or a swatch app.
+- [How to create a lookbook page in Shopify, with shop the look](https://earntolink.com/guides/shopify-lookbook/): Build a lookbook page in Shopify with a page template and theme sections, then add shop-the-look product links or hotspots. Steps for free themes and apps.
+- [How to do a cycle count in Shopify](https://earntolink.com/guides/shopify-cycle-count/): Run cycle counts in Shopify with the built-in stock counts, a simple count schedule and a variance check. When a spreadsheet or a scanning app fits better.
+- [Boxing Day sale on Shopify: schedule it and check every price came back](https://earntolink.com/guides/shopify-boxing-day-sale/): Schedule a Boxing Day or January sale in Shopify with dated automatic discounts or compare-at prices, then check that every price went back afterwards.
+- [Year-end stocktake labels on Shopify](https://earntolink.com/guides/shopify-stocktake-labels/): Prepare a year-end stocktake in Shopify: clean up SKUs and barcodes, print labels with the built-in app, count with stock counts and where an app fits.
+
+## Free tools
+
+- [EarnToLink free tools](https://tools.earntolink.com/): barcode, QR code, size chart, image and pricing tools that run in the browser with no signup. Index: https://tools.earntolink.com/llms.txt
+
+## Optional
+
+- [Full text of the app pages](https://earntolink.com/llms-full.txt): listing text, features and plan contents for all 16 apps
+- [All Shopify apps](https://earntolink.com/shopify-apps/)
+- [All guides](https://earntolink.com/guides/)
+- [Privacy policy](https://earntolink.com/en/privacy/)

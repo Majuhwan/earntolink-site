@@ -1,0 +1,419 @@
+# EarnToLink Shopify apps: full text
+
+> 16 Shopify apps by EarnToLink (sole proprietorship, Korea; support hello@earntolink.com). App text below is copied from each public Shopify App Store listing on 28 Dec 2026. Free plan available. Pro is $2.99 a month with a 7-day free trial.
+
+## Labelry: Print Barcode Labels (by EarnToLink)
+
+- Page: https://earntolink.com/shopify-apps/labelry/
+- Shopify App Store: https://apps.shopify.com/barcode-price-labels
+- Setup guide: https://labels.earntolink.com/guide
+- Price: Free plan available. Pro is $2.99 a month with a 7-day free trial. Free includes 400 labels a month and new SKUs and barcodes for 400 variants a month.
+
+Create missing barcodes, then print labels on sheets or rolls.
+
+Print barcode, price and shelf labels for products, purchase orders and counts, on sheets or rolls.
+
+Create missing SKUs and EAN-13 barcodes, then print barcode and price labels for products you pick or straight from an order. Get a print-ready PDF or ZPL file for Avery sheets or a Dymo, Brother DK/TD, Zebra or Rollo label printer. A print queue, grouped by week, collects new products, price and barcode changes, sale items and, on Pro, received stock. A barcode audit finds duplicate and missing codes. Shelf labels print a bin location with its barcode, typed in or read from a metafield.
+
+Features:
+- Print labels from an Excel or CSV list matched by SKU, barcode or handle
+- Larger price text on every label size, with a minimum price text size
+- Pick a sheet layout or set your own label size; download a PDF or ZPL file
+- Print from Shopify POS: scan products and print labels on iPhone or iPad
+- Generate missing SKUs and EAN-13 barcodes with a preview; find duplicate codes
+
+Plans (pricing cards on the Shopify App Store listing, 28 Dec 2026):
+- Free: 400 labels, renewed every month; All label presets; Print by collection, vendor, SKU list; Labels from one PO or transfer; Barcode audit and alignment test; Sheet start position, printer offset; Add items from an order; New SKUs and barcodes: 400 a month
+- Pro: Everything in Free; Unlimited labels and new codes; Drag-and-drop templates with metafields; Labels from many orders at once; One-click barcode fixes; Stock from other locations; Saved print jobs, logo on labels; Receiving auto-queue, per-staff defaults; Flat price, no usage-based charges
+
+Related guide: [Year-end stocktake labels on Shopify](https://earntolink.com/guides/shopify-stocktake-labels/)
+
+## Priceshift: Bulk Price Editor (by EarnToLink)
+
+- Page: https://earntolink.com/shopify-apps/priceshift/
+- Shopify App Store: https://apps.shopify.com/priceshift-bulk-price-edit
+- Setup guide: https://bulkprice.earntolink.com/guide
+- Price: Free plan available. Pro is $2.99 a month with a 7-day free trial. Free covers up to 400 variants per job and 4 scheduled sales a month.
+
+Run sales on schedule and get every price back exactly.
+
+Bulk edit prices and compare-at prices: preview every change, undo exactly, schedule season sales.
+
+Pick products by collection, vendor, tag, SKU, stock, option or metafield, and leave out products already on sale. Set prices or compare-at prices by percent, amount or fixed value, or import a spreadsheet. Pro can also set a sale price per product in a table. Sales change the real price, so POS, Shopify Email and all sales channels show it. Pro can publish products when a sale starts and hide them when it ends. Uninstalling leaves no code in your theme.
+
+Features:
+- Bulk edit prices by % or amount; preview first, then undo a whole job exactly
+- Stop a running job at any time; changes already made can be undone
+- Price check lists variants priced below cost or with no cost entered
+- Schedule sales with start and end times; prices go back when the sale ends
+- Set prices for each market or B2B price list from its own screen (Pro)
+
+Plans (pricing cards on the Shopify App Store listing, 28 Dec 2026):
+- Free: 400 variants per job, unlimited jobs; Preview and exact undo; Price history for 30 days; 4 scheduled sales a month; EU 30-day lowest price check; Check after every run, backup CSV; Quick starts, optional monthly mail; Price watch: changes are listed
+- Pro: Everything in Free; Up to 50,000 variants per job; Price table, mixed and repeating sales; Edit cost; price from cost, margin floor; EU compare-at set to 30-day low; Price history 12 months, restore; Price watch, sale results, code block; Market and B2B price lists; Auto markdown of slow stock until sold
+
+Related guide: [How to change Shopify prices by a percentage and revert them](https://earntolink.com/guides/shopify-bulk-price-change/)
+Related guide: [Boxing Day sale on Shopify: schedule it and check every price came back](https://earntolink.com/guides/shopify-boxing-day-sale/)
+
+## Kindcart: Donations & Round-up
+
+- Page: https://earntolink.com/shopify-apps/kindcart/
+- Shopify App Store: https://apps.shopify.com/kindcart-donations-round-up
+- Setup guide: https://donations.earntolink.com/guide
+- Price: Free plan available. Pro is $2.99 a month with a 7-day free trial. Free includes donation buttons, round-up, the goal bar and reports for every month.
+
+Charity donations and round-up in the cart, paid at checkout.
+
+Collect charity donations and round-ups in the cart, then export donation reports for year-end.
+
+Kindcart adds a donation block to the cart or product page and donate buttons to the cart drawer. Shoppers pick or type an amount, tick a round-up box or cover the payment fee, paid through Shopify Checkout. A block on the Thank you and Order status pages shows your cause; on Shopify Plus a donation block can also go in checkout. For year-end, export donations by month, order or transfer as CSV. A store check emails you if the block stops showing.
+
+Features:
+- Year-end donation report: the total on every plan; by cause and month on Pro
+- Ledger per cause with transfers, CSV and print view; past months on Pro
+- Round-up box and custom amounts in the cart; donate buttons in the cart drawer
+- Card-testing guard: odd orders stay out of totals; donations per cart capped
+- Impact page and badge with real totals per cause, on in one step (Pro)
+
+Plans (pricing cards on the Shopify App Store listing, 28 Dec 2026):
+- Free: No cap on donation count or total; The app keeps 0% of donations; Buttons, typed and suggested amounts; Round-up box, donation page; Goal bar and live total block; Thank-you block, card-test protection; Ledger: this month, transfers; Reports for all months, CSV, mail
+- Pro: Everything in Free; Impact page, badge, confirmation PDFs; Matching 1x or 2x, monthly limit; Monthly donations, amount A/B test; Pledges: store, collection, tag; Ledger: past months, cause balances; Campaigns, up to 50 causes, donor code; POS tile; checkout block on Plus; Flat price, no usage-based charges
+
+Related guide: [How to accept donations on Shopify: tipping, donation product or round-up](https://earntolink.com/guides/shopify-round-up-donations/)
+
+## Rowsmith: Bulk Product Editor
+
+- Page: https://earntolink.com/shopify-apps/rowsmith/
+- Shopify App Store: https://apps.shopify.com/rowsmith-bulk-editor
+- Setup guide: https://bulkedit.earntolink.com/guide
+- Price: Free plan available. Pro is $2.99 a month with a 7-day free trial. Free covers up to 400 rows per job.
+
+Bulk edit products in a spreadsheet grid, then undo any job.
+
+Bulk edit prices, tags, SKUs and SEO in a spreadsheet grid, review every change and undo any job.
+
+Bulk edit products and variants in a grid you edit like a spreadsheet. Filter, pick columns (title, tags, status, SEO, SKU, barcode, price, cost), paste from Excel, fill one value into many rows. Use price formulas, import Shopify CSV, or sync a live Google Sheets link. Review every changed cell and undo any job. Find blank or duplicate SKUs and barcodes. Add or remove variants and create products from a CSV file or a sheet. Free changes up to 400 rows per job; Pro up to 5,000.
+
+Features:
+- Bulk edit prices, tags, titles, SKUs, barcodes, SEO and status in a grid
+- Price formulas: up or down by percent or amount, with .99 rounding
+- See every changed cell before the job runs; undo any finished job
+- Rows changed in Shopify after you loaded them are skipped, not overwritten
+- Supplier files by SKU or barcode; add stock per location instead of overwriting
+
+Plans (pricing cards on the Shopify App Store listing, 28 Dec 2026):
+- Free: 400 rows per job, unlimited jobs; Every field, option renames, undo; Edit products by collection, safe delete; Shopify CSV round trip, other CSV types; Google Sheets: 2 live links, import; Formulas from cost, multiply, add text; Bulk SEO and alt text templates; Rich filters, 10 saved filters
+- Pro: Everything in Free; Up to 5,000 rows per job; Scheduled, repeating, conditional, regex; New-product rules, scheduled CSV exports; Bulk edit collections, SEO, sort order; Metafield, inventory, Shopping columns; Daily snapshots and restore; Scheduled CSV and Sheets sync, 10 links; Flat price, no usage-based charges
+
+Related guide: [Editing Shopify products like a spreadsheet: bulk editor, CSV or app](https://earntolink.com/guides/shopify-bulk-edit-spreadsheet/)
+
+## Bulkbreak: Volume Discounts
+
+- Page: https://earntolink.com/shopify-apps/bulkbreak/
+- Shopify App Store: https://apps.shopify.com/bulkbreak-tiered-discounts
+- Setup guide: https://tieredpricing.earntolink.com/guide
+- Price: Free plan available. Pro is $2.99 a month with a 7-day free trial. Free includes 5 active rules.
+
+Reward bigger orders with discounts that apply at checkout.
+
+Volume and spend-more-save-more discounts at checkout, with a tier table on product pages.
+
+Bulkbreak sets quantity breaks, buy X get Y, bundle and spend-more-save-more discounts. Each rule is a real discount worked out at checkout; turn it off and it stops at once. A store check emails you if a discount stops working. Rules apply automatically or with a code. Order limits set a minimum, maximum or pack size; on Pro, per customer tag. The tier table, progress bar and savings badge are theme app blocks and an app embed: no theme code to edit, and none left after uninstalling.
+
+Features:
+- Tiers as percent off, amount off or a fixed price per item, with dates
+- Spend more, save more for the whole store: no products to pick, one click
+- Quick order form: shoppers add many variants from one table (Pro)
+- Keep gift cards, tips, donations and fees out of tier counts and discounts
+- Warn before you save a tier priced below the product cost in Shopify
+
+Plans (pricing cards on the Shopify App Store listing, 28 Dec 2026):
+- Free: No revenue or order limit, 5 rules; Starter tiers, one-click tier table; Cart progress to the next tier; Spend X, save Y: 2 rules; Offer results for the last 30 days; Quantity offer cards on product page; Shipping or gift goal by item count; 2 bundles (mix-and-match or fixed)
+- Pro: Everything in Free; Unlimited rules, bundles, order limits; Collections, tags, mix and match; Tier table layouts, badge, POS; Minimum order total by customer tag; Buy X, get Y free or discounted; Wholesale by tag; country, currency, B2B; Results per rule, 12 months, CSV; Flat price, no usage-based charges
+
+Related guide: [How to set up buy more, save more pricing on Shopify](https://earntolink.com/guides/shopify-tiered-pricing/)
+
+## Scanwise: Inventory Stock Take
+
+- Page: https://earntolink.com/shopify-apps/scanwise/
+- Shopify App Store: https://apps.shopify.com/stock-scan-inventory-count
+- Setup guide: https://stockscan.earntolink.com/guide
+- Price: Free plan available. Pro is $2.99 a month with a 7-day free trial. Free includes 2 locations and 1,000 scans a month.
+
+Review and approve stock count differences, see stock value.
+
+Review count differences, approve the large ones and see the value of your stock before it updates.
+
+Start a count for one location: everything, or one collection, vendor, tag or type. Scan with a scanner or the phone camera; a box barcode counts a whole case. Review the biggest shortfalls first before anything changes. Receive stock against a purchase order or an expected list, create purchase orders for a supplier, set reorder points per location and get a daily email of items running low. Pro can also post these alerts to a Slack channel through an incoming webhook you create in Slack.
+
+Features:
+- Keep selling while you count: items shipped mid-count are taken out
+- Unknown barcode? Link it to a product on the spot; the scan still counts
+- Stock value by location and vendor, CSV; Dec 31 value saved; year-end checklist
+- Repeat shortfalls, loss by month, surplus report; cycle counts and zones (Pro)
+- Scanner or phone camera, offline queue; import counts from a CSV or pasted table
+
+Plans (pricing cards on the Shopify App Store listing, 28 Dec 2026):
+- Free: 2 locations, 1,000 scans a month; Stock value totals for 2 locations; Variance report and CSV export; Receive stock with packing list; Reorder list from counts; 5 open purchase orders; Blind count and offline queue; Count or label items without barcode
+- Pro: Everything in Free; Unlimited scans, all locations; Sales during a count corrected; Cycle counts, zones and team progress; Per-item and year-end valuation, CSV/PDF; 365-day variance reports and CSV; POS quick count, phone link with PIN; Receive inventory transfers; Flat price, no usage-based charges
+
+Related guide: [How to do a cycle count in Shopify](https://earntolink.com/guides/shopify-cycle-count/)
+
+## Qrafty: QR Code Generator
+
+- Page: https://earntolink.com/shopify-apps/qrafty/
+- Shopify App Store: https://apps.shopify.com/qrafty-product-qr-codes
+- Setup guide: https://qrcodes.earntolink.com/guide
+- Price: Free plan available. Pro is $2.99 a month with a 7-day free trial. Free includes unlimited QR codes with your own colours and frames.
+
+Print QR codes once and change where they lead anytime.
+
+QR codes for products, carts, collections and discounts, with unlimited codes on the Free plan.
+
+Create QR codes that open a product or collection, fill a cart with one or more products and a discount or go to any page, plus phone, email, SMS, vCard and Wi-Fi codes. Change the destination at any time; printed codes keep working. Scans are counted by day, country and device without storing IP addresses. In Shopify POS, the product screen shows its QR code and prints a label, on every plan. Pro adds bulk codes, PDF sheets with any number of codes, sales from scans and scheduled destinations.
+
+Features:
+- QR codes for a product, an add-to-cart, a collection, a discount or any page
+- Change where a code leads after printing; the printed code stays the same
+- Free plan: unlimited codes with your logo, colors and a frame
+- Scans by day, country and device, plus orders and revenue from scans
+- Order QR in emails and packing slips: your page first, a reorder cart later
+
+Plans (pricing cards on the Shopify App Store listing, 28 Dec 2026):
+- Free: Unlimited QR codes; Scan stats, sales total, 12-code PDFs; PNG, SVG, UTM tags on every code; Order QR for emails, packing slips; Cart QR: items, quantities, discount; Custom colors and frames; Scan links on your store domain; Daily link check, create from admin
+- Pro: Everything in Free; Bulk create by collection or catalog; Reorder QR from orders; Flow action: Create QR code; PDF sheets of any size; All-time stats per code, CSV; Sales per code (orders, revenue); Flat price, no usage-based charges
+
+Related guide: [How to track Shopify QR code scans with UTM parameters](https://earntolink.com/guides/shopify-qr-code-utm/)
+
+## Tailorly: Size Chart & Guide
+
+- Page: https://earntolink.com/shopify-apps/tailorly/
+- Shopify App Store: https://apps.shopify.com/size-charts-fit-guide
+- Setup guide: https://sizechart.earntolink.com/guide
+- Price: Free plan available. Pro is $2.99 a month with a 7-day free trial. Free includes 5 size charts and the size recommender.
+
+Size charts and a size finder so shoppers order the right size.
+
+Add a size chart and a size recommendation to product pages; the Free plan includes both.
+
+Tailorly adds a size chart and a size finder to your product pages. They open the chart from a floating size guide tab or next to the size picker, switch cm and inches, and get a size recommendation from measurements or height and weight. Build charts from templates or a spreadsheet. Show a chart on chosen products on every plan, or by collection, tag, vendor, type, metafield or variant option on Pro. A results page shows chart opens, size suggestions and add to cart by week or month.
+
+Features:
+- Size recommendation from height, weight and usual size, also on the Free plan
+- Move charts from another size chart app: import its CSV or JSON file
+- Size guide tab or link, plus measurements right under the size buttons
+- Turn size tables in product descriptions into charts; descriptions stay as is
+- Start from a ready chart for tops, bottoms, dresses, shoes, kids or pets
+
+Plans (pricing cards on the Shopify App Store listing, 28 Dec 2026):
+- Free: 5 size charts, no product or view limit; Default chart, 1 collection rule; 35 templates, CSV import and export; Size recommendation by height and weight; Chart text per language; 5 product page tabs; Floating size guide tab; Size chart opens per day
+- Pro: Everything in Free; Unlimited charts; Tag and metafield rules, 2+ collections; Fit scale and fit note; Size charts on POS product screen; Chart tabs; unlimited product tabs; Charts by country; Auto-translate charts, 19 languages; Flat price, no usage-based charges
+
+
+## Wrapsy: Gift Wrap & Message
+
+- Page: https://earntolink.com/shopify-apps/wrapsy/
+- Shopify App Store: https://apps.shopify.com/gift-wrap-gift-message
+- Setup guide: https://giftwrap.earntolink.com/guide
+- Price: Free plan available. Pro is $2.99 a month with a 7-day free trial. Free includes 3 wrap options and a gift message.
+
+Gift wrap, gift notes and receipts in the cart and on products.
+
+Add gift wrap, a gift message and a gift receipt to product pages and the cart, with season text.
+
+Name a wrap and set its charge. The app creates one hidden gift wrap product, so taxes and reports work like any other product. Shoppers add wrap per item or for the whole order, with a message and To and From names, on the product page or in the cart; on Shopify Plus, also in checkout (Pro). Messages show on orders and packing slips and download as CSV. Pro adds photo messages with a QR code on the card. In the cart, shoppers can pick which items to wrap and how many, such as 2 of 3.
+
+Features:
+- Show the last day to order before each holiday, from your shipping days
+- Gift note and receipt with To/From names, required message and emoji rules
+- Gift orders by send date: today, tomorrow, this week; batch printing (Pro)
+- Delivery dates with order cut-off time and blocked days (Pro)
+- Photo message: shoppers add a photo; the card gets a QR code to view it (Pro)
+
+Plans (pricing cards on the Shopify App Store listing, 28 Dec 2026):
+- Free: Unlimited gift orders, 3 wrap options; Gift message and recipient name; 5 message templates; Gift orders listed by send date; Gift receipt; Gift message only mode; Season notice until a date; Wrap chosen items and quantities
+- Pro: Everything in Free; Unlimited wraps, 20 message templates; Wrap rules by collection, tag, type; Gift analytics; print receipts, cards; Delivery dates, cut-off, blocked days; Photo messages with a QR code; Seasonal wraps with start and end dates; Wrap price per product, free over amount; Flat price, no usage-based charges
+
+Related guide: [How to add gift wrapping to Shopify (3 ways)](https://earntolink.com/guides/shopify-gift-wrap/)
+
+## Huelink: Color Swatches
+
+- Page: https://earntolink.com/shopify-apps/huelink/
+- Shopify App Store: https://apps.shopify.com/huelink-color-swatches
+- Setup guide: https://combinedlistings.earntolink.com/guide
+- Price: Free plan available. Pro is $2.99 a month with a 7-day free trial. Free includes unlimited color groups.
+
+Let shoppers pick any color, even when each is its own product.
+
+Link separate products as one color group and show color swatches on product pages, no theme edits.
+
+Huelink shows product options as swatches or buttons on product pages and collection cards. A swatch selects that variant in your theme's own form, so add to cart keeps working. Link separate products into one group, or split one product into a draft per color. Pro can show each color as its own collection card. Copy the description, tags and metafields to a group, and fill empty Color category metafields from swatches, with preview and undo. Uninstalling leaves no code in your theme.
+
+Features:
+- Swatches for color, size or any option, on product pages and cards
+- Image swatches with hover zoom, ring style; photos per variant (Pro)
+- Link separate products by color; auto-group with preview and undo
+- Add a new color in one step: copy a product into its group as a draft
+- Views and clicks per group, plus the sold-out colors shoppers still click
+
+Plans (pricing cards on the Shopify App Store listing, 28 Dec 2026):
+- Free: Unlimited groups, 1 two-option; Variant swatches on products and cards; Buttons, ring style, image swatches; Split colors into separate products; Color dictionary in 10 languages; CSV import and export; Auto grouping with preview and undo; Hide or cross out sold-out colors
+- Pro: Everything in Free; Photos for each variant; Swatch styles; sale, new, tag badges; Split 5 products at once, move stock; More 2-option groups, translated labels; Auto-group new products, daily re-copy; Price under each swatch; Flat price, no usage-based charges
+
+Related guide: [How to show colour variants as separate products on Shopify](https://earntolink.com/guides/shopify-color-variants-separate-products/)
+
+## Lookframe: Lookbook & Gallery
+
+- Page: https://earntolink.com/shopify-apps/lookframe/
+- Shopify App Store: https://apps.shopify.com/lookframe-lookbook-gallery
+- Setup guide: https://gallery.earntolink.com/guide
+- Price: Free plan available. Pro is $2.99 a month with a 7-day free trial. Free includes 2 galleries.
+
+Turn your photos into shoppable lookbooks and galleries.
+
+Shoppable lookbooks and galleries: shoppers tap a product in a photo and add it to cart in place.
+
+Lookframe turns your photos, or the product images of a collection, into shoppable lookbooks and galleries in your theme. Place dots on an image and link each one to a product: shoppers pick a size and add one item or the whole look to the cart. Choose a grid, masonry, carousel or lookbook layout. Add YouTube, Vimeo or Instagram post links, or vertical video reels with products. A product page block shows the looks that include that product. Uninstalling leaves no code in your theme.
+
+Features:
+- Shop the look: shoppers tap a dot on a photo, pick a size and add to cart
+- Add the whole look to cart in one tap; a look discount on Pro
+- Grid, masonry, carousel, lookbook and vertical video reels with products
+- Add photos from Shopify Files, a new upload or a collection’s products
+- Complete the look with your Shopify complementary products; sales per look
+
+Plans (pricing cards on the Shopify App Store listing, 28 Dec 2026):
+- Free: 2 galleries, all layouts; Lightbox; One video; reels: 1 gallery, 10 videos; Hotspots with size choice, add to cart; Add the whole look to cart; Hotspot clicks for the last 30 days; Galleries from collections or products; Looks block on product pages
+- Pro: Everything in Free; Unlimited galleries and videos; Look discount for the whole look; Scheduled galleries; Looks shown in many galleries; Automatic collection sync; All-time clicks, sales per hotspot; Flat price, no usage-based charges
+
+Related guide: [How to create a lookbook page in Shopify, with shop the look](https://earntolink.com/guides/shopify-lookbook/)
+
+## Slimpix: Image Optimization
+
+- Page: https://earntolink.com/shopify-apps/slimpix/
+- Shopify App Store: https://apps.shopify.com/slimpix-image-optimizer
+- Setup guide: https://imageoptimizer.earntolink.com/guide
+- Price: Free plan available. Pro is $2.99 a month with a 7-day free trial. Free includes 200 images a month for each of compression, alt text and file names.
+
+Compress product images for lighter pages; originals are kept.
+
+Make product images smaller with WebP or JPEG, write alt text and keep every original.
+
+Slimpix checks image weight on your home, collection and product pages and compresses product images to WebP or JPEG at the quality you choose. Every original stays in your files and Restore puts it back in the same position and variants. Collection and blog images can be compressed too. Write alt text and file names from a template, with preview and undo. A link check finds broken links in menus, descriptions, pages and posts. Uninstalling leaves no code in your theme.
+
+Features:
+- Compress to WebP or JPEG and see the bytes saved; every original is kept
+- Alt text and file names from a template with preview and undo; more fields (Pro)
+- Image weight check for your home, collection and product pages
+- Broken link check in menus, product descriptions, pages and blog posts, with CSV
+- Product JSON-LD, 404 log, 301 redirects, also for deleted products (Pro)
+
+Plans (pricing cards on the Shopify App Store listing, 28 Dec 2026):
+- Free: 200 images, renewed every month; Lossy, smart or lossless WebP/JPEG; Restore originals or a whole run; Alt text and SEO file names; Image SEO audit, score and CSV; Collection, blog images: compress, alt; Weight check of 3 pages, broken links; AVIF and HEIC originals
+- Pro: Everything in Free; Unlimited images, alt text, file names; New uploads: optimize, alt, file names; Alt text per store language; More alt variables: color, size, SKU; Product JSON-LD, 404 log, 301s, CSV; Redirects for deleted products; Weight check of 7 own pages; Flat price, no usage-based charges
+
+Related guide: [How to add alt text to Shopify product images in bulk](https://earntolink.com/guides/shopify-bulk-alt-text/)
+
+## Fitframe: Resize & Compress
+
+- Page: https://earntolink.com/shopify-apps/fitframe/
+- Shopify App Store: https://apps.shopify.com/fitframe-photo-resizer
+- Setup guide: https://photoresizer.earntolink.com/guide
+- Price: Free plan available. Pro is $2.99 a month with a 7-day free trial. Free includes 400 photos a month.
+
+Resize or compress product images, with originals kept.
+
+Resize product photos to one shape, or compress images to WebP or JPEG. Originals can be restored.
+
+Fitframe puts product photos on one canvas size, so collection grids line up. Pick a ratio or an exact size and whether the photo fits on a background or fills the canvas. The background can be a color, a two-color gradient, the photo's edge color or a blurred copy of the photo; transparent PNG and WebP stay transparent. Color profiles are kept; originals stay in Files for Restore. On Pro: trim to a margin, scheduled runs, new uploads, alt text and file names in bulk.
+
+Features:
+- See progress on every screen: photos done, photos left, pause and resume
+- Preview a whole collection page before and after, not one photo at a time
+- Bulk upload photos matched by SKU, barcode or handle, with a preview and undo
+- Fill empty space with a blurred copy of the photo, or a color
+- Compress only: same width and height, saved as WebP or JPEG at your quality
+
+Plans (pricing cards on the Shopify App Store listing, 28 Dec 2026):
+- Free: 400 images, renewed every month; Eight ratios or an exact size; Filters by vendor, type and status; Ratio and channel size checks; Restore originals; WebP output and size estimate; Count-first dry run, report CSV; AVIF and HEIC originals
+- Pro: Everything in Free; Unlimited images; Scheduled runs, new uploads; Trim to a target margin; Fix photos that fail channel checks; Solid backdrop color; Alt text and file names in bulk; Fill crop centered on the subject; Flat price, no usage-based charges
+
+Related guide: [Shopify product image size, and how to fix uneven aspect ratios](https://earntolink.com/guides/shopify-product-image-size/)
+
+## Stampix: Image Watermark
+
+- Page: https://earntolink.com/shopify-apps/stampix/
+- Shopify App Store: https://apps.shopify.com/stampix-image-watermark
+- Setup guide: https://watermark.earntolink.com/guide
+- Price: Free plan available. Pro is $2.99 a month with a 7-day free trial. Free includes 200 images a month.
+
+Add a text or logo watermark to product photos, originals kept.
+
+Watermark product photos in bulk with text or a logo. Every original is kept and can be restored.
+
+Stampix adds a text or logo watermark to product images. Your original stays in Shopify Files and can be restored on every plan, including Free. Badges in your store: sale, new, sold-out, a live price with the discount or amount saved, stickers, plus an AI image label. The watermark can also be shown only on your store pages, over the photo, leaving the image file unchanged; one button moves file watermarks to this mode. Uninstalling leaves no code in your theme.
+
+Features:
+- Store-only watermark: image files and shopping feed photos stay original
+- One button puts originals back and switches to the store-only watermark
+- Text or logo watermark on all product photos, chosen ones or a single photo
+- Badges: sale, new, sold-out, live amount and discount; incoming stock (Pro)
+- Image guard: blocks the context menu, dragging and save shortcuts; status page
+
+Plans (pricing cards on the Shopify App Store listing, 28 Dec 2026):
+- Free: 200 images, renewed every month; Restore originals, switch to store-only; 10 positions, templates, tiled pattern; Sale, new, sold-out, discount badges; 8 of 20 stickers, AI image label; 1 scheduled badge, photo scope; 3 collection presets; AVIF and HEIC originals
+- Pro: Everything in Free; Auto watermark on uploads, no image cap; Dated campaigns and scheduled badges; Unlimited presets, 20 stickers; Low-stock, incoming, custom badges; Tag, vendor, type, price, AI label rules; Text and logo in one mark; 7 fonts, watermark images in Files; Flat price, no usage-based charges
+
+Related guide: [How to add a watermark to Shopify product images](https://earntolink.com/guides/shopify-watermark-product-images/)
+
+## Borderly: Country & IP Blocker
+
+- Page: https://earntolink.com/shopify-apps/borderly/
+- Shopify App Store: https://apps.shopify.com/borderly-country-blocker
+- Setup guide: https://blocker.earntolink.com/guide
+- Price: Free plan available. Pro is $2.99 a month with a 7-day free trial. Free blocks any number of countries and includes IP block lists and a team IP allow-list.
+
+Block countries, IPs and bots; search engines stay welcome.
+
+Block countries and IPs with a block page or redirect. Search engines and checkout stay open.
+
+Borderly is a country and IP blocker: visitors from countries you choose see a block page with your own title and message. Search engines always get through; account, policy and password pages are never covered. Orders Shopify marks as risky are listed on every plan; Pro can hold, tag or cancel them. A check card shows if blocking is on, the app embed is live and when a visit was last blocked. Export and import your rules as a file, or paste country codes and IP lists.
+
+Features:
+- Block countries and IP addresses with a block page; preview mode blocks nobody
+- Before you save, see how many recent visits the new rules would block
+- Geoblocking: add every country you don't ship to the block list in one click
+- Checkout rules by state, postal code, PO box and email domain (Pro)
+- Bot blocker (Pro): User-Agent and referrer rules; browser check for hosting, Tor
+
+Plans (pricing cards on the Shopify App Store listing, 28 Dec 2026):
+- Free: No limit on visits or blocked countries; Rule simulator, preview-only mode; Image and text copy protection; 30-day blocked-visit list, summary; Sign-up bursts, hosting visit count; IP allow and block lists; Your own block page title and message; Risky order list
+- Pro: Everything in Free; Country redirects, per-product limits; Checkout: country, state, ZIP, PO box; Tag or delete sign-up burst accounts; Scheduled blocking, allow-list mode; Block bots, hosting and cloud networks; 90-day blocked-visit log and CSV; Hold, tag or cancel risky orders; Flat price, no usage-based charges
+
+Related guide: [How to block countries on Shopify (checkout or the whole store)](https://earntolink.com/guides/shopify-block-countries/)
+
+## Realsold: Sales Popup & FOMO
+
+- Page: https://earntolink.com/shopify-apps/realsold/
+- Shopify App Store: https://apps.shopify.com/realsold-sales-popup
+- Setup guide: https://salespopup.earntolink.com/guide
+- Price: Free plan available. Pro is $2.99 a month with a 7-day free trial. Free includes every popup type, 3 countdown timers, country rules and one A/B test at a time.
+
+Social proof popups from real orders, anonymized.
+
+Real recent orders as popups, plus shipping cutoff and holiday countdowns, never invented.
+
+Realsold shows a small popup such as 'Someone in Berlin bought The Complete Snowboard' from real orders. It keeps only the product, city or country and time; no names, emails or addresses, and events are deleted after 30 days. Also: a free shipping progress bar, a sold-in-24-hours block and card badges (Pro), low-stock popups, a sale countdown, trust badges and an announcement bar. Uninstalling leaves no code in your theme.
+
+Features:
+- Popups from real orders only, never invented; hidden when there are none
+- Show a row of top sellers from the last 7 days of real orders
+- Product proof block: stock, purchases, cart adds and review stars, real data
+- Season countdowns to your order-by date; campaigns start and stop by date
+- Show how many real orders went to the shopper's country in the last 7 days
+
+Plans (pricing cards on the Shopify App Store listing, 28 Dec 2026):
+- Free: No visitor or impression limits; Low-stock, bought-recently, cart popups; Sold in 24 hours, cutoff, proof blocks; Hide products, choose pages, devices; 3 sale countdown timers; One A/B test against no popup; Show only in chosen countries; Stats, orders after clicks (30 days)
+- Pro: Everything in Free; By UTM, new or returning visitors; Flat price, no usage-based charges; 12-month stats, A/B results, CSV; Popup text per language; Timing by page type, weekday, hour; 4+ timers, product/collection timers; Card badges, quick add from popup; 8 popup designs, weekly results mail
+
+Related guide: [How to add a recent sales popup to Shopify, using real orders](https://earntolink.com/guides/shopify-recent-sales-popup/)
