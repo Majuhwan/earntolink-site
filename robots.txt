@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://earntolink.com/sitemap.xml
+Sitemap: https://earntolink.com/help/sitemap.xml
