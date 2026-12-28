@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>如何找到經過測試的 IBAN、郵遞區號或電子郵件規則運算式 · Dev Tray</title>
+<meta name="description" content="表單欄位需要一個規則運算式，您不想相信來路不明的程式碼片段，這類片段常會漏掉有效值，或在長輸入上卡住。">
+<link rel="canonical" href="https://earntolink.com/help/zh-Hant/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="ja" href="https://earntolink.com/help/ja/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="zh-Hans" href="https://earntolink.com/help/zh/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="zh-Hant" href="https://earntolink.com/help/zh-Hant/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="de" href="https://earntolink.com/help/de/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="fr" href="https://earntolink.com/help/fr/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/dev-tray/how-to-find-tested-regex/">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../../zh-Hant/">EarnToLink 說明</a>
+<nav><a href="../../../zh-Hant/">所有應用程式</a><a href="../../../zh-Hant/support/">支援</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../">Dev Tray</a></p>
+<h1>如何找到經過測試的 IBAN、郵遞區號或電子郵件規則運算式</h1>
+<p class="tagline">表單欄位需要一個規則運算式，您不想相信來路不明的程式碼片段，這類片段常會漏掉有效值，或在長輸入上卡住。</p>
+<article class="topic"><ol><li>開啟 Dev Tray，在「參考資料」下選取「規則運算式庫」，或按 Ctrl+K 並輸入 規則運算式。</li><li>輸入需要的內容，例如 iban de 或 郵遞區號，或選取一個分類。每個模式都會列出必須比對和不能比對的範例。全部 524 個都經過測試，並檢查過會變慢的巢狀重複。</li><li>在「用自己的文字測試」下輸入自己的值，然後選取「複製模式」或「在規則運算式測試器中開啟」。在命令列中執行 devtray regexlib --json。</li></ol></article>
+<figure><img class="shot" src="../../../img/dev-tray/regex.png" alt="選取 IBAN 模式、顯示範例並測試輸入值的 Dev Tray 規則運算式庫" loading="lazy"></figure>
+<p><a class="store" href="https://apps.microsoft.com/detail/9PK75HLBW84Z?cid=help_dev-tray"><picture><source srcset="../../../badges/zh-Hant-light.svg" media="(prefers-color-scheme: dark)"><img src="../../../badges/zh-Hant-dark.svg" alt="從 Microsoft Store 取得" width="161" height="44"></picture></a></p>
+<p class="muted"><a href="../">Dev Tray · 說明</a></p>
+
+</main>
+<footer class="foot"><div class="wrap">
+<p class="langs"><a href="../../../en/dev-tray/how-to-find-tested-regex/" hreflang="en">English</a> · <a href="../../../ko/dev-tray/how-to-find-tested-regex/" hreflang="ko">한국어</a> · <a href="../../../ja/dev-tray/how-to-find-tested-regex/" hreflang="ja">日本語</a> · <a href="../../../zh/dev-tray/how-to-find-tested-regex/" hreflang="zh-Hans">简体中文</a> · <span aria-current="true">繁體中文</span> · <a href="../../../de/dev-tray/how-to-find-tested-regex/" hreflang="de">Deutsch</a> · <a href="../../../fr/dev-tray/how-to-find-tested-regex/" hreflang="fr">Français</a> · <a href="../../../es/dev-tray/how-to-find-tested-regex/" hreflang="es">Español</a> · <a href="../../../pt/dev-tray/how-to-find-tested-regex/" hreflang="pt-BR">Português</a> · <a href="../../../it/dev-tray/how-to-find-tested-regex/" hreflang="it">Italiano</a> · <a href="../../../ru/dev-tray/how-to-find-tested-regex/" hreflang="ru">Русский</a> · <a href="../../../pl/dev-tray/how-to-find-tested-regex/" hreflang="pl">Polski</a> · <a href="../../../id/dev-tray/how-to-find-tested-regex/" hreflang="id">Bahasa Indonesia</a> · <a href="../../../nl/dev-tray/how-to-find-tested-regex/" hreflang="nl">Nederlands</a> · <a href="../../../tr/dev-tray/how-to-find-tested-regex/" hreflang="tr">Türkçe</a></p>
+<p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
+</div></footer>
+</body>
+</html>

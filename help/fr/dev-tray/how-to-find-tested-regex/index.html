@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comment trouver une regex testée pour les IBAN, codes postaux ou adresses e-mail · Dev Tray</title>
+<meta name="description" content="Il vous faut une expression régulière pour un champ de formulaire, sans faire confiance à un extrait pris au hasard qui rate des valeurs valides ou se bloque sur une longue saisie.">
+<link rel="canonical" href="https://earntolink.com/help/fr/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="ja" href="https://earntolink.com/help/ja/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="zh-Hans" href="https://earntolink.com/help/zh/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="zh-Hant" href="https://earntolink.com/help/zh-Hant/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="de" href="https://earntolink.com/help/de/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="fr" href="https://earntolink.com/help/fr/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/dev-tray/how-to-find-tested-regex/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/dev-tray/how-to-find-tested-regex/">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../../fr/">Aide EarnToLink</a>
+<nav><a href="../../../fr/">Toutes les applications</a><a href="../../../fr/support/">Assistance</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../">Dev Tray</a></p>
+<h1>Comment trouver une regex testée pour les IBAN, codes postaux ou adresses e-mail</h1>
+<p class="tagline">Il vous faut une expression régulière pour un champ de formulaire, sans faire confiance à un extrait pris au hasard qui rate des valeurs valides ou se bloque sur une longue saisie.</p>
+<article class="topic"><ol><li>Ouvrez Dev Tray et sélectionnez Bibliothèque de regex sous Référence, ou appuyez sur Ctrl+K et tapez regex.</li><li>Tapez ce qu’il vous faut, par exemple iban de ou code postal, ou choisissez une catégorie. Chaque modèle montre les exemples qu’il doit reconnaître et ceux qu’il doit refuser. Les 524 sont testés et vérifiés contre les répétitions imbriquées lentes.</li><li>Tapez votre propre valeur sous Essayez votre texte, puis sélectionnez Copier le modèle ou Ouvrir dans le testeur. En ligne de commande, lancez devtray regexlib --json.</li></ol></article>
+<figure><img class="shot" src="../../../img/dev-tray/regex.png" alt="Bibliothèque de regex de Dev Tray avec le modèle IBAN sélectionné, ses exemples et une valeur en test" loading="lazy"></figure>
+<p><a class="store" href="https://apps.microsoft.com/detail/9PK75HLBW84Z?cid=help_dev-tray"><picture><source srcset="../../../badges/fr-light.svg" media="(prefers-color-scheme: dark)"><img src="../../../badges/fr-dark.svg" alt="Obtenir dans le Microsoft Store" width="161" height="44"></picture></a></p>
+<p class="muted"><a href="../">Dev Tray · Aide</a></p>
+
+</main>
+<footer class="foot"><div class="wrap">
+<p class="langs"><a href="../../../en/dev-tray/how-to-find-tested-regex/" hreflang="en">English</a> · <a href="../../../ko/dev-tray/how-to-find-tested-regex/" hreflang="ko">한국어</a> · <a href="../../../ja/dev-tray/how-to-find-tested-regex/" hreflang="ja">日本語</a> · <a href="../../../zh/dev-tray/how-to-find-tested-regex/" hreflang="zh-Hans">简体中文</a> · <a href="../../../zh-Hant/dev-tray/how-to-find-tested-regex/" hreflang="zh-Hant">繁體中文</a> · <a href="../../../de/dev-tray/how-to-find-tested-regex/" hreflang="de">Deutsch</a> · <span aria-current="true">Français</span> · <a href="../../../es/dev-tray/how-to-find-tested-regex/" hreflang="es">Español</a> · <a href="../../../pt/dev-tray/how-to-find-tested-regex/" hreflang="pt-BR">Português</a> · <a href="../../../it/dev-tray/how-to-find-tested-regex/" hreflang="it">Italiano</a> · <a href="../../../ru/dev-tray/how-to-find-tested-regex/" hreflang="ru">Русский</a> · <a href="../../../pl/dev-tray/how-to-find-tested-regex/" hreflang="pl">Polski</a> · <a href="../../../id/dev-tray/how-to-find-tested-regex/" hreflang="id">Bahasa Indonesia</a> · <a href="../../../nl/dev-tray/how-to-find-tested-regex/" hreflang="nl">Nederlands</a> · <a href="../../../tr/dev-tray/how-to-find-tested-regex/" hreflang="tr">Türkçe</a></p>
+<p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
+</div></footer>
+</body>
+</html>

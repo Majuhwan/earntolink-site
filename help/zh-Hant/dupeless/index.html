@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dupeless · 說明</title>
-<meta name="description" content="Dupeless · 說明">
+<title>Dupeless: 重複檔案搜尋與清理 · 說明</title>
+<meta name="description" content="尋找重複檔案、相似相片和舊的大型檔案，掃描一次就顯示能釋放多少空間，多餘的檔案移到資源回收筒，支援復原。Pro 為一次買斷。尋找重複檔案和大型檔案免費。">
 <link rel="canonical" href="https://earntolink.com/help/zh-Hant/dupeless/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/dupeless/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/dupeless/">
@@ -16,7 +16,77 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/dupeless/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/dupeless/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/dupeless/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/dupeless/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/dupeless/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/dupeless/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/dupeless/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/dupeless/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/dupeless/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Dupeless",
+   "url": "https://earntolink.com/help/zh-Hant/dupeless/",
+   "description": "尋找重複檔案、相似相片和舊的大型檔案，掃描一次就顯示能釋放多少空間，多餘的檔案移到資源回收筒，支援復原。Pro 為一次買斷。尋找重複檔案和大型檔案免費。",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "UtilitiesApplication",
+   "inLanguage": "zh-Hant",
+   "downloadUrl": "https://apps.microsoft.com/detail/9N5BH090N0R8?cid=help_dupeless",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "如何在其他電腦上或重新安裝後還原 Pro？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "以購買時的帳戶登入 Microsoft Store → 「說明」>「還原購買」"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何申請退款？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "在 account.microsoft.com > 訂單記錄 中申請"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "需要連線嗎？我的資料會被傳送嗎？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "僅在 Microsoft Store 購買和更新時需要"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何更新應用程式？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > 「媒體櫃」>「取得更新」"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,9 +96,11 @@
 <main class="wrap">
 <p class="crumb"><a href="../">所有應用程式</a></p>
 <h1>Dupeless <span class="sub">說明</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9N5BH090N0R8">從 Microsoft Store 取得</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9N5BH090N0R8?cid=help_dupeless"><picture><source srcset="../../badges/zh-Hant-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/zh-Hant-dark.svg" alt="從 Microsoft Store 取得" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>操作指南</h2><ul class="plain"><li><a href="how-to-find-duplicate-photos/">如何在 Windows 上尋找重複和相似的相片</a></li><li><a href="how-to-delete-duplicate-files/">如何在 Windows 上刪除重複檔案</a></li><li><a href="how-to-find-duplicate-folders/">如何在 Windows 上尋找相同的資料夾</a></li></ul></section>
 <nav class="toc"><a href="#how">使用方式</a><a href="#features">功能</a><a href="#faq">常見問題</a><a href="#trouble">疑難排解</a><a href="#contact">聯絡支援</a></nav>
 <section id="how"><h2>使用方式</h2>
+<h3 class="group" id="sec-duplicates">重複檔案</h3>
 <article class="topic" id="find"><h3>尋找重複檔案</h3><ol>
 <li>新增一個或多個資料夾，然後開始尋找。</li>
 <li>依內容 (SHA-256) 比對，只有完全相同的檔案才會分組。</li>
@@ -38,28 +110,57 @@
 <li>每組至少保留一個檔案。</li>
 </ol></article>
 <article class="topic" id="clean"><h3>清理重複項目</h3><ol>
-<li>選取「移至資源回收筒」。可從 Windows 資源回收筒還原。</li>
-<li>免費版每天最多 20 個，剩餘數量顯示在結果上方。</li>
+<li>選取「移至資源回收筒」。</li>
+<li>可從 Windows 資源回收筒還原。</li>
+</ol></article>
+<article class="topic" id="speed20"><h3>更快的第二次尋找、檔案總管選單、鍵盤</h3><ol>
+<li>如果尋找中斷（電腦關機），選取「繼續」即可得到相同的結果。</li>
+<li>在檔案總管中以滑鼠右鍵按一下資料夾或磁碟機，選擇「用 Dupeless 尋找重複檔案」（Windows 11：第一層選單）。</li>
+<li>鍵盤：Ctrl+K 命令搜尋，Ctrl+Enter 開始，Alt+↑/↓ 下一組，Delete 資源回收筒，Ctrl+/ 所有快速鍵。</li>
+</ol></article>
+<h3 class="group" id="sec-folders">資料夾和相片</h3>
+<article class="topic" id="folders20"><h3>尋找相同的資料夾</h3><ol>
+<li>選取「完全相同的資料夾」，新增資料夾（例如一個磁碟機），然後選取「尋找相同資料夾」。</li>
+<li>保留路徑最短的資料夾，其餘的會被標記。</li>
+</ol></article>
+<article class="topic" id="compare20"><h3>比較兩個資料夾</h3><ol>
+<li>選取「比較兩個資料夾」，選擇資料夾 A 和資料夾 B（例如一個資料夾及其備份），然後選取「比較」。</li>
+</ol></article>
+<article class="topic" id="similar"><h3>尋找相似相片</h3><ol>
+<li>選取「相似相片」，新增資料夾（例如「圖片」），然後選取「尋找相似相片」。</li>
+<li>最清晰、最大的相片標為「最佳」。</li>
+<li>選取「保留最佳」，然後把其餘相片移至資源回收筒。</li>
+</ol></article>
+<article class="topic" id="empty"><h3>清理空資料夾</h3><ol>
+<li>選取「空資料夾」，新增資料夾，然後選取「尋找空資料夾」。</li>
+<li>取消勾選要保留的資料夾，把其餘的移到資源回收筒</li>
+</ol></article>
+<h3 class="group" id="sec-pro">Pro</h3>
+<article class="topic" id="pro11"><h3>規則、硬連結等</h3><ol>
+<li>自動選取 › 選取規則：排列規則順序，新增偏好資料夾（保留其中檔案）和受保護資料夾（永不選取）。</li>
+<li>更多 › 取代為硬連結：在 NTFS 磁碟機上，每個副本保留名稱和資料夾，磁碟只存一份。</li>
+<li>更多 › 匯出 CSV 會把所有群組儲存為清單。</li>
 </ol></article>
 </section>
-<section id="features"><h2>功能</h2><ul><li>內容完全一致（SHA-256）</li><li>自動選擇規則</li><li>一定保留一個</li><li>安全刪除到資源回收筒（免費：每天 20 個）</li><li>離線、無廣告</li><li>免費：搜尋不限，每天清理 20 個檔案 · Pro：清理不限</li></ul></section>
+<section id="features"><h2>功能</h2><ul><li>用 SHA-256 比較內容的重複檔案尋找</li><li>整理 Google 相簿 Takeout ZIP，去掉各相簿裡的重複副本，每張相片依拍攝日期只儲存一次</li><li>每組都有一行說明為何相同，例如位元組完全相同、連拍間隔 0.4 秒</li><li>掃描一次，用一個數字顯示能釋放的空間</li><li>相似相片，包括 HEIC 和 RAW，依清晰度和曝光選出最好的一張</li><li>找出整體相同的資料夾</li><li>舊的大型檔案和「下載」中的舊安裝程式</li><li>相似影片和不同位元速率的同一首歌</li><li>逐一比較兩個資料夾的檔案</li><li>找出並刪除空資料夾</li><li>保留最舊、最新、最短路徑或原始名稱的快速選擇</li><li>每組至少保留一個</li><li>OneDrive、Google Drive 和 Dropbox 檔案在清理前標出</li><li>資源回收筒清理和復原</li><li>下次尋找時略過未變動的檔案</li><li>檔案總管選單中的「用 Dupeless 尋找重複檔案」</li></ul></section>
 <section id="faq"><h2>常見問題</h2>
-<details id="q-pro"><summary>什麼是 Pro？</summary><p>Pro 是在 Microsoft Store 中一次性購買的附加元件，不是訂閱。可在使用同一 Microsoft 帳戶登入的 Windows 電腦上使用。</p></details>
-<details id="q-restore"><summary>如何在其他電腦上或重新安裝後還原 Pro？</summary><p>使用購買時的帳戶登入 Microsoft Store，然後選取「說明」&gt;「還原購買」。</p></details>
-<details id="q-refund"><summary>如何申請退款？</summary><p>付款和退款由 Microsoft 處理。前往 account.microsoft.com &gt;「訂單記錄」，選取訂單並申請退款。適用 Microsoft 退款政策。</p></details>
-<details id="q-offline"><summary>需要連線嗎？我的資料會被傳送嗎？</summary><p>不需要。檔案和輸入內容僅在此電腦上處理，不會上傳。沒有帳戶、廣告或追蹤。僅在 Microsoft Store 購買和更新時使用網路。</p></details>
-<details id="q-update"><summary>如何更新應用程式？</summary><p>Microsoft Store 會自動安裝更新。若要立即檢查，請開啟 Microsoft Store &gt;「媒體櫃」，然後選取「取得更新」。</p></details></section>
+<details id="q-restore"><summary>如何在其他電腦上或重新安裝後還原 Pro？</summary><p>以購買時的帳戶登入 Microsoft Store → 「說明」&gt;「還原購買」</p></details>
+<details id="q-refund"><summary>如何申請退款？</summary><p>在 account.microsoft.com &gt; 訂單記錄 中申請</p></details>
+<details id="q-offline"><summary>需要連線嗎？我的資料會被傳送嗎？</summary><p>僅在 Microsoft Store 購買和更新時需要</p></details>
+<details id="q-update"><summary>如何更新應用程式？</summary><p>Microsoft Store &gt; 「媒體櫃」&gt;「取得更新」</p></details></section>
 <section id="trouble"><h2>疑難排解</h2>
-<details id="q-notfound"><summary>相似相片未被識別為重複項目。</summary><p>只有內容完全相同的檔案才算重複。調整過大小或編輯過的副本內容不同。隱藏檔案、捷徑和小於最小大小的檔案也會被略過。</p></details>
-<details id="q-slow"><summary>處理速度慢。</summary><p>大型檔案或大量檔案需要更長時間。請關閉其他佔用資源的應用程式，筆電請接上電源，並在工作完成前避免電腦進入睡眠。</p></details>
-<details id="q-proLocked"><summary>已購買 Pro，但功能仍被鎖定。</summary><p>選取「說明」&gt;「還原購買」。請確認 Microsoft Store 已使用購買時的帳戶登入。剛購買後，確認可能需要幾分鐘。</p></details>
-<details id="q-language"><summary>如何變更應用程式語言？</summary><p>應用程式會跟隨 Windows 顯示語言。在「設定」&gt;「時間與語言」&gt;「語言與地區」中變更，然後重新啟動應用程式。</p></details>
-<details id="q-reset"><summary>應用程式無法啟動或沒有回應。</summary><p>關閉並重新開啟應用程式。如果問題仍存在，請前往「設定」&gt;「應用程式」&gt;「已安裝的應用程式」，開啟此應用程式的「進階選項」並選取「修復」。「重設」也會清除應用程式設定。</p></details></section>
+<details id="q-notfound"><summary>相似相片未被識別為重複項目。</summary><p>隱藏檔案、捷徑和小於最小大小的檔案會被略過。</p></details>
+<details id="q-slow"><summary>處理速度慢。</summary><p>關閉其他耗用資源的應用程式，筆電保持接上電源</p></details>
+<details id="q-proLocked"><summary>已購買 Pro，但功能仍被鎖定。</summary><p>以購買時的帳戶登入 Microsoft Store → 「說明」&gt;「還原購買」</p></details>
+<details id="q-language"><summary>如何變更應用程式語言？</summary><p>在 Windows「設定」&gt;「時間與語言」&gt;「語言與地區」中變更，再重新啟動應用程式</p></details>
+<details id="q-reset"><summary>應用程式無法啟動或沒有回應。</summary><p>重新開啟應用程式，或選取「設定」&gt;「應用程式」&gt;「已安裝的應用程式」&gt;「進階選項」&gt;「修復」</p></details>
+<details id="q-cloud"><summary>略過了部分 OneDrive 檔案。</summary><p>若要包含，請在檔案總管中以滑鼠右鍵按一下資料夾，選取「永遠保留在此裝置上」。</p></details>
+<details id="q-hardlink"><summary>部分副本沒有取代為硬連結。</summary><p>硬連結只能在同一 NTFS（或 ReFS）磁碟機上的檔案之間使用。</p></details></section>
 <section id="contact" class="contact"><h2>聯絡支援</h2><p>請傳送郵件至 hello@earntolink.com，並註明應用程式名稱和版本。在應用程式中使用「說明」&gt;「聯絡支援」會自動填入這些資訊。</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BDupeless%5D%20Support">傳送郵件</a> <a href="privacy/">隱私權政策</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/dupeless/" hreflang="en">English</a> · <a href="../../ko/dupeless/" hreflang="ko">한국어</a> · <a href="../../ja/dupeless/" hreflang="ja">日本語</a> · <a href="../../zh/dupeless/" hreflang="zh-Hans">简体中文</a> · <span aria-current="true">繁體中文</span> · <a href="../../de/dupeless/" hreflang="de">Deutsch</a> · <a href="../../fr/dupeless/" hreflang="fr">Français</a> · <a href="../../es/dupeless/" hreflang="es">Español</a> · <a href="../../pt/dupeless/" hreflang="pt-BR">Português</a> · <a href="../../it/dupeless/" hreflang="it">Italiano</a></p>
+<p class="langs"><a href="../../en/dupeless/" hreflang="en">English</a> · <a href="../../ko/dupeless/" hreflang="ko">한국어</a> · <a href="../../ja/dupeless/" hreflang="ja">日本語</a> · <a href="../../zh/dupeless/" hreflang="zh-Hans">简体中文</a> · <span aria-current="true">繁體中文</span> · <a href="../../de/dupeless/" hreflang="de">Deutsch</a> · <a href="../../fr/dupeless/" hreflang="fr">Français</a> · <a href="../../es/dupeless/" hreflang="es">Español</a> · <a href="../../pt/dupeless/" hreflang="pt-BR">Português</a> · <a href="../../it/dupeless/" hreflang="it">Italiano</a> · <a href="../../ru/dupeless/" hreflang="ru">Русский</a> · <a href="../../pl/dupeless/" hreflang="pl">Polski</a> · <a href="../../id/dupeless/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/dupeless/" hreflang="nl">Nederlands</a> · <a href="../../tr/dupeless/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

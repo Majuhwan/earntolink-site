@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quietcut · 帮助</title>
-<meta name="description" content="Quietcut · 帮助">
+<title>Quietcut: 视频剪辑，自动去除静音 · 帮助</title>
+<meta name="description" content="剪掉视频中的静音和口头禅，保留画面在动的部分，添加字幕并制作竖屏片段，没有水印。Pro 为一次性购买。">
 <link rel="canonical" href="https://earntolink.com/help/zh/quietcut/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/quietcut/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/quietcut/">
@@ -16,7 +16,85 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/quietcut/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/quietcut/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/quietcut/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/quietcut/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/quietcut/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/quietcut/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/quietcut/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/quietcut/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/quietcut/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Quietcut",
+   "url": "https://earntolink.com/help/zh/quietcut/",
+   "description": "剪掉视频中的静音和口头禅，保留画面在动的部分，添加字幕并制作竖屏片段，没有水印。Pro 为一次性购买。",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "UtilitiesApplication",
+   "inLanguage": "zh-Hans",
+   "downloadUrl": "https://apps.microsoft.com/detail/9NJN7LW1QLWT?cid=help_quietcut",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "如何在其他电脑上或重新安装后恢复 Pro？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "用购买时的帐户登录 Microsoft Store → “帮助” > “恢复购买”"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何申请退款？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "在 account.microsoft.com > 订单历史记录 中申请"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "需要联网吗？我的数据会被发送吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "仅在 Microsoft Store 购买、更新以及部分功能首次下载模型时需要"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "支持哪些文件格式？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "打开：MP4、MOV、MKV、MP3、WAV、M4A 等 Windows 可播放的视频和音频。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何更新应用？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > “库” > “获取更新”"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,41 +104,70 @@
 <main class="wrap">
 <p class="crumb"><a href="../">所有应用</a></p>
 <h1>Quietcut <span class="sub">帮助</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9NJN7LW1QLWT">从 Microsoft Store 获取</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9NJN7LW1QLWT?cid=help_quietcut"><picture><source srcset="../../badges/zh-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/zh-dark.svg" alt="从 Microsoft Store 获取" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>操作指南</h2><ul class="plain"><li><a href="how-to-remove-silence/">如何在 Windows 上去掉视频里的静音</a></li><li><a href="how-to-cut-video-by-text/">如何在 Windows 上按文字剪辑视频</a></li><li><a href="how-to-compress-video-to-size/">如何在 Windows 上把视频压缩到指定大小</a></li><li><a href="how-to-reduce-background-noise/">如何去除视频或录音中的背景噪音</a></li></ul></section>
 <nav class="toc"><a href="#how">使用方法</a><a href="#features">功能</a><a href="#faq">常见问题</a><a href="#trouble">疑难解答</a><a href="#contact">联系支持</a></nav>
 <section id="how"><h2>使用方法</h2>
+<h3 class="group" id="sec-cut">剪切</h3>
 <article class="topic" id="silence"><h3>剪掉静音</h3><ol>
-<li>打开录制文件。会自动找到静音。</li>
-<li>选择预设（紧凑、普通、宽松）或设置阈值、最短静音和前后留白。节省的时间会立即更新。</li>
+<li>打开录制文件。</li>
+<li>选择预设（紧凑、普通、宽松）或设置阈值、最短静音和前后留白。</li>
+</ol></article>
+<article class="topic" id="textcut"><h3>按文字剪切</h3><ol>
+<li>打开录制，在“按文字剪切”下选择“转录”。</li>
+<li>单击一个词，Shift+单击选择更多，然后按 Delete：这些词会从视频中剪掉。</li>
+<li>这些剪切会与其他剪切一起显示在时间线上，可以撤销，并用于每次导出。</li>
+</ol></article>
+<article class="topic" id="multitrack"><h3>同一次录制的多条音轨</h3><ol>
+<li>添加同一次录制的所有文件：每人一个麦克风，以及摄像机。</li>
+<li>打开“所有文件在同一位置剪切”。</li>
+<li>导出：所有文件剪切位置相同、长度相同，在视频剪辑软件中各音轨保持同步。</li>
 </ol></article>
 <article class="topic" id="review"><h3>检查和调整剪切</h3><ol>
-<li>播放预览时会跳过剪掉的部分。J/K/L 播放，C 剪切或保留，I/O/X 剪切范围。</li>
-<li>Pro：还可查找 9 种语言的口头禅（嗯、呃）。语音识别在本机进行。</li>
+<li>播放预览时会跳过剪掉的部分。</li>
+<li>J/K/L 播放，C 剪切或保留，I/O/X 剪切范围。</li>
+<li>查找“嗯”“呃”等口头禅</li>
+</ol></article>
+<article class="topic" id="lossless"><h3>无损剪切视频</h3><ol>
+<li>打开“无损剪切”，选择“打开视频”，或将视频拖入窗口。</li>
+<li>在区段开始处选择“设为起点”(I)，在结束处选择“设为终点”(O)，然后选择“添加区段”。</li>
+<li>在“输出”中选择保留或删除、一个文件或每段一个文件以及格式，然后选择“导出”。</li>
+</ol></article>
+<h3 class="group" id="sec-cleanExport">清理声音和导出</h3>
+<article class="topic" id="podcast"><h3>整理播客</h3><ol>
+<li>打开录音，然后在工具栏上选择“整理播客”。</li>
+<li>检查剪切后导出 MP3 或 MP4。</li>
+</ol></article>
+<article class="topic" id="hum"><h3>去除嗡声</h3><ol>
+<li>在“整理音频”中，将“去除嗡声（50/60 Hz）”设为自动、50 Hz 或 60 Hz（录音地点的电源频率）。</li>
+<li>与“减少背景噪音”和“统一响度”一起使用</li>
 </ol></article>
 <article class="topic" id="export"><h3>导出</h3><ol>
-<li>选择“导出”，选择 MP4、仅音频或 SRT 字幕。免费版最多 15 分钟的文件。</li>
-<li>Pro：导出 Final Cut Pro、DaVinci Resolve (FCPXML)、Premiere Pro (XML) 或 EDL 剪辑列表，并批量处理多个录制。</li>
+<li>选择“导出”，然后选择 MP4、仅音频（MP3、M4A、WAV、FLAC）或 SRT 字幕。</li>
+</ol></article>
+<article class="topic" id="tools"><h3>剪切、压缩或转换视频</h3><ol>
+<li>在侧边栏选择“快速工具”，然后选择工具：剪切、压缩、转换、视频转 MP3、合并、裁剪、旋转、音量或降噪。</li>
+<li>添加文件并选择“开始”。</li>
 </ol></article>
 </section>
-<section id="features"><h2>功能</h2><ul><li>立即找到静音，用本机语音识别找到口头禅（口头禅：Pro）</li><li>波形时间线：保留、剪切、调整、手动添加，撤销重做</li><li>跳过剪切处的预览，J/K/L 键盘编辑</li><li>导出 MP4（逐帧精确或智能剪切）、音频和 SRT 字幕（免费：15 分钟以内的文件）</li><li>Final Cut、DaVinci Resolve、Premiere Pro 和 EDL 剪辑列表（Pro）</li><li>批量处理，离线，无需账户，Pro 一次买断（批量处理：Pro）</li></ul></section>
+<section id="features"><h2>功能</h2><ul><li>去除视频、录音和音频文件中的静音</li><li>剪掉重说的段落</li><li>保留画面在动的部分，打字和点击都留着</li><li>长停顿缩短或加速，不必剪掉</li><li>每个剪切点的声音平滑过渡</li><li>根据语音生成字幕并烧录进视频</li><li>竖屏 9:16、1:1 和 4:5 导出</li><li>根据剪辑生成 YouTube 章节</li><li>查找 9 种语言的口头禅</li><li>一步清理播客的静音、噪音和响度</li><li>按文字剪辑</li><li>无损剪辑和拆分</li><li>把视频压缩到 8 到 500 MB 的目标大小</li><li>无水印导出</li><li>编辑随时保存，崩溃后可恢复</li></ul></section>
 <section id="faq"><h2>常见问题</h2>
-<details id="q-pro"><summary>什么是 Pro？</summary><p>Pro 是在 Microsoft Store 中一次性购买的附加组件，不是订阅。可在使用同一 Microsoft 帐户登录的 Windows 电脑上使用。</p></details>
-<details id="q-restore"><summary>如何在其他电脑上或重新安装后恢复 Pro？</summary><p>使用购买时的帐户登录 Microsoft Store，然后选择“帮助”&gt;“恢复购买”。</p></details>
-<details id="q-refund"><summary>如何申请退款？</summary><p>付款和退款由 Microsoft 处理。前往 account.microsoft.com &gt;“订单历史记录”，选择订单并申请退款。适用 Microsoft 退款政策。</p></details>
-<details id="q-offlineDownload"><summary>需要联网吗？我的数据会被发送吗？</summary><p>文件和输入内容仅在此电脑上处理，不会上传。部分功能首次使用时会下载一次模型或组件，之后可离线使用。没有帐户、广告或跟踪。</p></details>
-<details id="q-formats"><summary>支持哪些文件格式？</summary><p>打开：MP4、MOV、MKV、MP3、WAV、M4A 等 Windows 可播放的视频和音频。导出：MP4、M4A、MP3、WAV、FLAC、SRT，FCPXML、Premiere XML、EDL 需 Pro。</p></details>
-<details id="q-update"><summary>如何更新应用？</summary><p>Microsoft Store 会自动安装更新。要立即检查，请打开 Microsoft Store &gt;“库”，然后选择“获取更新”。</p></details></section>
+<details id="q-restore"><summary>如何在其他电脑上或重新安装后恢复 Pro？</summary><p>用购买时的帐户登录 Microsoft Store → “帮助” &gt; “恢复购买”</p></details>
+<details id="q-refund"><summary>如何申请退款？</summary><p>在 account.microsoft.com &gt; 订单历史记录 中申请</p></details>
+<details id="q-offlineDownload"><summary>需要联网吗？我的数据会被发送吗？</summary><p>仅在 Microsoft Store 购买、更新以及部分功能首次下载模型时需要</p></details>
+<details id="q-formats"><summary>支持哪些文件格式？</summary><p>打开：MP4、MOV、MKV、MP3、WAV、M4A 等 Windows 可播放的视频和音频。</p></details>
+<details id="q-update"><summary>如何更新应用？</summary><p>Microsoft Store &gt; “库” &gt; “获取更新”</p></details></section>
 <section id="trouble"><h2>疑难解答</h2>
-<details id="q-nopreview"><summary>预览没有画面。</summary><p>预览使用 Windows Media Foundation。HEVC 等部分编解码器需要 Microsoft Store 中的扩展。导出不受影响。</p></details>
-<details id="q-gpu"><summary>预览卡顿或画面异常。</summary><p>从电脑或显卡制造商处将显卡驱动更新到最新版本。笔记本电脑请连接电源适配器，并将电源模式设为“最佳性能”。</p></details>
-<details id="q-slow"><summary>处理速度慢。</summary><p>大文件或大量文件需要更长时间。请关闭其他占用资源的应用，笔记本电脑请接通电源，并在任务完成前防止电脑睡眠。</p></details>
-<details id="q-proLocked"><summary>已购买 Pro，但功能仍被锁定。</summary><p>选择“帮助”&gt;“恢复购买”。请确认 Microsoft Store 已使用购买时的帐户登录。刚购买后，确认可能需要几分钟。</p></details>
-<details id="q-reset"><summary>应用无法启动或无响应。</summary><p>关闭并重新打开应用。如果问题仍存在，请前往“设置”&gt;“应用”&gt;“安装的应用”，打开此应用的“高级选项”并选择“修复”。“重置”会同时清除应用设置。</p></details></section>
+<details id="q-nopreview"><summary>预览没有画面。</summary><p>HEVC 等部分编解码器需要 Microsoft Store 中的扩展。</p></details>
+<details id="q-gpu"><summary>预览卡顿或画面异常。</summary><p>更新显卡驱动程序，笔记本保持接通电源</p></details>
+<details id="q-slow"><summary>处理速度慢。</summary><p>关闭其他占用资源的应用，笔记本保持接通电源</p></details>
+<details id="q-proLocked"><summary>已购买 Pro，但功能仍被锁定。</summary><p>用购买时的帐户登录 Microsoft Store → “帮助” &gt; “恢复购买”</p></details>
+<details id="q-reset"><summary>应用无法启动或无响应。</summary><p>重新打开应用，或选择“设置” &gt; “应用” &gt; “已安装的应用” &gt; “高级选项” &gt; “修复”</p></details></section>
 <section id="contact" class="contact"><h2>联系支持</h2><p>请发送邮件至 hello@earntolink.com，并注明应用名称和版本。在应用中使用“帮助”&gt;“联系支持”会自动填入这些信息。</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BQuietcut%5D%20Support">发送邮件</a> <a href="privacy/">隐私政策</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/quietcut/" hreflang="en">English</a> · <a href="../../ko/quietcut/" hreflang="ko">한국어</a> · <a href="../../ja/quietcut/" hreflang="ja">日本語</a> · <span aria-current="true">简体中文</span> · <a href="../../zh-Hant/quietcut/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/quietcut/" hreflang="de">Deutsch</a> · <a href="../../fr/quietcut/" hreflang="fr">Français</a> · <a href="../../es/quietcut/" hreflang="es">Español</a> · <a href="../../pt/quietcut/" hreflang="pt-BR">Português</a> · <a href="../../it/quietcut/" hreflang="it">Italiano</a></p>
+<p class="langs"><a href="../../en/quietcut/" hreflang="en">English</a> · <a href="../../ko/quietcut/" hreflang="ko">한국어</a> · <a href="../../ja/quietcut/" hreflang="ja">日本語</a> · <span aria-current="true">简体中文</span> · <a href="../../zh-Hant/quietcut/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/quietcut/" hreflang="de">Deutsch</a> · <a href="../../fr/quietcut/" hreflang="fr">Français</a> · <a href="../../es/quietcut/" hreflang="es">Español</a> · <a href="../../pt/quietcut/" hreflang="pt-BR">Português</a> · <a href="../../it/quietcut/" hreflang="it">Italiano</a> · <a href="../../ru/quietcut/" hreflang="ru">Русский</a> · <a href="../../pl/quietcut/" hreflang="pl">Polski</a> · <a href="../../id/quietcut/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/quietcut/" hreflang="nl">Nederlands</a> · <a href="../../tr/quietcut/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

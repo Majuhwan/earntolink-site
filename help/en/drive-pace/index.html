@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Drive Pace · Help</title>
-<meta name="description" content="Drive Pace · Help">
+<title>Drive Pace: SSD Speed Test &amp; Health · Help</title>
+<meta name="description" content="Measure the real read and write speed of SSDs, hard drives and USB sticks, see why a USB port is slow, check drive health and spot fake USB sticks. Pro is a…">
 <link rel="canonical" href="https://earntolink.com/help/en/drive-pace/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/drive-pace/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/drive-pace/">
@@ -16,7 +16,77 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/drive-pace/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/drive-pace/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/drive-pace/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/drive-pace/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/drive-pace/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/drive-pace/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/drive-pace/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/drive-pace/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/drive-pace/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Drive Pace",
+   "url": "https://earntolink.com/help/en/drive-pace/",
+   "description": "Measure the real read and write speed of SSDs, hard drives and USB sticks, see why a USB port is slow, check drive health and spot fake USB sticks. Pro is a…",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "UtilitiesApplication",
+   "inLanguage": "en",
+   "downloadUrl": "https://apps.microsoft.com/detail/9NZCCGW4WKS7?cid=help_drive-pace",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I get Pro back on another PC or after reinstalling?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sign in to the Microsoft Store with the purchase account, then select Help > Restore purchase."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I get a refund?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Request it at account.microsoft.com > Order history."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the app need the internet? Is my data sent anywhere?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only for Microsoft Store purchases and updates."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I update the app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > Library > Get updates."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,36 +96,71 @@
 <main class="wrap">
 <p class="crumb"><a href="../">All apps</a></p>
 <h1>Drive Pace <span class="sub">Help</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9NZCCGW4WKS7">Get it from Microsoft Store</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9NZCCGW4WKS7?cid=help_drive-pace"><picture><source srcset="../../badges/en-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/en-dark.svg" alt="Get it from Microsoft Store" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>How-to guides</h2><ul class="plain"><li><a href="how-to-check-fake-usb/">How to check if a USB stick or SD card is fake</a></li><li><a href="how-to-check-ssd-health/">How to check SSD health and temperature on Windows</a></li><li><a href="how-to-why-usb-drive-slow/">How to find out why a USB drive is slow</a></li><li><a href="how-to-test-drive-speed/">How to test SSD and USB drive speed on Windows</a></li></ul></section>
 <nav class="toc"><a href="#how">How-to</a><a href="#features">Features</a><a href="#faq">FAQ</a><a href="#trouble">Troubleshooting</a><a href="#contact">Contact support</a></nav>
 <section id="how"><h2>How-to</h2>
 <article class="topic" id="run"><h3>Measure drive speed</h3><ol>
-<li>Choose a drive, USB stick, or folder in the sidebar.</li>
-<li>Pick a test size and start. Sequential read and write speeds appear next to typical device speeds.</li>
+<li>Select Speed test and choose a drive in the sidebar.</li>
+<li>Pick a test size and select Start test.</li>
+<li>Select Save as picture or Copy as text to share the result.</li>
 </ol></article>
-<article class="topic" id="random"><h3>Test 4K random speed (Pro)</h3><ol>
-<li>Select the 4K random option to measure MB/s and IOPS for small random reads and writes.</li>
-<li>The 4 GB test size is also available with Pro.</li>
+<article class="topic" id="health"><h3>Check drive health</h3><ol>
+<li>Select Drive health to see a verdict for every disk.</li>
+<li>Select Show details (administrator) for thresholds.</li>
+<li>When a drive shows Caution or Bad, back up important files.</li>
+</ol></article>
+<article class="topic" id="fake"><h3>Check a USB stick or memory card for fake capacity</h3><ol>
+<li>Insert the stick or card and select Fake USB check.</li>
+<li>Select Start check; the free space is filled and read back.</li>
+<li>The result shows the real capacity that read back correctly.</li>
+</ol></article>
+<article class="topic" id="slc"><h3>See when a drive slows down</h3><ol>
+<li>Select Sustained write and Start.</li>
+<li>The graph shows the write speed while one large file is written.</li>
+</ol></article>
+<article class="topic" id="pro"><h3>Custom tests, history and health watch</h3><ol>
+<li>Test settings: choose block size, queue and threads.</li>
+<li>History keeps every test; select two to compare.</li>
+<li>Check health automatically warns in the app when a drive gets worse.</li>
+</ol></article>
+<article class="topic" id="why"><h3>Why is this USB port slow?</h3><ol>
+<li>Pick a drive; Connection under the result says how it runs now.</li>
+<li>Each line says what a better port or slot would give.</li>
+</ol></article>
+<article class="topic" id="work"><h3>Real-work tests</h3><ol>
+<li>Select Real work in the sidebar and a drive.</li>
+<li>Run all three runs the tests one after another.</li>
+</ol></article>
+<article class="topic" id="fakecontinue"><h3>Pause and continue a fake USB check</h3><ol>
+<li>Select Pause; Drive Pace remembers where it was.</li>
+<li>Open Fake USB check again and select Continue on the banner.</li>
+</ol></article>
+<article class="topic" id="watch"><h3>Temperature, File Explorer and command line</h3><ol>
+<li>During a speed test, the graph shows the drive temperature.</li>
+<li>In File Explorer, right-click a drive and select Measure speed with Drive Pace.</li>
 </ol></article>
 </section>
-<section id="features"><h2>Features</h2><ul><li>Sequential read and write</li><li>4K random read and write with IOPS (Pro)</li><li>System cache bypassed</li><li>Internal, external and USB drives</li><li>Compare with typical drive speeds</li><li>Free: sequential read and write with 256 MB or 1 GB · Pro: 4K random test and 4 GB</li></ul></section>
+<section id="features"><h2>Features</h2><ul><li>Sequential and 4K random read and write tests for SSDs, hard drives and USB sticks</li><li>Find out why a drive got slow, with the causes and up to 3 things to do</li><li>Test sizes of 256 MB, 1 GB or 4 GB</li><li>Shows why a USB port is slow, down to the cable, hub or transfer mode</li><li>Each result as a share of what the connection delivers, from 41 interfaces</li><li>SSD and hard drive health with a Good, Caution or Bad verdict</li><li>Full S.M.A.R.T. table and NVMe health log after one administrator prompt</li><li>Fake USB check that finds the real capacity of sticks and SD cards</li><li>Long fake USB checks pause and continue, even after a restart</li><li>Save a fake USB check report with every number, the first error and the map</li><li>Real-work tests for small files, game loading and video editing</li><li>Drive temperature graph during tests</li><li>Drive model, firmware, interface and TRIM</li><li>Result picture to share</li><li>Measure speed with Drive Pace in the File Explorer menu</li><li>Windows file cache off during tests, test files deleted afterwards</li></ul></section>
 <section id="faq"><h2>FAQ</h2>
-<details id="q-pro"><summary>What is Pro?</summary><p>Pro is a one-time add-on purchase in the Microsoft Store, not a subscription. It works on Windows PCs signed in with the same Microsoft account.</p></details>
-<details id="q-restore"><summary>How do I get Pro back on another PC or after reinstalling?</summary><p>Sign in to the Microsoft Store with the account used for the purchase, then select Help &gt; Restore purchase.</p></details>
-<details id="q-refund"><summary>How do I get a refund?</summary><p>Payments and refunds are handled by Microsoft. Go to account.microsoft.com &gt; Order history, select the order, and request a refund. Microsoft’s refund policy applies.</p></details>
-<details id="q-offline"><summary>Does the app need the internet? Is my data sent anywhere?</summary><p>No. Files and input are processed only on this PC and are never uploaded. There are no accounts, ads, or tracking. The internet is used only for Microsoft Store purchases and updates.</p></details>
-<details id="q-update"><summary>How do I update the app?</summary><p>The Microsoft Store installs updates automatically. To check now, open Microsoft Store &gt; Library and select Get updates.</p></details></section>
+<details id="q-restore"><summary>How do I get Pro back on another PC or after reinstalling?</summary><p>Sign in to the Microsoft Store with the purchase account, then select Help &gt; Restore purchase.</p></details>
+<details id="q-refund"><summary>How do I get a refund?</summary><p>Request it at account.microsoft.com &gt; Order history.</p></details>
+<details id="q-offline"><summary>Does the app need the internet? Is my data sent anywhere?</summary><p>Only for Microsoft Store purchases and updates.</p></details>
+<details id="q-update"><summary>How do I update the app?</summary><p>Microsoft Store &gt; Library &gt; Get updates.</p></details></section>
 <section id="trouble"><h2>Troubleshooting</h2>
-<details id="q-space"><summary>The test doesn’t start because of free space.</summary><p>The test writes a temporary file of the chosen size and deletes it afterward. Choose a smaller size or free up space on the drive.</p></details>
-<details id="q-vary"><summary>Results differ between runs.</summary><p>Drive caches, heat, power mode, and other apps using the drive change results. Close other apps, plug in the laptop, and run the test twice.</p></details>
-<details id="q-proLocked"><summary>I bought Pro, but features are still locked.</summary><p>Select Help &gt; Restore purchase. Make sure the Microsoft Store is signed in with the account used for the purchase. Right after buying, confirmation can take a few minutes.</p></details>
-<details id="q-language"><summary>How do I change the app language?</summary><p>The app follows the Windows display language. Change it in Settings &gt; Time &amp; language &gt; Language &amp; region, then restart the app.</p></details>
-<details id="q-reset"><summary>The app doesn’t start or stops responding.</summary><p>Close and reopen the app. If it continues, go to Settings &gt; Apps &gt; Installed apps, open the app’s Advanced options, and select Repair. Reset also clears app settings.</p></details></section>
+<details id="q-space"><summary>The test doesn’t start because of free space.</summary><p>Choose a smaller size or free up space on the drive.</p></details>
+<details id="q-vary"><summary>Results differ between runs.</summary><p>Close other apps, plug in the laptop and run the test twice.</p></details>
+<details id="q-proLocked"><summary>I bought Pro, but features are still locked.</summary><p>Select Help &gt; Restore purchase, with the Microsoft Store signed in to the purchase account.</p></details>
+<details id="q-language"><summary>How do I change the app language?</summary><p>The app follows Windows: Settings &gt; Time &amp; language &gt; Language &amp; region, then restart the app.</p></details>
+<details id="q-reset"><summary>The app doesn’t start or stops responding.</summary><p>Reopen the app, or use Settings &gt; Apps &gt; Installed apps &gt; Advanced options &gt; Repair.</p></details>
+<details id="q-uac"><summary>Windows asks for administrator permission.</summary><p>This happens only for Show details; select No to keep the summary.</p></details>
+<details id="q-nosmart"><summary>A USB stick shows no health values.</summary><p>Use Fake USB check and the speed test for USB sticks and cards.</p></details>
+<details id="q-fakefail"><summary>The check says the stick is fake or faulty.</summary><p>Copy your files elsewhere, then return the stick.</p></details></section>
 <section id="contact" class="contact"><h2>Contact support</h2><p>Email hello@earntolink.com with the app name and version. In the app, Help &gt; Contact support adds this information automatically.</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BDrive%20Pace%5D%20Support">Send email</a> <a href="privacy/">Privacy policy</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><span aria-current="true">English</span> · <a href="../../ko/drive-pace/" hreflang="ko">한국어</a> · <a href="../../ja/drive-pace/" hreflang="ja">日本語</a> · <a href="../../zh/drive-pace/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/drive-pace/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/drive-pace/" hreflang="de">Deutsch</a> · <a href="../../fr/drive-pace/" hreflang="fr">Français</a> · <a href="../../es/drive-pace/" hreflang="es">Español</a> · <a href="../../pt/drive-pace/" hreflang="pt-BR">Português</a> · <a href="../../it/drive-pace/" hreflang="it">Italiano</a></p>
+<p class="langs"><span aria-current="true">English</span> · <a href="../../ko/drive-pace/" hreflang="ko">한국어</a> · <a href="../../ja/drive-pace/" hreflang="ja">日本語</a> · <a href="../../zh/drive-pace/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/drive-pace/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/drive-pace/" hreflang="de">Deutsch</a> · <a href="../../fr/drive-pace/" hreflang="fr">Français</a> · <a href="../../es/drive-pace/" hreflang="es">Español</a> · <a href="../../pt/drive-pace/" hreflang="pt-BR">Português</a> · <a href="../../it/drive-pace/" hreflang="it">Italiano</a> · <a href="../../ru/drive-pace/" hreflang="ru">Русский</a> · <a href="../../pl/drive-pace/" hreflang="pl">Polski</a> · <a href="../../id/drive-pace/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/drive-pace/" hreflang="nl">Nederlands</a> · <a href="../../tr/drive-pace/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

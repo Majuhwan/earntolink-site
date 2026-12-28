@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Space Map · 帮助</title>
-<meta name="description" content="Space Map · 帮助">
+<title>Space Map: 磁盘空间分析、C盘清理与大文件查找 · 帮助</title>
+<meta name="description" content="用按文件夹大小划分的地图显示磁盘被什么占用，并清理临时文件、浏览器缓存和旧安装包。Pro 为一次性购买。本地驱动器的完整扫描、地图和清理免费。">
 <link rel="canonical" href="https://earntolink.com/help/zh/space-map/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/space-map/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/space-map/">
@@ -16,7 +16,77 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/space-map/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/space-map/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/space-map/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/space-map/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/space-map/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/space-map/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/space-map/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/space-map/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/space-map/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Space Map",
+   "url": "https://earntolink.com/help/zh/space-map/",
+   "description": "用按文件夹大小划分的地图显示磁盘被什么占用，并清理临时文件、浏览器缓存和旧安装包。Pro 为一次性购买。本地驱动器的完整扫描、地图和清理免费。",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "UtilitiesApplication",
+   "inLanguage": "zh-Hans",
+   "downloadUrl": "https://apps.microsoft.com/detail/9PJ2B0KSWKW5?cid=help_space-map",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "如何在其他电脑上或重新安装后恢复 Pro？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "用购买时的帐户登录 Microsoft Store → “帮助” > “恢复购买”"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何申请退款？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "在 account.microsoft.com > 订单历史记录 中申请"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "需要联网吗？我的数据会被发送吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "仅在 Microsoft Store 购买和更新时需要"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何更新应用？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > “库” > “获取更新”"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,9 +96,29 @@
 <main class="wrap">
 <p class="crumb"><a href="../">所有应用</a></p>
 <h1>Space Map <span class="sub">帮助</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9PJ2B0KSWKW5">从 Microsoft Store 获取</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9PJ2B0KSWKW5?cid=help_space-map"><picture><source srcset="../../badges/zh-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/zh-dark.svg" alt="从 Microsoft Store 获取" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>操作指南</h2><ul class="plain"><li><a href="how-to-free-up-disk-space/">如何在 Windows 上释放磁盘空间</a></li><li><a href="how-to-find-what-grew/">如何找出是什么占满了驱动器</a></li><li><a href="how-to-show-folder-size-explorer/">如何在文件资源管理器中查看文件夹大小</a></li><li><a href="how-to-uninstall-program-leftovers/">如何在 Windows 上卸载程序并删除残留项</a></li></ul></section>
 <nav class="toc"><a href="#how">使用方法</a><a href="#features">功能</a><a href="#faq">常见问题</a><a href="#trouble">疑难解答</a><a href="#contact">联系支持</a></nav>
 <section id="how"><h2>使用方法</h2>
+<h3 class="group" id="sec-cleanup">清理</h3>
+<article class="topic" id="cleanup"><h3>释放磁盘空间</h3><ol>
+<li>选择“清理”，然后选择“查找垃圾文件”。</li>
+<li>保留想要的类别并选择“清理”。</li>
+<li>展开卡片可查看将删除的内容。</li>
+</ol></article>
+<article class="topic" id="safe"><h3>Space Map 绝不删除的内容</h3><ol>
+<li>绝不触碰浏览器密码、Cookie、历史记录、书签、设置和网站数据，只清理缓存文件夹。</li>
+<li>保留最近 24 小时内修改的临时文件，跳过正在使用的文件；正在运行的浏览器在关闭前会被跳过。</li>
+</ol></article>
+<article class="topic" id="clean"><h3>清理不需要的文件</h3><ol>
+<li>选择文件，然后选择“移到回收站”。</li>
+<li>可从 Windows 回收站恢复文件。</li>
+</ol></article>
+<article class="topic" id="schedule20"><h3>登录时的计划清理</h3><ol>
+<li>在“清理”›“设置”中打开“登录时清理垃圾文件”。</li>
+<li>登录时只在后台清理临时文件和缓存，不显示窗口或通知，也不会动你自己的文件。</li>
+</ol></article>
+<h3 class="group" id="sec-map">空间地图</h3>
 <article class="topic" id="scan"><h3>分析驱动器或文件夹</h3><ol>
 <li>选择驱动器或文件夹开始扫描。</li>
 <li>在地图中，矩形越大占用空间越多。</li>
@@ -37,29 +127,61 @@
 <li>在地图中选择文件夹即可进入，在路径栏中选择文件夹可返回。</li>
 <li>切换到“大文件”或“文件类型”可查看最大的文件和各类型占用。</li>
 </ol></article>
-<article class="topic" id="clean"><h3>清理不需要的文件</h3><ol>
-<li>选择文件，然后选择“移到回收站”。</li>
-<li>可从 Windows 回收站恢复文件。免费版每天最多 3 个。</li>
+<article class="topic" id="grew"><h3>查看自上次扫描后的增长</h3><ol>
+<li>稍后再次扫描同一驱动器或文件夹。</li>
+<li>在地图中选择“变化”，或查看清理页面的“自上次扫描后增长的内容”。</li>
+</ol></article>
+<article class="topic" id="accurate20"><h3>与磁盘一致的大小</h3><ol>
+<li>有多个名称的文件（硬链接，例如 C:\Windows\WinSxS）只计算一次。</li>
+<li>OneDrive 仅在线文件在此电脑上计为 0 B，且不会下载；其大小单独显示。</li>
+</ol></article>
+<article class="topic" id="keyboard20"><h3>用键盘或屏幕阅读器使用地图</h3><ol>
+<li>扫描后地图即可用键盘操作：方向键移到相邻方块，Home 选最大的方块，Enter 打开文件夹，Backspace 返回上一级，Delete 将所选项移到回收站（需确认）。</li>
+<li>Ctrl+K 打开命令搜索，Ctrl+/ 列出所有快捷键。</li>
+</ol></article>
+<article class="topic" id="network30"><h3>扫描网络驱动器或 NAS</h3><ol>
+<li>在侧边栏中选择网络驱动器或“网络位置”。</li>
+<li>如果连接中断，选择“继续”扫描其余部分。</li>
+<li>网络驱动器没有回收站，因此不会删除其中的文件。</li>
+</ol></article>
+<article class="topic" id="alldrives30"><h3>在一张地图上查看所有驱动器</h3><ol>
+<li>在侧边栏中选择“所有驱动器”。</li>
+<li>每个本机驱动器显示为一个方块，大小按已用空间而定。</li>
+</ol></article>
+<h3 class="group" id="sec-programs">程序</h3>
+<article class="topic" id="programs22"><h3>卸载程序并清除残留</h3><ol>
+<li>在“程序”中勾选要卸载的程序，然后选择“卸载”。</li>
+<li>然后 Space Map 会列出残留的文件夹、注册表项、快捷方式、服务和计划任务。</li>
+<li>删除 Program Files 等所有用户共用位置中的项时，会请求一次管理员权限。</li>
+</ol></article>
+<h3 class="group" id="sec-more">文件资源管理器、命令行和 Pro</h3>
+<article class="topic" id="explorer20"><h3>从文件资源管理器打开 Space Map</h3><ol>
+<li>右键单击文件夹、驱动器或文件夹中的空白处，选择“用 Space Map 查看大小”。</li>
+<li>在终端中运行 spacemap scan &lt;文件夹&gt; --top 20 列出最大的项目</li>
+</ol></article>
+<article class="topic" id="protools"><h3>规则、排除文件夹和报告</h3><ol>
+<li>在清理页面选择设置按钮，可添加清理规则（文件夹、文件模式、天数）、排除文件夹，以及打开应用时自动清理（每天一次）。</li>
+<li>在地图中选择“保存报告”，将最大的文件夹和文件保存为 HTML 和 CSV。</li>
 </ol></article>
 </section>
-<section id="features"><h2>功能</h2><ul><li>文件夹/磁盘空间地图</li><li>最大文件列表</li><li>按类型统计</li><li>安全删除到回收站（免费：每天 3 项）</li><li>离线、无广告</li><li>免费：扫描和地图不限，每天删除 3 项 · Pro：删除不限</li></ul></section>
+<section id="features"><h2>功能</h2><ul><li>驱动器和文件夹的磁盘空间地图</li><li>清理临时文件、浏览器缓存和回收站</li><li>浏览器密码、Cookie、历史记录和收藏夹保持不变</li><li>查找大文件、一年前的文件、旧安装包和空文件夹</li><li>在地图上删除的文件进入回收站</li><li>硬链接只算一次，OneDrive 仅联机文件不会下载</li><li>压缩文件和稀疏文件显示磁盘上的大小</li><li>无需管理员权限，几分钟扫描 100 万个文件</li><li>与最近 3 次扫描比较，找出变大的文件夹</li><li>卸载程序和 Store 应用，并删除留下的文件夹和注册表项</li><li>注册表项删除前备份为 .reg 文件</li><li>文件资源管理器菜单中的“用 Space Map 查看大小”</li><li>地图支持键盘和屏幕阅读器</li></ul></section>
 <section id="faq"><h2>常见问题</h2>
-<details id="q-pro"><summary>什么是 Pro？</summary><p>Pro 是在 Microsoft Store 中一次性购买的附加组件，不是订阅。可在使用同一 Microsoft 帐户登录的 Windows 电脑上使用。</p></details>
-<details id="q-restore"><summary>如何在其他电脑上或重新安装后恢复 Pro？</summary><p>使用购买时的帐户登录 Microsoft Store，然后选择“帮助”&gt;“恢复购买”。</p></details>
-<details id="q-refund"><summary>如何申请退款？</summary><p>付款和退款由 Microsoft 处理。前往 account.microsoft.com &gt;“订单历史记录”，选择订单并申请退款。适用 Microsoft 退款政策。</p></details>
-<details id="q-offline"><summary>需要联网吗？我的数据会被发送吗？</summary><p>不需要。文件和输入内容仅在此电脑上处理，不会上传。没有帐户、广告或跟踪。仅在 Microsoft Store 购买和更新时使用网络。</p></details>
-<details id="q-update"><summary>如何更新应用？</summary><p>Microsoft Store 会自动安装更新。要立即检查，请打开 Microsoft Store &gt;“库”，然后选择“获取更新”。</p></details></section>
+<details id="q-restore"><summary>如何在其他电脑上或重新安装后恢复 Pro？</summary><p>用购买时的帐户登录 Microsoft Store → “帮助” &gt; “恢复购买”</p></details>
+<details id="q-refund"><summary>如何申请退款？</summary><p>在 account.microsoft.com &gt; 订单历史记录 中申请</p></details>
+<details id="q-offline"><summary>需要联网吗？我的数据会被发送吗？</summary><p>仅在 Microsoft Store 购买和更新时需要</p></details>
+<details id="q-update"><summary>如何更新应用？</summary><p>Microsoft Store &gt; “库” &gt; “获取更新”</p></details></section>
 <section id="trouble"><h2>疑难解答</h2>
 <details id="q-skipped"><summary>部分文件夹缺失或显示为 0 字节。</summary><p>Windows 不允许应用读取的系统文件夹（如其他用户的文件夹）会被跳过，其占用不计入合计。</p></details>
-<details id="q-slow"><summary>处理速度慢。</summary><p>大文件或大量文件需要更长时间。请关闭其他占用资源的应用，笔记本电脑请接通电源，并在任务完成前防止电脑睡眠。</p></details>
-<details id="q-proLocked"><summary>已购买 Pro，但功能仍被锁定。</summary><p>选择“帮助”&gt;“恢复购买”。请确认 Microsoft Store 已使用购买时的帐户登录。刚购买后，确认可能需要几分钟。</p></details>
-<details id="q-language"><summary>如何更改应用语言？</summary><p>应用跟随 Windows 显示语言。在“设置”&gt;“时间和语言”&gt;“语言和区域”中更改，然后重新启动应用。</p></details>
-<details id="q-reset"><summary>应用无法启动或无响应。</summary><p>关闭并重新打开应用。如果问题仍存在，请前往“设置”&gt;“应用”&gt;“安装的应用”，打开此应用的“高级选项”并选择“修复”。“重置”会同时清除应用设置。</p></details></section>
+<details id="q-browserOpen"><summary>跳过了浏览器缓存。</summary><p>关闭其所有窗口后，选择“重新检查”再“清理”。</p></details>
+<details id="q-inUse"><summary>部分文件无法清理。</summary><p>重启电脑后再清理；系统文件请使用 Windows 存储设置。</p></details>
+<details id="q-slow"><summary>处理速度慢。</summary><p>关闭其他占用资源的应用，笔记本保持接通电源</p></details>
+<details id="q-proLocked"><summary>已购买 Pro，但功能仍被锁定。</summary><p>用购买时的帐户登录 Microsoft Store → “帮助” &gt; “恢复购买”</p></details>
+<details id="q-lastUsed22"><summary>部分程序没有上次使用时间。</summary><p>Space Map 显示的是你从“开始”菜单、任务栏或文件资源管理器启动程序时 Windows 记录的日期。</p></details></section>
 <section id="contact" class="contact"><h2>联系支持</h2><p>请发送邮件至 hello@earntolink.com，并注明应用名称和版本。在应用中使用“帮助”&gt;“联系支持”会自动填入这些信息。</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BSpace%20Map%5D%20Support">发送邮件</a> <a href="privacy/">隐私政策</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/space-map/" hreflang="en">English</a> · <a href="../../ko/space-map/" hreflang="ko">한국어</a> · <a href="../../ja/space-map/" hreflang="ja">日本語</a> · <span aria-current="true">简体中文</span> · <a href="../../zh-Hant/space-map/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/space-map/" hreflang="de">Deutsch</a> · <a href="../../fr/space-map/" hreflang="fr">Français</a> · <a href="../../es/space-map/" hreflang="es">Español</a> · <a href="../../pt/space-map/" hreflang="pt-BR">Português</a> · <a href="../../it/space-map/" hreflang="it">Italiano</a></p>
+<p class="langs"><a href="../../en/space-map/" hreflang="en">English</a> · <a href="../../ko/space-map/" hreflang="ko">한국어</a> · <a href="../../ja/space-map/" hreflang="ja">日本語</a> · <span aria-current="true">简体中文</span> · <a href="../../zh-Hant/space-map/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/space-map/" hreflang="de">Deutsch</a> · <a href="../../fr/space-map/" hreflang="fr">Français</a> · <a href="../../es/space-map/" hreflang="es">Español</a> · <a href="../../pt/space-map/" hreflang="pt-BR">Português</a> · <a href="../../it/space-map/" hreflang="it">Italiano</a> · <a href="../../ru/space-map/" hreflang="ru">Русский</a> · <a href="../../pl/space-map/" hreflang="pl">Polski</a> · <a href="../../id/space-map/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/space-map/" hreflang="nl">Nederlands</a> · <a href="../../tr/space-map/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как сжать или разделить целую папку PDF и продолжить после сбоя · Leafclasp</title>
+<meta name="description" content="Нужно сжать или разделить тысячи отсканированных PDF, и запуск, остановившийся на середине, не должен начинаться заново или создавать дубликаты.">
+<link rel="canonical" href="https://earntolink.com/help/ru/leafclasp/how-to-batch-a-folder-of-pdfs/">
+<link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/leafclasp/how-to-batch-a-folder-of-pdfs/">
+<link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/leafclasp/how-to-batch-a-folder-of-pdfs/">
+<link rel="alternate" hreflang="ja" href="https://earntolink.com/help/ja/leafclasp/how-to-batch-a-folder-of-pdfs/">
+<link rel="alternate" hreflang="zh-Hans" href="https://earntolink.com/help/zh/leafclasp/how-to-batch-a-folder-of-pdfs/">
+<link rel="alternate" hreflang="zh-Hant" href="https://earntolink.com/help/zh-Hant/leafclasp/how-to-batch-a-folder-of-pdfs/">
+<link rel="alternate" hreflang="de" href="https://earntolink.com/help/de/leafclasp/how-to-batch-a-folder-of-pdfs/">
+<link rel="alternate" hreflang="fr" href="https://earntolink.com/help/fr/leafclasp/how-to-batch-a-folder-of-pdfs/">
+<link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/leafclasp/how-to-batch-a-folder-of-pdfs/">
+<link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/leafclasp/how-to-batch-a-folder-of-pdfs/">
+<link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/leafclasp/how-to-batch-a-folder-of-pdfs/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/leafclasp/how-to-batch-a-folder-of-pdfs/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/leafclasp/how-to-batch-a-folder-of-pdfs/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/leafclasp/how-to-batch-a-folder-of-pdfs/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/leafclasp/how-to-batch-a-folder-of-pdfs/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/leafclasp/how-to-batch-a-folder-of-pdfs/">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../../ru/">Справка EarnToLink</a>
+<nav><a href="../../../ru/">Все приложения</a><a href="../../../ru/support/">Поддержка</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../">Leafclasp</a></p>
+<h1>Как сжать или разделить целую папку PDF и продолжить после сбоя</h1>
+<p class="tagline">Нужно сжать или разделить тысячи отсканированных PDF, и запуск, остановившийся на середине, не должен начинаться заново или создавать дубликаты.</p>
+<article class="topic"><ol><li>Выполните leafclasp batch --op finish --in C:\Scans --out C:\Out --dry-run -- --compress, чтобы заранее увидеть имена результатов.</li><li>Выполните ту же команду без --dry-run. Несколько файлов обрабатываются одновременно. Для этого шага нужен Pro.</li><li>Если запуск остановился, выполните leafclasp batch --resume &lt;id задания&gt;. Затем откройте report.html, чтобы увидеть файлы с ошибками по причинам.</li></ol></article>
+<figure><img class="shot" src="../../../img/leafclasp/binder_batch.png" alt="Страница Автоматизация в Leafclasp с примерами пакетных команд" loading="lazy"></figure>
+<p><a class="store" href="https://apps.microsoft.com/detail/9PF55L6KXWR0?cid=help_leafclasp"><picture><source srcset="../../../badges/ru-light.svg" media="(prefers-color-scheme: dark)"><img src="../../../badges/ru-dark.svg" alt="Скачать в Microsoft Store" width="161" height="44"></picture></a></p>
+<p class="muted"><a href="../">Leafclasp · Справка</a></p>
+
+</main>
+<footer class="foot"><div class="wrap">
+<p class="langs"><a href="../../../en/leafclasp/how-to-batch-a-folder-of-pdfs/" hreflang="en">English</a> · <a href="../../../ko/leafclasp/how-to-batch-a-folder-of-pdfs/" hreflang="ko">한국어</a> · <a href="../../../ja/leafclasp/how-to-batch-a-folder-of-pdfs/" hreflang="ja">日本語</a> · <a href="../../../zh/leafclasp/how-to-batch-a-folder-of-pdfs/" hreflang="zh-Hans">简体中文</a> · <a href="../../../zh-Hant/leafclasp/how-to-batch-a-folder-of-pdfs/" hreflang="zh-Hant">繁體中文</a> · <a href="../../../de/leafclasp/how-to-batch-a-folder-of-pdfs/" hreflang="de">Deutsch</a> · <a href="../../../fr/leafclasp/how-to-batch-a-folder-of-pdfs/" hreflang="fr">Français</a> · <a href="../../../es/leafclasp/how-to-batch-a-folder-of-pdfs/" hreflang="es">Español</a> · <a href="../../../pt/leafclasp/how-to-batch-a-folder-of-pdfs/" hreflang="pt-BR">Português</a> · <a href="../../../it/leafclasp/how-to-batch-a-folder-of-pdfs/" hreflang="it">Italiano</a> · <span aria-current="true">Русский</span> · <a href="../../../pl/leafclasp/how-to-batch-a-folder-of-pdfs/" hreflang="pl">Polski</a> · <a href="../../../id/leafclasp/how-to-batch-a-folder-of-pdfs/" hreflang="id">Bahasa Indonesia</a> · <a href="../../../nl/leafclasp/how-to-batch-a-folder-of-pdfs/" hreflang="nl">Nederlands</a> · <a href="../../../tr/leafclasp/how-to-batch-a-folder-of-pdfs/" hreflang="tr">Türkçe</a></p>
+<p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
+</div></footer>
+</body>
+</html>

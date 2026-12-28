@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dupeless · Ayuda</title>
-<meta name="description" content="Dupeless · Ayuda">
+<title>Dupeless: buscar archivos duplicados · Ayuda</title>
+<meta name="description" content="Encuentra duplicados, fotos parecidas y archivos grandes antiguos, ve cuánto espacio liberas en un análisis y manda lo que sobra a la Papelera, con deshacer…">
 <link rel="canonical" href="https://earntolink.com/help/es/dupeless/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/dupeless/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/dupeless/">
@@ -16,7 +16,77 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/dupeless/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/dupeless/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/dupeless/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/dupeless/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/dupeless/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/dupeless/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/dupeless/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/dupeless/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/dupeless/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Dupeless",
+   "url": "https://earntolink.com/help/es/dupeless/",
+   "description": "Encuentra duplicados, fotos parecidas y archivos grandes antiguos, ve cuánto espacio liberas en un análisis y manda lo que sobra a la Papelera, con deshacer…",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "UtilitiesApplication",
+   "inLanguage": "es",
+   "downloadUrl": "https://apps.microsoft.com/detail/9N5BH090N0R8?cid=help_dupeless",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Cómo recupero Pro en otro PC o tras reinstalar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Inicie sesión en Microsoft Store con la cuenta de la compra y elija Ayuda > Restaurar compra."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo obtengo un reembolso?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Solicítelo en account.microsoft.com > Historial de pedidos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿La aplicación necesita internet? ¿Se envían mis datos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Solo para compras y actualizaciones de Microsoft Store."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo actualizo la aplicación?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > Biblioteca > Obtener actualizaciones."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,9 +96,11 @@
 <main class="wrap">
 <p class="crumb"><a href="../">Todas las aplicaciones</a></p>
 <h1>Dupeless <span class="sub">Ayuda</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9N5BH090N0R8">Obtener en Microsoft Store</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9N5BH090N0R8?cid=help_dupeless"><picture><source srcset="../../badges/es-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/es-dark.svg" alt="Obtener en Microsoft Store" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>Guías</h2><ul class="plain"><li><a href="how-to-find-duplicate-photos/">Cómo encontrar fotos duplicadas y similares en Windows</a></li><li><a href="how-to-delete-duplicate-files/">Cómo borrar archivos duplicados en Windows</a></li><li><a href="how-to-find-duplicate-folders/">Cómo encontrar carpetas duplicadas en Windows</a></li></ul></section>
 <nav class="toc"><a href="#how">Guías</a><a href="#features">Funciones</a><a href="#faq">Preguntas frecuentes</a><a href="#trouble">Solución de problemas</a><a href="#contact">Contactar con soporte</a></nav>
 <section id="how"><h2>Guías</h2>
+<h3 class="group" id="sec-duplicates">Archivos duplicados</h3>
 <article class="topic" id="find"><h3>Buscar archivos duplicados</h3><ol>
 <li>Agregue una o varias carpetas e inicie la búsqueda.</li>
 <li>Los archivos se comparan por contenido (SHA-256): solo se agrupan copias exactas.</li>
@@ -38,28 +110,57 @@
 <li>Siempre se conserva al menos un archivo por grupo.</li>
 </ol></article>
 <article class="topic" id="clean"><h3>Eliminar duplicados</h3><ol>
-<li>Seleccione Mover a la Papelera de reciclaje. Se pueden restaurar desde la Papelera de Windows.</li>
-<li>La versión gratuita mueve hasta 20 archivos al día; el número restante aparece sobre los resultados.</li>
+<li>Seleccione Mover a la Papelera de reciclaje.</li>
+<li>Se pueden restaurar desde la Papelera de Windows.</li>
+</ol></article>
+<article class="topic" id="speed20"><h3>Segunda búsqueda rápida, menú del Explorador, teclado</h3><ol>
+<li>Si una búsqueda se detiene, se apaga el PC, elija Continuar para terminarla con el mismo resultado.</li>
+<li>En el Explorador, haga clic con el botón derecho en carpetas o una unidad y elija Buscar duplicados con Dupeless (Windows 11: primer menú).</li>
+<li>Teclado: Ctrl+K búsqueda de comandos, Ctrl+Intro iniciar, Alt+↑/↓ grupo siguiente, Supr Papelera, Ctrl+/ todos los atajos.</li>
+</ol></article>
+<h3 class="group" id="sec-folders">Carpetas y fotos</h3>
+<article class="topic" id="folders20"><h3>Buscar carpetas idénticas</h3><ol>
+<li>Elija Carpetas idénticas, añada carpetas, por ejemplo una unidad, y elija Buscar carpetas idénticas.</li>
+<li>Se conserva la carpeta con la ruta más corta y se marcan las demás.</li>
+</ol></article>
+<article class="topic" id="compare20"><h3>Comparar dos carpetas</h3><ol>
+<li>Elija Comparar dos carpetas, elija la carpeta A y la carpeta B, por ejemplo una carpeta y su copia, y luego Comparar.</li>
+</ol></article>
+<article class="topic" id="similar"><h3>Buscar fotos similares</h3><ol>
+<li>Elija Fotos similares, agregue una carpeta, por ejemplo Imágenes, y seleccione Buscar fotos similares.</li>
+<li>La foto más nítida y grande se marca como Mejor.</li>
+<li>Elige Conservar la mejor y mueve el resto a la Papelera de reciclaje.</li>
+</ol></article>
+<article class="topic" id="empty"><h3>Quitar carpetas vacías</h3><ol>
+<li>Elija Carpetas vacías, agregue una carpeta y seleccione Buscar carpetas vacías.</li>
+<li>Desmarque las que quiera conservar y mueva el resto a la Papelera.</li>
+</ol></article>
+<h3 class="group" id="sec-pro">Pro</h3>
+<article class="topic" id="pro11"><h3>Reglas, vínculos físicos y más</h3><ol>
+<li>Selección automática › Reglas de selección: ordene las reglas y agregue carpetas preferidas, se conservan, y protegidas, nunca se seleccionan.</li>
+<li>Más › Reemplazar por vínculos físicos: en NTFS cada copia conserva nombre y carpeta y el archivo se guarda una vez.</li>
+<li>Más › Exportar CSV guarda todos los grupos como lista.</li>
 </ol></article>
 </section>
-<section id="features"><h2>Funciones</h2><ul><li>Contenido idéntico (SHA-256)</li><li>Reglas de selección automática</li><li>Siempre conserva una copia</li><li>Borrado seguro a la papelera (gratis: 20 archivos al día)</li><li>Sin conexión ni anuncios</li><li>Gratis: búsqueda ilimitada, limpieza de 20 archivos al día · Pro: limpieza ilimitada</li></ul></section>
+<section id="features"><h2>Funciones</h2><ul><li>Buscador de duplicados que compara el contenido con SHA-256</li><li>ZIP de Takeout de Google Fotos ordenados, sin las copias de cada álbum, cada foto una vez con su fecha</li><li>Una línea en cada grupo con el motivo, como iguales byte a byte o una ráfaga con 0,4 s de diferencia</li><li>El espacio que liberas, en una cifra tras un análisis</li><li>Fotos parecidas, también HEIC y RAW, mejor foto por nitidez y exposición</li><li>Carpetas idénticas encontradas completas</li><li>Archivos grandes antiguos e instaladores viejos en Descargas</li><li>Vídeos parecidos y mismas canciones con cualquier tasa de bits</li><li>Comparar dos carpetas archivo por archivo</li><li>Carpetas vacías encontradas y eliminadas</li><li>Selección rápida del más antiguo, el más nuevo, la ruta corta o el nombre original</li><li>Al menos una copia de cada grupo se conserva</li><li>Archivos de OneDrive, Google Drive y Dropbox marcados antes de limpiar</li><li>Papelera, con deshacer</li><li>Archivos sin cambios omitidos en la siguiente búsqueda</li><li>Buscar duplicados con Dupeless en el menú del Explorador</li></ul></section>
 <section id="faq"><h2>Preguntas frecuentes</h2>
-<details id="q-pro"><summary>¿Qué es Pro?</summary><p>Pro es un complemento de compra única en Microsoft Store, no una suscripción. Funciona en los PC con Windows que usen la misma cuenta Microsoft.</p></details>
-<details id="q-restore"><summary>¿Cómo recupero Pro en otro PC o tras reinstalar?</summary><p>Inicie sesión en Microsoft Store con la cuenta de la compra y seleccione Ayuda &gt; Restaurar compra.</p></details>
-<details id="q-refund"><summary>¿Cómo obtengo un reembolso?</summary><p>Microsoft gestiona los pagos y reembolsos. Vaya a account.microsoft.com &gt; Historial de pedidos, seleccione el pedido y solicite un reembolso. Se aplica la directiva de reembolso de Microsoft.</p></details>
-<details id="q-offline"><summary>¿La aplicación necesita internet? ¿Se envían mis datos?</summary><p>No. Los archivos y datos se procesan solo en este PC y nunca se envían. No hay cuentas, anuncios ni seguimiento. Internet solo se usa para compras y actualizaciones de Microsoft Store.</p></details>
-<details id="q-update"><summary>¿Cómo actualizo la aplicación?</summary><p>Microsoft Store instala las actualizaciones automáticamente. Para comprobarlo ahora, abra Microsoft Store &gt; Biblioteca y seleccione Obtener actualizaciones.</p></details></section>
+<details id="q-restore"><summary>¿Cómo recupero Pro en otro PC o tras reinstalar?</summary><p>Inicie sesión en Microsoft Store con la cuenta de la compra y elija Ayuda &gt; Restaurar compra.</p></details>
+<details id="q-refund"><summary>¿Cómo obtengo un reembolso?</summary><p>Solicítelo en account.microsoft.com &gt; Historial de pedidos.</p></details>
+<details id="q-offline"><summary>¿La aplicación necesita internet? ¿Se envían mis datos?</summary><p>Solo para compras y actualizaciones de Microsoft Store.</p></details>
+<details id="q-update"><summary>¿Cómo actualizo la aplicación?</summary><p>Microsoft Store &gt; Biblioteca &gt; Obtener actualizaciones.</p></details></section>
 <section id="trouble"><h2>Solución de problemas</h2>
-<details id="q-notfound"><summary>Las fotos parecidas no aparecen como duplicadas.</summary><p>Solo los archivos con contenido idéntico son duplicados. Las copias redimensionadas o editadas difieren. También se omiten archivos ocultos, accesos directos y archivos bajo el tamaño mínimo.</p></details>
-<details id="q-slow"><summary>El procesamiento es lento.</summary><p>Los archivos grandes o numerosos tardan más. Cierre otras aplicaciones pesadas, conecte el portátil a la corriente y evite que el PC entre en suspensión hasta terminar.</p></details>
-<details id="q-proLocked"><summary>Compré Pro, pero las funciones siguen bloqueadas.</summary><p>Seleccione Ayuda &gt; Restaurar compra. Compruebe que Microsoft Store tiene iniciada la sesión con la cuenta de la compra. Justo después de comprar, la confirmación puede tardar unos minutos.</p></details>
-<details id="q-language"><summary>¿Cómo cambio el idioma de la aplicación?</summary><p>La aplicación usa el idioma de Windows. Cámbielo en Configuración &gt; Hora e idioma &gt; Idioma y región y reinicie la aplicación.</p></details>
-<details id="q-reset"><summary>La aplicación no se inicia o deja de responder.</summary><p>Cierre y vuelva a abrir la aplicación. Si continúa, vaya a Configuración &gt; Aplicaciones &gt; Aplicaciones instaladas &gt; Opciones avanzadas de la aplicación y seleccione Reparar. Restablecer también borra la configuración.</p></details></section>
+<details id="q-notfound"><summary>Las fotos parecidas no aparecen como duplicadas.</summary><p>Búsquelas con Fotos similares.</p></details>
+<details id="q-slow"><summary>El procesamiento es lento.</summary><p>Cierre otras aplicaciones pesadas y deje el portátil enchufado.</p></details>
+<details id="q-proLocked"><summary>Compré Pro, pero las funciones siguen bloqueadas.</summary><p>Ayuda &gt; Restaurar compra, con Microsoft Store en la cuenta de la compra.</p></details>
+<details id="q-language"><summary>¿Cómo cambio el idioma de la aplicación?</summary><p>La aplicación sigue a Windows: Configuración &gt; Hora e idioma &gt; Idioma y región, y reiníciela.</p></details>
+<details id="q-reset"><summary>La aplicación no se inicia o deja de responder.</summary><p>Vuelva a abrir la aplicación o use Configuración &gt; Aplicaciones &gt; Aplicaciones instaladas &gt; Opciones avanzadas &gt; Reparar.</p></details>
+<details id="q-cloud"><summary>Se omitieron algunos archivos de OneDrive.</summary><p>Para incluirlos, haga clic con el botón derecho en la carpeta del Explorador y elija Mantener siempre en este dispositivo.</p></details>
+<details id="q-hardlink"><summary>Algunas copias no se reemplazaron por vínculos físicos.</summary><p>Los vínculos físicos solo funcionan entre archivos de la misma unidad NTFS (o ReFS).</p></details></section>
 <section id="contact" class="contact"><h2>Contactar con soporte</h2><p>Escriba a hello@earntolink.com con el nombre y la versión de la aplicación. En la aplicación, Ayuda &gt; Contactar con soporte añade esta información automáticamente.</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BDupeless%5D%20Support">Enviar correo</a> <a href="privacy/">Política de privacidad</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/dupeless/" hreflang="en">English</a> · <a href="../../ko/dupeless/" hreflang="ko">한국어</a> · <a href="../../ja/dupeless/" hreflang="ja">日本語</a> · <a href="../../zh/dupeless/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/dupeless/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/dupeless/" hreflang="de">Deutsch</a> · <a href="../../fr/dupeless/" hreflang="fr">Français</a> · <span aria-current="true">Español</span> · <a href="../../pt/dupeless/" hreflang="pt-BR">Português</a> · <a href="../../it/dupeless/" hreflang="it">Italiano</a></p>
+<p class="langs"><a href="../../en/dupeless/" hreflang="en">English</a> · <a href="../../ko/dupeless/" hreflang="ko">한국어</a> · <a href="../../ja/dupeless/" hreflang="ja">日本語</a> · <a href="../../zh/dupeless/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/dupeless/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/dupeless/" hreflang="de">Deutsch</a> · <a href="../../fr/dupeless/" hreflang="fr">Français</a> · <span aria-current="true">Español</span> · <a href="../../pt/dupeless/" hreflang="pt-BR">Português</a> · <a href="../../it/dupeless/" hreflang="it">Italiano</a> · <a href="../../ru/dupeless/" hreflang="ru">Русский</a> · <a href="../../pl/dupeless/" hreflang="pl">Polski</a> · <a href="../../id/dupeless/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/dupeless/" hreflang="nl">Nederlands</a> · <a href="../../tr/dupeless/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

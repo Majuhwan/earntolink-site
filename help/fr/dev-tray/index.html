@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dev Tray · Aide</title>
-<meta name="description" content="Dev Tray · Aide">
+<title>Dev Tray: Formateur JSON et outils développeur · Aide</title>
+<meta name="description" content="Formateur JSON et boîte à outils pour développeurs : formatez et validez du JSON, décodez des JWT, testez des regex, ou collez une valeur et l’outil adapté…">
 <link rel="canonical" href="https://earntolink.com/help/fr/dev-tray/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/dev-tray/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/dev-tray/">
@@ -16,7 +16,77 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/dev-tray/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/dev-tray/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/dev-tray/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/dev-tray/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/dev-tray/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/dev-tray/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/dev-tray/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/dev-tray/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/dev-tray/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Dev Tray",
+   "url": "https://earntolink.com/help/fr/dev-tray/",
+   "description": "Formateur JSON et boîte à outils pour développeurs : formatez et validez du JSON, décodez des JWT, testez des regex, ou collez une valeur et l’outil adapté…",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "UtilitiesApplication",
+   "inLanguage": "fr",
+   "downloadUrl": "https://apps.microsoft.com/detail/9PK75HLBW84Z?cid=help_dev-tray",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Comment récupérer Pro sur un autre PC ou après une réinstallation ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Connectez-vous au Microsoft Store avec le compte de l’achat, puis Aide > Restaurer l’achat."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Comment obtenir un remboursement ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Demandez-le sur account.microsoft.com > Historique des commandes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "L’application a-t-elle besoin d’Internet ? Mes données sont-elles envoyées ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Uniquement pour les achats et mises à jour du Microsoft Store."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Comment mettre à jour l’application ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > Bibliothèque > Obtenir les mises à jour."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,66 +96,79 @@
 <main class="wrap">
 <p class="crumb"><a href="../">Toutes les applications</a></p>
 <h1>Dev Tray <span class="sub">Aide</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9PK75HLBW84Z">Obtenir dans le Microsoft Store</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9PK75HLBW84Z?cid=help_dev-tray"><picture><source srcset="../../badges/fr-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/fr-dark.svg" alt="Obtenir dans le Microsoft Store" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>Guides pratiques</h2><ul class="plain"><li><a href="how-to-decode-jwt/">Comment décoder un JWT hors ligne sous Windows</a></li><li><a href="how-to-compare-text/">Comment comparer deux textes ou fichiers de configuration sous Windows</a></li><li><a href="how-to-find-tested-regex/">Comment trouver une regex testée pour les IBAN, codes postaux ou adresses e-mail</a></li></ul></section>
 <nav class="toc"><a href="#how">Guides</a><a href="#features">Fonctionnalités</a><a href="#faq">Questions fréquentes</a><a href="#trouble">Résolution des problèmes</a><a href="#contact">Contacter le support</a></nav>
 <section id="how"><h2>Guides</h2>
-<article class="topic" id="json"><h3>Formater et valider du JSON</h3><ol>
-<li>Sélectionnez JSON dans la barre latérale et collez le texte dans Entrée.</li>
-<li>Sélectionnez Formater ou Minifier.</li>
-<li>Si le JSON n’est pas valide, la ligne et la colonne de l’erreur s’affichent.</li>
-<li>Sélectionnez Copier pour copier le résultat.</li>
+<article class="topic" id="smart"><h3>Collez – Dev Tray choisit l’outil</h3><ol>
+<li>Ouvrez Tous les outils et collez dans Collage intelligent, ou sélectionnez Coller.</li>
+<li>Sélectionnez l’outil proposé : votre texte y est déjà.</li>
+<li>Ctrl+K recherche tous les outils à tout moment.</li>
 </ol></article>
-<article class="topic" id="encode"><h3>Encoder et décoder Base64, URL et HTML</h3><ol>
-<li>Sélectionnez Base64, Encodage URL ou HTML dans la barre latérale.</li>
-<li>Sélectionnez Encoder ou Décoder, puis collez le texte dans Entrée.</li>
-<li>Pour le Base64 utilisé dans les URL ou jetons, activez Sûr pour URL.</li>
+<article class="topic" id="quick"><h3>Fenêtre rapide, raccourci et zone de notification</h3><ol>
+<li>Copiez une valeur dans n’importe quelle application et appuyez sur Ctrl+Alt+D : une petite fenêtre s’ouvre avec le contenu collé.</li>
+<li>Copiez-le, ou choisissez Ouvrir dans la grande fenêtre pour plus d’options.</li>
+<li>Dans Paramètres, changez le raccourci et laissez Dev Tray tourner dans la zone de notification après fermeture.</li>
 </ol></article>
-<article class="topic" id="hash"><h3>Hacher du texte et comparer des sommes de contrôle</h3><ol>
-<li>Sélectionnez Hachage et saisissez du texte. MD5, SHA-1, SHA-256 et SHA-512 s’affichent aussitôt.</li>
-<li>Collez la valeur attendue dans Comparer avec un hachage. La ligne correspondante est marquée.</li>
-<li>Pro : activez HMAC et saisissez une clé pour obtenir HMAC-SHA256 et HMAC-SHA512.</li>
+<article class="topic" id="json"><h3>Mettre en forme et convertir JSON, YAML, XML, CSV</h3><ol>
+<li>Choisissez Formateur JSON et collez.</li>
+<li>Utilisez JSONPath pour extraire des valeurs, et JSON ↔ YAML, XML ou CSV pour convertir dans les deux sens.</li>
+<li>JSON vers code crée des classes TypeScript, C#, Dart, Go, Python, Java, Kotlin et Rust.</li>
 </ol></article>
-<article class="topic" id="files"><h3>Vérifier des fichiers téléchargés (Pro)</h3><ol>
-<li>Dans Hachage, sélectionnez Hacher des fichiers et choisissez un ou plusieurs fichiers. Aucune limite de taille.</li>
-<li>Collez la somme de contrôle publiée par le site de téléchargement dans Comparer avec un hachage.</li>
+<article class="topic" id="hash"><h3>Hacher texte et fichiers, HMAC, sommes de contrôle</h3><ol>
+<li>Choisissez Générateur de hachage et tapez du texte : MD5, SHA-1, SHA-224, SHA-256, SHA-384 et SHA-512 s’affichent.</li>
+<li>Sélectionnez Hacher des fichiers ou déposez des fichiers.</li>
+<li>Collez la valeur attendue pour voir Correspond.</li>
 </ol></article>
-<article class="topic" id="jwt"><h3>Lire un JWT</h3><ol>
-<li>Sélectionnez JWT et collez le jeton.</li>
-<li>L’en-tête et la charge utile s’affichent. Si le jeton contient exp, l’heure d’expiration s’affiche.</li>
-<li>La signature n’est pas vérifiée.</li>
+<article class="topic" id="jwt"><h3>JWT, bcrypt et certificats</h3><ol>
+<li>Le décodeur JWT affiche en-tête, charge utile et expiration.</li>
+<li>La signature JWT crée un jeton à partir d’une charge JSON et d’un secret.</li>
+<li>Le décodeur lit les PEM : sujet, émetteur, validité, SAN et empreintes.</li>
 </ol></article>
-<article class="topic" id="time"><h3>Convertir des horodatages Unix</h3><ol>
-<li>Sélectionnez Horodatage et saisissez des secondes, millisecondes ou une date ISO 8601. Maintenant insère l’heure actuelle.</li>
-<li>Les secondes et millisecondes Unix, l’UTC et l’heure locale s’affichent.</li>
+<article class="topic" id="text"><h3>Comparer du texte, regex et lignes</h3><ol>
+<li>Comparaison : collez l’original et le texte modifié.</li>
+<li>Le testeur regex affiche correspondances et groupes.</li>
+<li>Les outils de lignes trient, dédoublonnent, nettoient, mélangent ou numérotent ; le compteur compte caractères, mots et octets.</li>
 </ol></article>
-<article class="topic" id="uuid"><h3>Générer des UUID</h3><ol>
-<li>Sélectionnez UUID, réglez le nombre (1–100) avec − et +, puis sélectionnez Générer.</li>
-<li>Copier copie toute la liste.</li>
+<article class="topic" id="files"><h3>Sommes de dossiers et remplacement dans des fichiers</h3><ol>
+<li>Sommes de dossiers : Créer SHA256SUMS, choisissez un dossier et enregistrez.</li>
+<li>Remplacer dans des fichiers : choisissez les fichiers, saisissez la regex et le remplacement.</li>
+<li>L’aperçu montre chaque modification avant écriture.</li>
 </ol></article>
-<article class="topic" id="regex"><h3>Tester des expressions régulières</h3><ol>
-<li>Sélectionnez Regex, saisissez un motif et collez le texte de test dans Entrée.</li>
-<li>Les correspondances et groupes sont listés avec leur nombre.</li>
-<li>Pro : activez Remplacer et saisissez par exemple $1 pour prévisualiser le résultat. Options multiligne et dot-all disponibles.</li>
+<article class="topic" id="library"><h3>Bibliothèque de regex, aide-mémoire et .gitignore</h3><ol>
+<li>Dans la barre latérale, sous Référence, choisissez Bibliothèque de regex.</li>
+<li>Utiliser dans le testeur ouvre le motif avec son premier exemple dans le testeur de regex, Copier le motif le copie.</li>
+<li>Aide-mémoire : 30 fiches pour Git, SQL, HTTP, regex, raccourcis, shell et formats de données ; la recherche filtre les lignes.</li>
+</ol></article>
+<article class="topic" id="cli"><h3>Ligne de commande</h3><ol>
+<li>Ouvrez le Terminal et tapez devtray --help.</li>
+<li>Enchaînez jusqu’à 3 outils sur une ligne : devtray chain base64:decode gzip:decode json.</li>
+</ol></article>
+<article class="topic" id="explorer"><h3>Explorateur, démarrage dans la zone de notification et palette</h3><ol>
+<li>Sélectionnez jusqu’à 50 fichiers dans l’Explorateur, clic droit puis Calculer le hachage avec Dev Tray, dans le premier menu sous Windows 11.</li>
+<li>Paramètres › Démarrer avec Windows dans la zone de notification : Dev Tray démarre masqué à l’ouverture de session, la fenêtre rapide et l’icône sont prêtes.</li>
+<li>Ctrl+K ouvre la palette de commandes – tout outil ou action par son nom, dans l’une des 10 langues –, Ctrl+/ affiche tous les raccourcis.</li>
 </ol></article>
 </section>
-<section id="features"><h2>Fonctionnalités</h2><ul><li>JSON : formater, minifier et valider avec position d’erreur</li><li>Encodage/décodage Base64, URL et HTML</li><li>MD5, SHA-1, SHA-256, SHA-512 et comparaison de sommes</li><li>Décodeur JWT, UUID et conversion Unix</li><li>Hors connexion – rien ne quitte votre PC</li><li>Gratuit : les neuf outils · Pro : remplacement regex, hachage de fichiers, HMAC</li></ul></section>
+<section id="features"><h2>Fonctionnalités</h2><ul><li>Formateur et validateur JSON avec ligne et colonne, JSONPath et JSON Schema</li><li>Décodeur JWT avec vérification et signature de HS256 à HS512</li><li>Base64 pour texte et images, Base32, URL, entités HTML, hexadécimal et GZip</li><li>Comparaison de texte côte à côte ou unifiée, diff et patch JSON</li><li>Horodatages Unix, bases, tailles en octets, couleurs avec contraste WCAG, cron et chmod</li><li>Testeur de regex avec groupes et remplacement, et 524 regex testées</li><li>Collez ou sélectionnez une valeur et voyez la réponse</li><li>Sélectionnez du texte dans toute application et appuyez sur Ctrl+Alt+D</li><li>Hachages du texte et des fichiers de toute taille, HMAC et CRC-32</li><li>bcrypt, mots de passe, UUID v4 et v7, ULID, NanoID et codes QR</li><li>JSON vers classes TypeScript, C#, Dart, Go, Python, Java, Kotlin et Rust</li><li>Formateurs XML, YAML, SQL, HTML, CSS et TOML</li><li>Sous-réseaux IPv4 et IPv6, codes HTTP, types MIME et curl vers code</li><li>30 aide-mémoire et 316 modèles .gitignore</li><li>Ligne de commande devtray avec des chaînes d’outils</li><li>Calculer le hachage avec Dev Tray dans le menu de l’Explorateur</li><li>Historique du presse-papiers des valeurs reconnues</li></ul></section>
 <section id="faq"><h2>Questions fréquentes</h2>
-<details id="q-pro"><summary>Qu’est-ce que Pro ?</summary><p>Pro est un module complémentaire acheté une seule fois dans le Microsoft Store, sans abonnement. Il fonctionne sur les PC Windows connectés au même compte Microsoft.</p></details>
-<details id="q-restore"><summary>Comment récupérer Pro sur un autre PC ou après une réinstallation ?</summary><p>Connectez-vous au Microsoft Store avec le compte de l’achat, puis sélectionnez Aide &gt; Restaurer l’achat.</p></details>
-<details id="q-refund"><summary>Comment obtenir un remboursement ?</summary><p>Les paiements et remboursements sont gérés par Microsoft. Accédez à account.microsoft.com &gt; Historique des commandes, sélectionnez la commande et demandez un remboursement. La politique de remboursement de Microsoft s’applique.</p></details>
-<details id="q-offline"><summary>L’application a-t-elle besoin d’Internet ? Mes données sont-elles envoyées ?</summary><p>Non. Les fichiers et saisies sont traités uniquement sur ce PC et ne sont jamais envoyés. Aucun compte, publicité ni suivi. Internet sert uniquement aux achats et mises à jour du Microsoft Store.</p></details>
-<details id="q-update"><summary>Comment mettre à jour l’application ?</summary><p>Le Microsoft Store installe les mises à jour automatiquement. Pour vérifier maintenant, ouvrez Microsoft Store &gt; Bibliothèque et sélectionnez Obtenir les mises à jour.</p></details></section>
+<details id="q-restore"><summary>Comment récupérer Pro sur un autre PC ou après une réinstallation ?</summary><p>Connectez-vous au Microsoft Store avec le compte de l’achat, puis Aide &gt; Restaurer l’achat.</p></details>
+<details id="q-refund"><summary>Comment obtenir un remboursement ?</summary><p>Demandez-le sur account.microsoft.com &gt; Historique des commandes.</p></details>
+<details id="q-offline"><summary>L’application a-t-elle besoin d’Internet ? Mes données sont-elles envoyées ?</summary><p>Uniquement pour les achats et mises à jour du Microsoft Store.</p></details>
+<details id="q-update"><summary>Comment mettre à jour l’application ?</summary><p>Microsoft Store &gt; Bibliothèque &gt; Obtenir les mises à jour.</p></details></section>
 <section id="trouble"><h2>Résolution des problèmes</h2>
-<details id="q-invalid"><summary>« Entrée non valide » s’affiche.</summary><p>Vérifiez la position ligne:colonne affichée. Les causes fréquentes sont les virgules finales, les apostrophes et les commentaires, interdits en JSON.</p></details>
-<details id="q-binary"><summary>Le décodage Base64 affiche des octets hexadécimaux au lieu de texte.</summary><p>Les données décodées ne sont pas du texte UTF-8 (image ou données compressées, par exemple). Les octets sont affichés en hexadécimal sans perte.</p></details>
-<details id="q-proLocked"><summary>J’ai acheté Pro, mais les fonctions restent verrouillées.</summary><p>Sélectionnez Aide &gt; Restaurer l’achat. Vérifiez que le Microsoft Store est connecté au compte de l’achat. Juste après l’achat, la confirmation peut prendre quelques minutes.</p></details>
-<details id="q-language"><summary>Comment changer la langue de l’application ?</summary><p>L’application suit la langue d’affichage de Windows. Modifiez-la dans Paramètres &gt; Heure et langue &gt; Langue et région, puis redémarrez l’application.</p></details>
-<details id="q-reset"><summary>L’application ne démarre pas ou ne répond plus.</summary><p>Fermez puis rouvrez l’application. Si le problème persiste, ouvrez Paramètres &gt; Applications &gt; Applications installées &gt; Options avancées de l’application, puis sélectionnez Réparer. Réinitialiser efface aussi les paramètres.</p></details></section>
+<details id="q-invalid"><summary>« Entrée non valide » s’affiche.</summary><p>Vérifiez la position ligne:colonne affichée.</p></details>
+<details id="q-binary"><summary>Le décodage Base64 affiche des octets hexadécimaux au lieu de texte.</summary><p>Les données décodées ne sont pas du texte UTF-8 (image ou données compressées, par exemple).</p></details>
+<details id="q-hotkey"><summary>Le raccourci n’ouvre pas la fenêtre rapide.</summary><p>Dev Tray doit être ouvert, ou activez Rester dans la zone de notification dans Paramètres.</p></details>
+<details id="q-tray"><summary>Dev Tray continue après la fermeture.</summary><p>Clic droit sur l’icône → Quitter, ou désactivez-la dans Paramètres.</p></details>
+<details id="q-proLocked"><summary>J’ai acheté Pro, mais les fonctions restent verrouillées.</summary><p>Aide &gt; Restaurer l’achat, avec le Microsoft Store connecté au compte de l’achat.</p></details>
+<details id="q-language"><summary>Comment changer la langue de l’application ?</summary><p>L’app suit Windows : Paramètres &gt; Heure et langue &gt; Langue et région, puis redémarrez l’app.</p></details>
+<details id="q-reset"><summary>L’application ne démarre pas ou ne répond plus.</summary><p>Rouvrez l’app ou utilisez Paramètres &gt; Applications &gt; Applications installées &gt; Options avancées &gt; Réparer.</p></details></section>
 <section id="contact" class="contact"><h2>Contacter le support</h2><p>Écrivez à hello@earntolink.com en indiquant le nom et la version de l’application. Dans l’application, Aide &gt; Contacter le support ajoute ces informations automatiquement.</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BDev%20Tray%5D%20Support">Envoyer un e-mail</a> <a href="privacy/">Politique de confidentialité</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/dev-tray/" hreflang="en">English</a> · <a href="../../ko/dev-tray/" hreflang="ko">한국어</a> · <a href="../../ja/dev-tray/" hreflang="ja">日本語</a> · <a href="../../zh/dev-tray/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/dev-tray/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/dev-tray/" hreflang="de">Deutsch</a> · <span aria-current="true">Français</span> · <a href="../../es/dev-tray/" hreflang="es">Español</a> · <a href="../../pt/dev-tray/" hreflang="pt-BR">Português</a> · <a href="../../it/dev-tray/" hreflang="it">Italiano</a></p>
+<p class="langs"><a href="../../en/dev-tray/" hreflang="en">English</a> · <a href="../../ko/dev-tray/" hreflang="ko">한국어</a> · <a href="../../ja/dev-tray/" hreflang="ja">日本語</a> · <a href="../../zh/dev-tray/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/dev-tray/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/dev-tray/" hreflang="de">Deutsch</a> · <span aria-current="true">Français</span> · <a href="../../es/dev-tray/" hreflang="es">Español</a> · <a href="../../pt/dev-tray/" hreflang="pt-BR">Português</a> · <a href="../../it/dev-tray/" hreflang="it">Italiano</a> · <a href="../../ru/dev-tray/" hreflang="ru">Русский</a> · <a href="../../pl/dev-tray/" hreflang="pl">Polski</a> · <a href="../../id/dev-tray/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/dev-tray/" hreflang="nl">Nederlands</a> · <a href="../../tr/dev-tray/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

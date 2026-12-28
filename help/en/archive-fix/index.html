@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Archive Fix · Help</title>
-<meta name="description" content="Archive Fix · Help">
+<title>Archive Fix: ZIP, RAR &amp; 7Z Extractor · Help</title>
+<meta name="description" content="Open ZIP, RAR, 7Z and more than 30 archive formats from File Explorer, fix garbled file names, create ZIP and 7Z, and recover damaged ZIP downloads. Opening…">
 <link rel="canonical" href="https://earntolink.com/help/en/archive-fix/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/archive-fix/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/archive-fix/">
@@ -16,7 +16,85 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/archive-fix/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/archive-fix/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/archive-fix/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/archive-fix/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/archive-fix/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/archive-fix/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/archive-fix/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/archive-fix/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/archive-fix/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Archive Fix",
+   "url": "https://earntolink.com/help/en/archive-fix/",
+   "description": "Open ZIP, RAR, 7Z and more than 30 archive formats from File Explorer, fix garbled file names, create ZIP and 7Z, and recover damaged ZIP downloads. Opening…",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "UtilitiesApplication",
+   "inLanguage": "en",
+   "downloadUrl": "https://apps.microsoft.com/detail/9N70K3HHKV4V?cid=help_archive-fix",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I get Pro back on another PC or after reinstalling?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sign in to the Microsoft Store with the purchase account, then select Help > Restore purchase."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I get a refund?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Request it at account.microsoft.com > Order history."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the app need the internet? Is my data sent anywhere?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only for Microsoft Store purchases and updates."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which file formats are supported?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Open and extract: ZIP, RAR, 7Z, TAR, GZ, BZ2, XZ, ZST, ISO, CAB and more. Create: ZIP, 7Z, TAR, TAR.GZ, TAR.XZ."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I update the app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > Library > Get updates."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,41 +104,96 @@
 <main class="wrap">
 <p class="crumb"><a href="../">All apps</a></p>
 <h1>Archive Fix <span class="sub">Help</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9N70K3HHKV4V">Get it from Microsoft Store</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9N70K3HHKV4V?cid=help_archive-fix"><picture><source srcset="../../badges/en-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/en-dark.svg" alt="Get it from Microsoft Store" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>How-to guides</h2><ul class="plain"><li><a href="how-to-fix-garbled-zip-file-names/">How to fix garbled file names in a ZIP file</a></li><li><a href="how-to-password-protect-a-zip-file/">How to password-protect a ZIP file on Windows</a></li><li><a href="how-to-recover-files-from-a-damaged-zip/">How to repair a damaged ZIP and recover the files</a></li><li><a href="how-to-open-rar-and-7z-files/">How to open RAR and 7Z files on Windows</a></li><li><a href="how-to-join-split-files/">How to join .001 and .002 split files on Windows</a></li></ul></section>
 <nav class="toc"><a href="#how">How-to</a><a href="#features">Features</a><a href="#faq">FAQ</a><a href="#trouble">Troubleshooting</a><a href="#contact">Contact support</a></nav>
 <section id="how"><h2>How-to</h2>
-<article class="topic" id="extract"><h3>Extract an archive</h3><ol>
-<li>Open an archive or drag it into the window. The files inside are listed before extracting.</li>
-<li>Select Extract. Files go into a new folder and are never overwritten.</li>
+<h3 class="group" id="sec-openExtract">Open and extract</h3>
+<article class="topic" id="browse"><h3>See what is inside an archive</h3><ol>
+<li>Double-click a ZIP, RAR or 7Z file, or select Open archive.</li>
+<li>Select a text or picture file to preview it.</li>
+<li>Check items and select the Extract button with the count, or Test.</li>
 </ol></article>
+<article class="topic" id="extract"><h3>Extract an archive</h3><ol>
+<li>Open an archive or drag it into the window.</li>
+<li>Select Extract; files go into a new folder.</li>
+</ol></article>
+<article class="topic" id="explorer"><h3>Extract from the right-click menu</h3><ol>
+<li>In File Explorer, right-click an archive or files and open Archive Fix.</li>
+<li>For an archive, choose Extract here, Extract to a folder or Open.</li>
+</ol></article>
+<article class="topic" id="remembered51"><h3>Open a ZIP with passwords you remember</h3><ol>
+<li>After two wrong passwords for a ZIP, select Try remembered passwords.</li>
+<li>Type the passwords you remember, one per line.</li>
+<li>Use it only for files you made or may open.</li>
+</ol></article>
+<article class="topic" id="recover30"><h3>Recover files from a damaged ZIP</h3><ol>
+<li>For a damaged ZIP, select Recover files.</li>
+<li>Every complete file is extracted into a new folder.</li>
+</ol></article>
+<article class="topic" id="undo40"><h3>Undo an extraction</h3><ol>
+<li>After extracting, the result line shows Open folder and Undo.</li>
+<li>Recent extractions in the sidebar keeps the last 20.</li>
+</ol></article>
+<article class="topic" id="safety40"><h3>Downloaded files and programs</h3><ol>
+<li>Extracted files keep Windows’ download mark.</li>
+<li>Programs inside an archive have a shield; fake document names are red.</li>
+</ol></article>
+<article class="topic" id="pictures40"><h3>Pictures, search, split files and ISO</h3><ol>
+<li>Select Picture view to see thumbnails without extracting.</li>
+<li>Press Ctrl+F to search every folder.</li>
+<li>Right-click the first piece of split files and select Join split files.</li>
+</ol></article>
+<h3 class="group" id="sec-namesCreate">Names and creating</h3>
 <article class="topic" id="names"><h3>Fix garbled file names</h3><ol>
-<li>Korean, Japanese, and Chinese ZIP names made on other systems are repaired automatically.</li>
-<li>If names still look wrong, choose the encoding manually. The free version repairs names in 3 ZIP files a day.</li>
+<li>Garbled Korean, Japanese and Chinese ZIP names are repaired automatically.</li>
+<li>If names still look wrong, choose the encoding manually.</li>
 </ol></article>
 <article class="topic" id="create"><h3>Create a ZIP or 7Z</h3><ol>
-<li>Add files and folders, choose ZIP or 7Z, and create.</li>
-<li>Pro: set an AES-256 password.</li>
+<li>Add files and folders, choose a format and create.</li>
+<li>Set an AES-256 password for ZIP or 7Z if needed.</li>
+</ol></article>
+<article class="topic" id="fixnames40"><h3>Fix broken names of files you already extracted</h3><ol>
+<li>Right-click a folder and select Archive Fix &gt; Fix names in this folder.</li>
+<li>Select Rename; Undo puts the old names back.</li>
+</ol></article>
+<h3 class="group" id="sec-checkPro">Checks and keyboard</h3>
+<article class="topic" id="check30"><h3>Check an archive</h3><ol>
+<li>In an open archive, select Test to check every file.</li>
+<li>Compare with folder shows changed, missing and added files.</li>
+</ol></article>
+<article class="topic" id="protools"><h3>More tools</h3><ol>
+<li>Drop several archives and choose Extract each into its own folder.</li>
+<li>In an open archive, select Convert to save it as ZIP or 7Z.</li>
+<li>In Settings, save passwords to try automatically.</li>
+</ol></article>
+<article class="topic" id="cli30"><h3>Use the command line</h3><ol>
+<li>In a terminal, archivefix --help lists every command.</li>
+</ol></article>
+<article class="topic" id="keyboard30"><h3>Use Archive Fix with the keyboard</h3><ol>
+<li>Press Ctrl+K, type a few letters and press Enter.</li>
+<li>Ctrl+/ shows all shortcuts.</li>
+<li>In the list, Space selects and Ctrl+E extracts.</li>
 </ol></article>
 </section>
-<section id="features"><h2>Features</h2><ul><li>16 formats incl. ZIP, 7Z, RAR</li><li>Garbled filename repair (Korean, Japanese, Chinese) – free 3 a day</li><li>Preview before extracting</li><li>AES-256 password archives (Pro)</li><li>Never overwrites existing files</li><li>Free: extract and compress · Pro: AES-256, unlimited repair</li></ul></section>
+<section id="features"><h2>Features</h2><ul><li>Opens ZIP, RAR, 7Z, ISO and more than 30 archive formats</li><li>Fixes garbled file names from Japanese, Chinese or Korean Windows</li><li>Extract here or to a folder from the File Explorer menu</li><li>Compress files and folders to ZIP or 7Z</li><li>AES-256 passwords for ZIP and 7Z</li><li>Recovers files from damaged ZIP, TAR.GZ, 7Z and RAR archives</li><li>Picture thumbnails and search inside an archive</li><li>Undo for the last 20 extractions</li><li>Warning for programs that pretend to be documents</li><li>Add, rename and delete files inside ZIP, 7Z and TAR</li><li>SHA-256 list of every file inside an archive</li><li>archivefix command line with --json output</li><li>Recovery report for damaged downloads with the files recovered, the files cut off and where the damage starts</li><li>Recovered files repacked as a new ZIP with the original folders</li></ul></section>
 <section id="faq"><h2>FAQ</h2>
-<details id="q-pro"><summary>What is Pro?</summary><p>Pro is a one-time add-on purchase in the Microsoft Store, not a subscription. It works on Windows PCs signed in with the same Microsoft account.</p></details>
-<details id="q-restore"><summary>How do I get Pro back on another PC or after reinstalling?</summary><p>Sign in to the Microsoft Store with the account used for the purchase, then select Help &gt; Restore purchase.</p></details>
-<details id="q-refund"><summary>How do I get a refund?</summary><p>Payments and refunds are handled by Microsoft. Go to account.microsoft.com &gt; Order history, select the order, and request a refund. Microsoft’s refund policy applies.</p></details>
-<details id="q-offline"><summary>Does the app need the internet? Is my data sent anywhere?</summary><p>No. Files and input are processed only on this PC and are never uploaded. There are no accounts, ads, or tracking. The internet is used only for Microsoft Store purchases and updates.</p></details>
-<details id="q-formats"><summary>Which file formats are supported?</summary><p>Extract: ZIP, 7Z, RAR, TAR, GZ, XZ, ISO and more (16 formats, including password-protected archives). Create: ZIP and 7Z; AES-256 password with Pro.</p></details>
-<details id="q-update"><summary>How do I update the app?</summary><p>The Microsoft Store installs updates automatically. To check now, open Microsoft Store &gt; Library and select Get updates.</p></details></section>
+<details id="q-restore"><summary>How do I get Pro back on another PC or after reinstalling?</summary><p>Sign in to the Microsoft Store with the purchase account, then select Help &gt; Restore purchase.</p></details>
+<details id="q-refund"><summary>How do I get a refund?</summary><p>Request it at account.microsoft.com &gt; Order history.</p></details>
+<details id="q-offline"><summary>Does the app need the internet? Is my data sent anywhere?</summary><p>Only for Microsoft Store purchases and updates.</p></details>
+<details id="q-formats"><summary>Which file formats are supported?</summary><p>Open and extract: ZIP, RAR, 7Z, TAR, GZ, BZ2, XZ, ZST, ISO, CAB and more. Create: ZIP, 7Z, TAR, TAR.GZ, TAR.XZ.</p></details>
+<details id="q-update"><summary>How do I update the app?</summary><p>Microsoft Store &gt; Library &gt; Get updates.</p></details></section>
 <section id="trouble"><h2>Troubleshooting</h2>
-<details id="q-pw"><summary>Extraction fails with a password error.</summary><p>Check the password, including uppercase and lowercase letters and the keyboard language. Passwords can’t be recovered.</p></details>
-<details id="q-fileOpen"><summary>A file won’t open.</summary><p>The file may be open in another app, damaged, or in an unsupported format. Close other apps that use it and try again. See the supported formats above.</p></details>
-<details id="q-save"><summary>The app can’t save or export.</summary><p>The folder may be read-only or the disk may be full. Choose another folder, such as Documents. If Controlled folder access is on in Windows Security, allow this app.</p></details>
-<details id="q-proLocked"><summary>I bought Pro, but features are still locked.</summary><p>Select Help &gt; Restore purchase. Make sure the Microsoft Store is signed in with the account used for the purchase. Right after buying, confirmation can take a few minutes.</p></details>
-<details id="q-reset"><summary>The app doesn’t start or stops responding.</summary><p>Close and reopen the app. If it continues, go to Settings &gt; Apps &gt; Installed apps, open the app’s Advanced options, and select Repair. Reset also clears app settings.</p></details></section>
+<details id="q-pw"><summary>Extraction fails with a password error.</summary><p>Check uppercase and lowercase letters and the keyboard language.</p></details>
+<details id="q-fileOpen"><summary>A file won’t open.</summary><p>Close other apps that use it and try again; otherwise it’s damaged or unsupported.</p></details>
+<details id="q-save"><summary>The app can’t save or export.</summary><p>Choose another folder, such as Documents, or allow the app in Controlled folder access.</p></details>
+<details id="q-proLocked"><summary>I bought Pro, but features are still locked.</summary><p>Select Help &gt; Restore purchase, with the Microsoft Store signed in to the purchase account.</p></details>
+<details id="q-reset"><summary>The app doesn’t start or stops responding.</summary><p>Reopen the app, or use Settings &gt; Apps &gt; Installed apps &gt; Advanced options &gt; Repair.</p></details></section>
 <section id="contact" class="contact"><h2>Contact support</h2><p>Email hello@earntolink.com with the app name and version. In the app, Help &gt; Contact support adds this information automatically.</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BArchive%20Fix%5D%20Support">Send email</a> <a href="privacy/">Privacy policy</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><span aria-current="true">English</span> · <a href="../../ko/archive-fix/" hreflang="ko">한국어</a> · <a href="../../ja/archive-fix/" hreflang="ja">日本語</a> · <a href="../../zh/archive-fix/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/archive-fix/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/archive-fix/" hreflang="de">Deutsch</a> · <a href="../../fr/archive-fix/" hreflang="fr">Français</a> · <a href="../../es/archive-fix/" hreflang="es">Español</a> · <a href="../../pt/archive-fix/" hreflang="pt-BR">Português</a> · <a href="../../it/archive-fix/" hreflang="it">Italiano</a></p>
+<p class="langs"><span aria-current="true">English</span> · <a href="../../ko/archive-fix/" hreflang="ko">한국어</a> · <a href="../../ja/archive-fix/" hreflang="ja">日本語</a> · <a href="../../zh/archive-fix/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/archive-fix/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/archive-fix/" hreflang="de">Deutsch</a> · <a href="../../fr/archive-fix/" hreflang="fr">Français</a> · <a href="../../es/archive-fix/" hreflang="es">Español</a> · <a href="../../pt/archive-fix/" hreflang="pt-BR">Português</a> · <a href="../../it/archive-fix/" hreflang="it">Italiano</a> · <a href="../../ru/archive-fix/" hreflang="ru">Русский</a> · <a href="../../pl/archive-fix/" hreflang="pl">Polski</a> · <a href="../../id/archive-fix/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/archive-fix/" hreflang="nl">Nederlands</a> · <a href="../../tr/archive-fix/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

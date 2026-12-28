@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Findall · 說明</title>
-<meta name="description" content="Findall · 說明">
+<title>Findall: 檔案搜尋與全文搜尋 · 說明</title>
+<meta name="description" content="輸入即可找到檔案，還能搜尋文件、PDF 和圖片中的文字。按 Ctrl+Alt+Space 開啟，在設定中啟用後按一下 Win 鍵也能開啟。Pro 為一次買斷。搜尋檔案名稱和文件內容免費。">
 <link rel="canonical" href="https://earntolink.com/help/zh-Hant/findall/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/findall/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/findall/">
@@ -16,7 +16,77 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/findall/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/findall/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/findall/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/findall/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/findall/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/findall/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/findall/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/findall/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/findall/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Findall",
+   "url": "https://earntolink.com/help/zh-Hant/findall/",
+   "description": "輸入即可找到檔案，還能搜尋文件、PDF 和圖片中的文字。按 Ctrl+Alt+Space 開啟，在設定中啟用後按一下 Win 鍵也能開啟。Pro 為一次買斷。搜尋檔案名稱和文件內容免費。",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "UtilitiesApplication",
+   "inLanguage": "zh-Hant",
+   "downloadUrl": "https://apps.microsoft.com/detail/9NV4NVGX0R4X?cid=help_findall",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "如何在其他電腦上或重新安裝後還原 Pro？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "以購買時的帳戶登入 Microsoft Store → 「說明」>「還原購買」"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何申請退款？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "在 account.microsoft.com > 訂單記錄 中申請"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "需要連線嗎？我的資料會被傳送嗎？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "僅在 Microsoft Store 購買、更新以及部分功能首次下載模型時需要"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何更新應用程式？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > 「媒體櫃」>「取得更新」"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,40 +96,59 @@
 <main class="wrap">
 <p class="crumb"><a href="../">所有應用程式</a></p>
 <h1>Findall <span class="sub">說明</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9NV4NVGX0R4X">從 Microsoft Store 取得</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9NV4NVGX0R4X?cid=help_findall"><picture><source srcset="../../badges/zh-Hant-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/zh-Hant-dark.svg" alt="從 Microsoft Store 取得" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>操作指南</h2><ul class="plain"><li><a href="how-to-search-inside-files/">如何在 Windows 上搜尋 PDF 和 Word 檔案裡的內容</a></li><li><a href="how-to-find-files-fast/">如何用快速鍵快速找到檔案</a></li><li><a href="how-to-search-folder-from-explorer/">如何從檔案總管只搜尋一個資料夾</a></li><li><a href="how-to-find-recently-changed-files/">如何在 Windows 上尋找最近修改的檔案</a></li><li><a href="how-to-filter-files-by-type-size-date/">如何依類型、大小和日期篩選檔案搜尋結果</a></li></ul></section>
 <nav class="toc"><a href="#how">使用方式</a><a href="#features">功能</a><a href="#faq">常見問題</a><a href="#trouble">疑難排解</a><a href="#contact">聯絡支援</a></nav>
 <section id="how"><h2>使用方式</h2>
 <article class="topic" id="search"><h3>依名稱尋找檔案</h3><ol>
-<li>首次選擇要建立索引的磁碟機和資料夾。新增、重新命名和刪除的檔案會自動更新。</li>
-<li>輸入即可立即顯示結果。可依類型、大小、日期篩選，並使用 ext:pdf、size:&gt;100mb、dm:2025-06、"精確詞組"、!排除 等語法。</li>
+<li>首次選擇要建立索引的磁碟機和資料夾。</li>
+<li>輸入即可立即顯示結果。</li>
+<li>可依類型、大小、日期篩選，並使用 ext:pdf、size:&gt;100mb、dm:2025-06、"精確詞組"、!排除 等語法。</li>
 </ol></article>
 <article class="topic" id="hotkey"><h3>隨處搜尋</h3><ol>
-<li>按全域快速鍵可開啟小型搜尋視窗。應用程式可在通知區域中待命。</li>
+<li>按全域快速鍵可開啟小型搜尋視窗。</li>
 <li>用 ↑ ↓ 和 Enter 開啟，Ctrl+Enter 在資料夾中顯示，Ctrl+Shift+C 複製路徑。</li>
 </ol></article>
-<article class="topic" id="deep"><h3>搜尋檔案內容 (Pro)</h3><ol>
-<li>為 PDF、Word、Excel、PowerPoint、文字和程式碼開啟內容索引。免費版顯示包含該詞的檔案數量。</li>
-<li>Pro 會顯示帶醒目提示摘錄的相符檔案，並提供圖片文字 (OCR)、依描述搜尋相片和人物。</li>
+<article class="topic" id="deep"><h3>搜尋檔案內容</h3><ol>
+<li>開啟「檔案內容」，選擇要讀取的資料夾（建議文件、桌面和下載），然後選擇「立即建立索引」。</li>
+<li>輸入詞語，相符的行會醒目提示</li>
+<li>開啟「圖片中的文字」可讀取螢幕擷取和掃描</li>
+</ol></article>
+<article class="topic" id="saved"><h3>最近變更、儲存的搜尋和 CSV</h3><ol>
+<li>選擇「最近變更」，查看過去 7 天內變更的檔案，最新的在前。</li>
+</ol></article>
+<article class="topic" id="live"><h3>隨時最新</h3><ol>
+<li>首次建立清單後，Findall 會監看你選擇的位置。</li>
+<li>「設定 › 隨 Windows 啟動」（你開啟前為關閉）會讓 Findall 在系統匣中待命，快速鍵可立即開啟，清單也保持最新。</li>
+</ol></article>
+<article class="topic" id="chips"><h3>篩選標籤和預覽</h3><ol>
+<li>搜尋方塊下方的標籤可依類型、大小、日期和資料夾篩選。</li>
+<li>選取檔案即可在預覽窗格中查看。</li>
+</ol></article>
+<article class="topic" id="explorer"><h3>從檔案總管和命令列</h3><ol>
+<li>以滑鼠右鍵按一下資料夾、磁碟或資料夾空白處，選擇「用 Findall 在此處搜尋」（Windows 11 中在第一層選單）。</li>
+<li>加 --json 輸出機器可讀格式；findall --help 列出全部命令。</li>
 </ol></article>
 </section>
-<section id="features"><h2>功能</h2><ul><li>邊輸入邊搜檔名：百萬檔案毫秒出結果，即時更新</li><li>篩選、萬用字元、規則運算式、大小和日期；排序、預覽、拖出檔案</li><li>全域快速鍵在任何應用程式上開啟小搜尋框</li><li>搜尋 PDF、Word、Excel、PowerPoint、文字和程式碼的內容（Pro）</li><li>依文字描述或人物尋找照片（Pro）</li><li>離線使用，不需帳戶和系統管理員權限</li></ul></section>
+<section id="features"><h2>功能</h2><ul><li>隨著輸入在各磁碟機中尋找檔名</li><li>即時跟上新增、重新命名和刪除的索引</li><li>搜尋 PDF、Word、Excel、PowerPoint 和程式碼檔案內部</li><li>預覽中醒目標示相符的行</li><li>用 Win 鍵或 Ctrl+Alt+Space 開啟搜尋視窗</li><li>說明找不到檔案的原因並可包含</li><li>按右鍵排除資料夾</li><li>類型、大小、日期和資料夾篩選</li><li>螢幕擷取畫面和掃描檔中的文字</li><li>網路磁碟機和 NAS 共用</li><li>儲存的搜尋和搜尋結果 CSV</li><li>檔案總管功能表中的「用 Findall 在此處搜尋」</li><li>最近 7 天變更的檔案</li><li>不需系統管理員權限</li></ul></section>
 <section id="faq"><h2>常見問題</h2>
-<details id="q-pro"><summary>什麼是 Pro？</summary><p>Pro 是在 Microsoft Store 中一次性購買的附加元件，不是訂閱。可在使用同一 Microsoft 帳戶登入的 Windows 電腦上使用。</p></details>
-<details id="q-restore"><summary>如何在其他電腦上或重新安裝後還原 Pro？</summary><p>使用購買時的帳戶登入 Microsoft Store，然後選取「說明」&gt;「還原購買」。</p></details>
-<details id="q-refund"><summary>如何申請退款？</summary><p>付款和退款由 Microsoft 處理。前往 account.microsoft.com &gt;「訂單記錄」，選取訂單並申請退款。適用 Microsoft 退款政策。</p></details>
-<details id="q-offlineDownload"><summary>需要連線嗎？我的資料會被傳送嗎？</summary><p>檔案和輸入內容僅在此電腦上處理，不會上傳。部分功能首次使用時會下載一次模型或元件，之後可離線使用。沒有帳戶、廣告或追蹤。</p></details>
-<details id="q-update"><summary>如何更新應用程式？</summary><p>Microsoft Store 會自動安裝更新。若要立即檢查，請開啟 Microsoft Store &gt;「媒體櫃」，然後選取「取得更新」。</p></details></section>
+<details id="q-restore"><summary>如何在其他電腦上或重新安裝後還原 Pro？</summary><p>以購買時的帳戶登入 Microsoft Store → 「說明」&gt;「還原購買」</p></details>
+<details id="q-refund"><summary>如何申請退款？</summary><p>在 account.microsoft.com &gt; 訂單記錄 中申請</p></details>
+<details id="q-offlineDownload"><summary>需要連線嗎？我的資料會被傳送嗎？</summary><p>僅在 Microsoft Store 購買、更新以及部分功能首次下載模型時需要</p></details>
+<details id="q-update"><summary>如何更新應用程式？</summary><p>Microsoft Store &gt; 「媒體櫃」&gt;「取得更新」</p></details></section>
 <section id="trouble"><h2>疑難排解</h2>
-<details id="q-missing"><summary>找不到確實存在的檔案。</summary><p>請確認該磁碟機或資料夾已包含在索引設定中。網路磁碟機和 Windows 不允許讀取的資料夾會被略過。</p></details>
-<details id="q-slow"><summary>處理速度慢。</summary><p>大型檔案或大量檔案需要更長時間。請關閉其他佔用資源的應用程式，筆電請接上電源，並在工作完成前避免電腦進入睡眠。</p></details>
-<details id="q-proLocked"><summary>已購買 Pro，但功能仍被鎖定。</summary><p>選取「說明」&gt;「還原購買」。請確認 Microsoft Store 已使用購買時的帳戶登入。剛購買後，確認可能需要幾分鐘。</p></details>
-<details id="q-language"><summary>如何變更應用程式語言？</summary><p>應用程式會跟隨 Windows 顯示語言。在「設定」&gt;「時間與語言」&gt;「語言與地區」中變更，然後重新啟動應用程式。</p></details>
-<details id="q-reset"><summary>應用程式無法啟動或沒有回應。</summary><p>關閉並重新開啟應用程式。如果問題仍存在，請前往「設定」&gt;「應用程式」&gt;「已安裝的應用程式」，開啟此應用程式的「進階選項」並選取「修復」。「重設」也會清除應用程式設定。</p></details></section>
+<details id="q-missing"><summary>找不到確實存在的檔案。</summary><p>請確認該磁碟機或資料夾已包含在索引設定中。</p></details>
+<details id="q-slow"><summary>處理速度慢。</summary><p>關閉其他耗用資源的應用程式，筆電保持接上電源</p></details>
+<details id="q-ocrtext"><summary>找不到螢幕擷取中的文字。</summary><p>在「檔案內容」中開啟「圖片中的文字」並選擇「立即建立索引」。</p></details>
+<details id="q-cloudonly"><summary>找不到 OneDrive 檔案中的詞語。</summary><p>對資料夾選擇「一律保留在此裝置上」，再選擇「立即建立索引」。</p></details>
+<details id="q-proLocked"><summary>已購買 Pro，但功能仍被鎖定。</summary><p>以購買時的帳戶登入 Microsoft Store → 「說明」&gt;「還原購買」</p></details>
+<details id="q-language"><summary>如何變更應用程式語言？</summary><p>在 Windows「設定」&gt;「時間與語言」&gt;「語言與地區」中變更，再重新啟動應用程式</p></details>
+<details id="q-reset"><summary>應用程式無法啟動或沒有回應。</summary><p>重新開啟應用程式，或選取「設定」&gt;「應用程式」&gt;「已安裝的應用程式」&gt;「進階選項」&gt;「修復」</p></details></section>
 <section id="contact" class="contact"><h2>聯絡支援</h2><p>請傳送郵件至 hello@earntolink.com，並註明應用程式名稱和版本。在應用程式中使用「說明」&gt;「聯絡支援」會自動填入這些資訊。</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BFindall%5D%20Support">傳送郵件</a> <a href="privacy/">隱私權政策</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/findall/" hreflang="en">English</a> · <a href="../../ko/findall/" hreflang="ko">한국어</a> · <a href="../../ja/findall/" hreflang="ja">日本語</a> · <a href="../../zh/findall/" hreflang="zh-Hans">简体中文</a> · <span aria-current="true">繁體中文</span> · <a href="../../de/findall/" hreflang="de">Deutsch</a> · <a href="../../fr/findall/" hreflang="fr">Français</a> · <a href="../../es/findall/" hreflang="es">Español</a> · <a href="../../pt/findall/" hreflang="pt-BR">Português</a> · <a href="../../it/findall/" hreflang="it">Italiano</a></p>
+<p class="langs"><a href="../../en/findall/" hreflang="en">English</a> · <a href="../../ko/findall/" hreflang="ko">한국어</a> · <a href="../../ja/findall/" hreflang="ja">日本語</a> · <a href="../../zh/findall/" hreflang="zh-Hans">简体中文</a> · <span aria-current="true">繁體中文</span> · <a href="../../de/findall/" hreflang="de">Deutsch</a> · <a href="../../fr/findall/" hreflang="fr">Français</a> · <a href="../../es/findall/" hreflang="es">Español</a> · <a href="../../pt/findall/" hreflang="pt-BR">Português</a> · <a href="../../it/findall/" hreflang="it">Italiano</a> · <a href="../../ru/findall/" hreflang="ru">Русский</a> · <a href="../../pl/findall/" hreflang="pl">Polski</a> · <a href="../../id/findall/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/findall/" hreflang="nl">Nederlands</a> · <a href="../../tr/findall/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

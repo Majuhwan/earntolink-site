@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Scribedesk · 帮助</title>
-<meta name="description" content="Scribedesk · 帮助">
+<title>Scribedesk: 语音转文字与音视频转录 · 帮助</title>
+<meta name="description" content="在电脑上把录音、会议和视频转成文字和字幕，区分说话人，并用随播放同步的编辑器修改。Pro 为一次性购买。">
 <link rel="canonical" href="https://earntolink.com/help/zh/scribedesk/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/scribedesk/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/scribedesk/">
@@ -16,7 +16,85 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/scribedesk/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/scribedesk/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/scribedesk/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/scribedesk/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/scribedesk/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/scribedesk/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/scribedesk/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/scribedesk/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/scribedesk/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Scribedesk",
+   "url": "https://earntolink.com/help/zh/scribedesk/",
+   "description": "在电脑上把录音、会议和视频转成文字和字幕，区分说话人，并用随播放同步的编辑器修改。Pro 为一次性购买。",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "BusinessApplication",
+   "inLanguage": "zh-Hans",
+   "downloadUrl": "https://apps.microsoft.com/detail/9PKC12D4R389?cid=help_scribedesk",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "如何在其他电脑上或重新安装后恢复 Pro？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "用购买时的帐户登录 Microsoft Store → “帮助” > “恢复购买”"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何申请退款？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "在 account.microsoft.com > 订单历史记录 中申请"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "需要联网吗？我的数据会被发送吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "仅在 Microsoft Store 购买、更新以及部分功能首次下载模型时需要"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "支持哪些文件格式？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "音频和视频：MP3、M4A、WAV、MP4、MOV、MKV 等。导出：TXT、SRT、VTT"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何更新应用？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > “库” > “获取更新”"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,43 +104,70 @@
 <main class="wrap">
 <p class="crumb"><a href="../">所有应用</a></p>
 <h1>Scribedesk <span class="sub">帮助</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9PKC12D4R389">从 Microsoft Store 获取</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9PKC12D4R389?cid=help_scribedesk"><picture><source srcset="../../badges/zh-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/zh-dark.svg" alt="从 Microsoft Store 获取" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>操作指南</h2><ul class="plain"><li><a href="how-to-transcribe-audio-to-text/">如何在 Windows 本机把音频转成文字</a></li><li><a href="how-to-transcript-paragraphs-speakers/">如何在 Windows 上得到分段并带说话人名字的转录</a></li></ul></section>
 <nav class="toc"><a href="#how">使用方法</a><a href="#features">功能</a><a href="#faq">常见问题</a><a href="#trouble">疑难解答</a><a href="#contact">联系支持</a></nav>
 <section id="how"><h2>使用方法</h2>
+<h3 class="group" id="sec-transcribe">转写</h3>
 <article class="topic" id="transcribe"><h3>转写文件</h3><ol>
-<li>将文件或文件夹拖入队列。语言会自动检测，也可手动选择。</li>
-<li>选择模型。模型越大越准确但越慢。模型在首次使用时下载一次。</li>
-</ol></article>
-<article class="topic" id="edit"><h3>编辑转写文本</h3><ol>
-<li>播放音频时当前词会高亮。选择任意词可跳到该时刻。</li>
-<li>修改文本、重命名或合并说话人，并使用查找和替换。</li>
+<li>将文件或文件夹拖入队列。</li>
+<li>语言会自动检测，也可以手动选择。</li>
+<li>选择模型。</li>
 </ol></article>
 <article class="topic" id="record"><h3>录制会议或通话</h3><ol>
-<li>选择“录音”。麦克风和电脑声音分两轨录制，并标记为“我”和“对方”。</li>
+<li>选择“录音”。</li>
+<li>告知所有人后选择“开始录音”。</li>
+<li>选择“停止并转写”，录音直接进入队列并按“我”和“其他人”转写。</li>
+</ol></article>
+<article class="topic" id="long"><h3>长文件中断后可继续</h3><ol>
+<li>如果 Scribedesk 中途关闭，队列会显示“继续”，只重做剩下的部分。</li>
+</ol></article>
+<article class="topic" id="explorer"><h3>文件资源管理器和命令行</h3><ol>
+<li>在文件资源管理器中右键单击录音或视频，选择“用 Scribedesk 转写”。</li>
+<li>scribedesk --help 列出所有选项。</li>
+</ol></article>
+<h3 class="group" id="sec-edit">编辑和导出</h3>
+<article class="topic" id="edit"><h3>编辑转写文本</h3><ol>
+<li>播放音频时当前词会高亮。</li>
+<li>修改文本、重命名或合并说话人，并使用查找和替换。</li>
+</ol></article>
+<article class="topic" id="guard"><h3>干净的转写</h3><ol>
+<li>Scribedesk 会去掉这些内容（设置 › 去除臆造的句子，默认开启）。</li>
+<li>在设置中选择短、标准或长，Word 和 TXT 也随之变化。</li>
 </ol></article>
 <article class="topic" id="export"><h3>导出文本和字幕</h3><ol>
-<li>选择“导出”，选择 TXT、SRT 或 VTT。字幕规则（每行字数、行数、CPS）会在导出前提示。</li>
+<li>选择“导出”，选择 TXT、SRT 或 VTT。</li>
+</ol></article>
+<article class="topic" id="align"><h3>对齐已有的脚本</h3><ol>
+<li>在队列中选择“对齐脚本…”，选择录音，再选择脚本或字幕（TXT、SRT 或 VTT）。</li>
+<li>可保存为 SRT 或 VTT。</li>
+</ol></article>
+<h3 class="group" id="sec-accuracy">准确度</h3>
+<article class="topic" id="terms"><h3>用术语提示写对人名</h3><ol>
+<li>打开“设置”，在“术语提示”中输入人名、产品名和专业词汇，用逗号分隔。</li>
+<li>新的转写会使用这些词：例如写成“Siobhan Okonkwo”，而不是读音相近的猜测。</li>
 </ol></article>
 </section>
-<section id="features"><h2>功能</h2><ul><li>批量转写音视频文件和整个文件夹（免费：一次 3 个）</li><li>99 种语言离线 Whisper，逐词时间戳</li><li>说话人区分，重命名与合并说话人（自动识别：Pro）</li><li>随播放同步的编辑器、查找替换、全局搜索</li><li>字幕规则，导出 SRT/VTT/DOCX/CSV/JSON，字幕烧录（Word、CSV、JSON：Pro）</li><li>会议录音、监视文件夹，无需账户，不上传（监视文件夹：Pro）</li></ul></section>
+<section id="features"><h2>功能</h2><ul><li>离线转写音频</li><li>支持 99 种语言，自动识别语言并带逐词时间戳</li><li>能用时用显卡，否则用处理器</li><li>说话人标签和段落</li><li>把麦克风和通话声音分成“我”和“对方”的会议录制</li><li>录音一停就开始转写</li><li>把分段的讲座合成一份文稿</li><li>随播放同步、点击即可跳转的编辑器</li><li>搜索所有文稿</li><li>带阅读速度规则的 SRT 和 VTT 字幕及烧录</li><li>删除“嗯”“呃”</li><li>去掉在静音或音乐中编出的句子</li><li>按领域分类的术语提示</li><li>文件资源管理器菜单中的“用 Scribedesk 转写”</li></ul></section>
 <section id="faq"><h2>常见问题</h2>
-<details id="q-pro"><summary>什么是 Pro？</summary><p>Pro 是在 Microsoft Store 中一次性购买的附加组件，不是订阅。可在使用同一 Microsoft 帐户登录的 Windows 电脑上使用。</p></details>
-<details id="q-restore"><summary>如何在其他电脑上或重新安装后恢复 Pro？</summary><p>使用购买时的帐户登录 Microsoft Store，然后选择“帮助”&gt;“恢复购买”。</p></details>
-<details id="q-refund"><summary>如何申请退款？</summary><p>付款和退款由 Microsoft 处理。前往 account.microsoft.com &gt;“订单历史记录”，选择订单并申请退款。适用 Microsoft 退款政策。</p></details>
-<details id="q-offlineDownload"><summary>需要联网吗？我的数据会被发送吗？</summary><p>文件和输入内容仅在此电脑上处理，不会上传。部分功能首次使用时会下载一次模型或组件，之后可离线使用。没有帐户、广告或跟踪。</p></details>
-<details id="q-formats"><summary>支持哪些文件格式？</summary><p>音视频：MP3、M4A、WAV、MP4、MOV、MKV 等。导出：TXT、SRT、VTT；Word (DOCX)、CSV、JSON 需 Pro。</p></details>
-<details id="q-update"><summary>如何更新应用？</summary><p>Microsoft Store 会自动安装更新。要立即检查，请打开 Microsoft Store &gt;“库”，然后选择“获取更新”。</p></details></section>
+<details id="q-restore"><summary>如何在其他电脑上或重新安装后恢复 Pro？</summary><p>用购买时的帐户登录 Microsoft Store → “帮助” &gt; “恢复购买”</p></details>
+<details id="q-refund"><summary>如何申请退款？</summary><p>在 account.microsoft.com &gt; 订单历史记录 中申请</p></details>
+<details id="q-offlineDownload"><summary>需要联网吗？我的数据会被发送吗？</summary><p>仅在 Microsoft Store 购买、更新以及部分功能首次下载模型时需要</p></details>
+<details id="q-formats"><summary>支持哪些文件格式？</summary><p>音频和视频：MP3、M4A、WAV、MP4、MOV、MKV 等。导出：TXT、SRT、VTT</p></details>
+<details id="q-update"><summary>如何更新应用？</summary><p>Microsoft Store &gt; “库” &gt; “获取更新”</p></details></section>
 <section id="trouble"><h2>疑难解答</h2>
-<details id="q-accuracy"><summary>转写文本错误很多。</summary><p>请手动选择所说语言而非自动检测，并使用更大的模型。背景噪音越少，效果越好。</p></details>
-<details id="q-mic"><summary>麦克风无法使用。</summary><p>在“设置”&gt;“隐私和安全性”&gt;“麦克风”中，打开“麦克风访问权限”和“允许桌面应用访问麦克风”。然后在应用中选择正确的输入设备。</p></details>
-<details id="q-slow"><summary>处理速度慢。</summary><p>大文件或大量文件需要更长时间。请关闭其他占用资源的应用，笔记本电脑请接通电源，并在任务完成前防止电脑睡眠。</p></details>
-<details id="q-proLocked"><summary>已购买 Pro，但功能仍被锁定。</summary><p>选择“帮助”&gt;“恢复购买”。请确认 Microsoft Store 已使用购买时的帐户登录。刚购买后，确认可能需要几分钟。</p></details>
-<details id="q-reset"><summary>应用无法启动或无响应。</summary><p>关闭并重新打开应用。如果问题仍存在，请前往“设置”&gt;“应用”&gt;“安装的应用”，打开此应用的“高级选项”并选择“修复”。“重置”会同时清除应用设置。</p></details></section>
+<details id="q-accuracy"><summary>转写文本错误很多。</summary><p>请手动选择所说语言而非自动检测，并使用更大的模型。</p></details>
+<details id="q-mic"><summary>麦克风无法使用。</summary><p>打开“设置” &gt; “隐私和安全性” &gt; “麦克风” &gt; “允许桌面应用访问你的麦克风”</p></details>
+<details id="q-slow"><summary>处理速度慢。</summary><p>关闭其他占用资源的应用，笔记本保持接通电源</p></details>
+<details id="q-proLocked"><summary>已购买 Pro，但功能仍被锁定。</summary><p>用购买时的帐户登录 Microsoft Store → “帮助” &gt; “恢复购买”</p></details>
+<details id="q-reset"><summary>应用无法启动或无响应。</summary><p>重新打开应用，或选择“设置” &gt; “应用” &gt; “已安装的应用” &gt; “高级选项” &gt; “修复”</p></details>
+<details id="q-cut60"><summary>只转写了前 120 分钟。</summary><p>也可以把长录音分段。</p></details>
+<details id="q-acc10"><summary>只有前 10 分钟使用了精确模型。</summary><p>免费版每个文件只有前 10 分钟使用精确模型。</p></details></section>
 <section id="contact" class="contact"><h2>联系支持</h2><p>请发送邮件至 hello@earntolink.com，并注明应用名称和版本。在应用中使用“帮助”&gt;“联系支持”会自动填入这些信息。</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BScribedesk%5D%20Support">发送邮件</a> <a href="privacy/">隐私政策</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/scribedesk/" hreflang="en">English</a> · <a href="../../ko/scribedesk/" hreflang="ko">한국어</a> · <a href="../../ja/scribedesk/" hreflang="ja">日本語</a> · <span aria-current="true">简体中文</span> · <a href="../../zh-Hant/scribedesk/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/scribedesk/" hreflang="de">Deutsch</a> · <a href="../../fr/scribedesk/" hreflang="fr">Français</a> · <a href="../../es/scribedesk/" hreflang="es">Español</a> · <a href="../../pt/scribedesk/" hreflang="pt-BR">Português</a> · <a href="../../it/scribedesk/" hreflang="it">Italiano</a></p>
+<p class="langs"><a href="../../en/scribedesk/" hreflang="en">English</a> · <a href="../../ko/scribedesk/" hreflang="ko">한국어</a> · <a href="../../ja/scribedesk/" hreflang="ja">日本語</a> · <span aria-current="true">简体中文</span> · <a href="../../zh-Hant/scribedesk/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/scribedesk/" hreflang="de">Deutsch</a> · <a href="../../fr/scribedesk/" hreflang="fr">Français</a> · <a href="../../es/scribedesk/" hreflang="es">Español</a> · <a href="../../pt/scribedesk/" hreflang="pt-BR">Português</a> · <a href="../../it/scribedesk/" hreflang="it">Italiano</a> · <a href="../../ru/scribedesk/" hreflang="ru">Русский</a> · <a href="../../pl/scribedesk/" hreflang="pl">Polski</a> · <a href="../../id/scribedesk/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/scribedesk/" hreflang="nl">Nederlands</a> · <a href="../../tr/scribedesk/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

@@ -4,14 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Icon Kiln</title>
+<link rel="canonical" href="https://earntolink.com/help/icon-kiln/">
+<link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/icon-kiln/">
+<link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/icon-kiln/">
+<link rel="alternate" hreflang="ja" href="https://earntolink.com/help/ja/icon-kiln/">
+<link rel="alternate" hreflang="zh-Hans" href="https://earntolink.com/help/zh/icon-kiln/">
+<link rel="alternate" hreflang="zh-Hant" href="https://earntolink.com/help/zh-Hant/icon-kiln/">
+<link rel="alternate" hreflang="de" href="https://earntolink.com/help/de/icon-kiln/">
+<link rel="alternate" hreflang="fr" href="https://earntolink.com/help/fr/icon-kiln/">
+<link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/icon-kiln/">
+<link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/icon-kiln/">
+<link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/icon-kiln/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/icon-kiln/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/icon-kiln/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/icon-kiln/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/icon-kiln/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/icon-kiln/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/icon-kiln/">
 <link rel="stylesheet" href="../style.css">
 <script>
 (function () {
+  var a = ['en','ko','ja','zh','zh-Hant','de','fr','es','pt','it','ru','pl','id','nl','tr'];
   var n = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
   n = n.toLowerCase();
   var l = 'en';
   if (n.indexOf('zh') === 0) l = (n.indexOf('hant') > 0 || /-(tw|hk|mo)/.test(n)) ? 'zh-Hant' : 'zh';
-  else { var c = n.split('-')[0]; if (['ko','ja','de','fr','es','pt','it'].indexOf(c) >= 0) l = c; }
+  else { var c = n.split('-')[0]; if (a.indexOf(c) >= 0) l = c; }
+  if (a.indexOf(l) < 0) l = 'en';
   location.replace('../' + l + '/icon-kiln/');
 })();
 </script>
@@ -27,5 +46,10 @@
 <li><a href="../es/icon-kiln/" hreflang="es">Español</a></li>
 <li><a href="../pt/icon-kiln/" hreflang="pt-BR">Português</a></li>
 <li><a href="../it/icon-kiln/" hreflang="it">Italiano</a></li>
+<li><a href="../ru/icon-kiln/" hreflang="ru">Русский</a></li>
+<li><a href="../pl/icon-kiln/" hreflang="pl">Polski</a></li>
+<li><a href="../id/icon-kiln/" hreflang="id">Bahasa Indonesia</a></li>
+<li><a href="../nl/icon-kiln/" hreflang="nl">Nederlands</a></li>
+<li><a href="../tr/icon-kiln/" hreflang="tr">Türkçe</a></li>
 </ul></main></body>
 </html>

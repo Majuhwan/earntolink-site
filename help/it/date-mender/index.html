@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Date Mender · Guida</title>
-<meta name="description" content="Date Mender · Guida">
+<title>Date Mender: cambiare data foto ed EXIF · Guida</title>
+<meta name="description" content="Correggi la data di scatto sbagliata di foto e video, per un file o per un intero export di Google Takeout o Snapchat.">
 <link rel="canonical" href="https://earntolink.com/help/it/date-mender/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/date-mender/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/date-mender/">
@@ -16,7 +16,85 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/date-mender/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/date-mender/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/date-mender/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/date-mender/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/date-mender/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/date-mender/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/date-mender/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/date-mender/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/date-mender/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Date Mender",
+   "url": "https://earntolink.com/help/it/date-mender/",
+   "description": "Correggi la data di scatto sbagliata di foto e video, per un file o per un intero export di Google Takeout o Snapchat.",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "MultimediaApplication",
+   "inLanguage": "it",
+   "downloadUrl": "https://apps.microsoft.com/detail/9N6DWVH3G2QS?cid=help_date-mender",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Come ripristino Pro su un altro PC o dopo la reinstallazione?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Accedi a Microsoft Store con l’account dell’acquisto, poi Guida > Ripristina acquisto."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Come ottengo un rimborso?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Richiedilo su account.microsoft.com > Cronologia ordini."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "L’app richiede Internet? I miei dati vengono inviati?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Solo per acquisti e aggiornamenti di Microsoft Store."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quali formati di file sono supportati?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Foto JPEG, HEIC/HEIF, PNG, WebP e TIFF; video MP4 e MOV."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Come aggiorno l’app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > Raccolta > Ottieni aggiornamenti."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,41 +104,96 @@
 <main class="wrap">
 <p class="crumb"><a href="../">Tutte le app</a></p>
 <h1>Date Mender <span class="sub">Guida</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9N6DWVH3G2QS">Scarica da Microsoft Store</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9N6DWVH3G2QS?cid=help_date-mender"><picture><source srcset="../../badges/it-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/it-dark.svg" alt="Scarica da Microsoft Store" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>Guide</h2><ul class="plain"><li><a href="how-to-restore-google-takeout-photo-dates/">Come ripristinare le date delle foto dopo un download di Google Takeout</a></li><li><a href="how-to-rename-photos-by-date/">Come rinominare foto e video per data di scatto su Windows</a></li><li><a href="how-to-sync-camera-times/">Come sincronizzare l’ora delle foto di due fotocamere</a></li><li><a href="how-to-change-date-taken/">Come cambiare la data di scatto delle foto in Windows</a></li><li><a href="how-to-fix-whatsapp-photo-dates/">Come correggere la data delle foto di WhatsApp in Windows</a></li></ul></section>
 <nav class="toc"><a href="#how">Guide</a><a href="#features">Funzioni</a><a href="#faq">Domande frequenti</a><a href="#trouble">Risoluzione dei problemi</a><a href="#contact">Contatta l’assistenza</a></nav>
 <section id="how"><h2>Guide</h2>
-<article class="topic" id="shift"><h3>Correggere l’orologio della fotocamera</h3><ol>
-<li>Aggiungi foto o una cartella, quindi scegli Sposta ora.</li>
-<li>Inserisci giorni, ore e minuti, controlla l’anteprima e applica.</li>
+<h3 class="group" id="sec-fixDates">Correggere le date</h3>
+<article class="topic" id="shift"><h3>Correggere la data di foto e video</h3><ol>
+<li>Aggiungi foto, video o una cartella, trascinali o Aggiungi cartella.</li>
+<li>Scegli: Sposta ora, orologio o fuso errato, Imposta data, scansioni, Dal nome (IMG_20240503_142210, WhatsApp, Telegram, Signal…) o Dalla data del file.</li>
+<li>Controlla la colonna Nuova e scegli Applica.</li>
 </ol></article>
-<article class="topic" id="name"><h3>Ripristinare le date dal nome file</h3><ol>
-<li>Scegli Dal nome file. Vengono letti nomi come IMG_20240503_142210 e quelli di app di messaggistica o screenshot.</li>
-<li>Se vuoi, imposta anche la data di modifica, quindi applica.</li>
+<article class="topic" id="cameras30"><h3>Sincronizzare più fotocamere</h3><ol>
+<li>Aggiungi le foto di un viaggio o di un evento e scegli Sincronizza fotocamere.</li>
+<li>Per ogni altra, scegli Scegli una coppia… e una foto dello stesso momento da ciascuna.</li>
+<li>Sincronizza applica la stessa correzione a tutte le foto di quella fotocamera.</li>
 </ol></article>
-<article class="topic" id="set"><h3>Impostare la data delle scansioni</h3><ol>
-<li>Scegli Imposta data, inserisci data e ora e applica.</li>
-<li>Gli originali vengono salvati e puoi annullare tutto in una volta. La versione gratuita applica a 20 foto alla volta.</li>
+<article class="topic" id="tz30"><h3>Correggere il fuso orario dopo un viaggio</h3><ol>
+<li>Scegli Fuso orario.</li>
+<li>Controlla la colonna Nuova e scegli Applica.</li>
+</ol></article>
+<article class="topic" id="suspect30"><h3>Trovare le date sbagliate</h3><ol>
+<li>Dopo l’aggiunta, le date sospette appaiono in rosso e una riga sopra l’elenco dice quante sono.</li>
+<li>Scegli Mostra solo queste e correggi quelle rosse con un qualsiasi modo, ad esempio Dal nome.</li>
+</ol></article>
+<article class="topic" id="filedates"><h3>Cambiare le date di qualsiasi file</h3><ol>
+<li>Apri Cambia date dei file, oppure fai clic destro su file o una cartella in Esplora file e scegli Date Mender › Cambia date dei file.</li>
+<li>Scegli come (imposta, sposta, dal nome o dalla data di scatto) e quali date: creazione, modifica, accesso.</li>
+<li>Scegli Cambia date.</li>
+</ol></article>
+<article class="topic" id="windows"><h3>Controllare la data mostrata da Windows</h3><ol>
+<li>In Correggi date, la colonna Windows mostra contiene la data usata da Esplora file per ordinare.</li>
+<li>Un punto rosso indica che un altro campo data del file ha ancora una data vecchia.</li>
+<li>Scegli Correggi tutti i campi per scrivere la stessa data in ogni campo.</li>
+</ol></article>
+<article class="topic" id="undo30"><h3>Annulla e lotti interrotti</h3><ol>
+<li>Prima di modificare un file se ne salvano i byte originali, così Annulla (Ctrl+Z) funziona anche dopo aver chiuso e riaperto Date Mender.</li>
+<li>Se il PC si è spento a metà di un lotto grande, al successivo avvio compare una barra: Continua completa il resto, Annulla quanto fatto ripristina i file già modificati.</li>
+</ol></article>
+<h3 class="group" id="sec-restoreOrganize">Ripristinare e organizzare</h3>
+<article class="topic" id="restore"><h3>Ripristinare le esportazioni di foto</h3><ol>
+<li>Apri Ripristina esportazioni e scegli i file ZIP scaricati, tutte le parti, o la cartella estratta.</li>
+<li>Controlla il riepilogo e dove salvare.</li>
+<li>Scegli Ripristina.</li>
+</ol></article>
+<article class="topic" id="takeout"><h3>Ripristinare le date di Google Takeout</h3><ol>
+<li>Estrai tutti gli ZIP di Takeout in una cartella.</li>
+<li>Apri Google Takeout in Date Mender e aggiungi la cartella.</li>
+<li>Scegli Applica: la data (e la posizione per JPEG, PNG e WebP) viene scritta in ogni file e le date del file si allineano.</li>
+</ol></article>
+<article class="topic" id="rename"><h3>Rinominare e ordinare per data</h3><ol>
+<li>Rinomina per data: scrivi una regola come {yyyy-MM-dd}.</li>
+<li>Ordina in cartelle: scegli la destinazione e cartelle come 2024\05 o 2024-05, poi Sposta o Copia.</li>
+<li>Nulla viene sovrascritto e Annulla rimette tutto a posto.</li>
+</ol></article>
+<article class="topic" id="meta"><h3>Vedere e rimuovere la posizione</h3><ol>
+<li>Metadati e posizione mostra fotocamera, obiettivo, dimensioni, esposizione e GPS.</li>
+<li>Rimuovi posizione cancella il GPS prima di condividere; la dimensione resta uguale.</li>
+</ol></article>
+<article class="topic" id="location"><h3>Aggiungi luogo</h3><ol>
+<li>Scrivi il nome di una città o fai clic sulla mappa per mettere uno spillo.</li>
+<li>Scegli le foto nell’elenco o nessuna per tutte le foto senza luogo.</li>
+<li>La mappa mostra paesi e città, senza nomi di strade.</li>
+</ol></article>
+<article class="topic" id="explorer30"><h3>Esplora file e tastiera</h3><ol>
+<li>Fai clic destro su foto, video o una cartella in Esplora file e scegli Correggi le date con Date Mender.</li>
+<li>Ctrl+K trova ogni comando, Ctrl+O aggiunge file, Ctrl+Invio applica e Ctrl+Z annulla.</li>
+</ol></article>
+<article class="topic" id="pro"><h3>Altri strumenti</h3><ol>
+<li>Posizione da GPX aggiunge il luogo da una traccia di telefono, orologio o GPS in base all’ora di ogni foto, con correzione dell’orologio.</li>
+<li>CSV dei metadati esporta tutto in Excel e importa date e posizioni modificate.</li>
 </ol></article>
 </section>
-<section id="features"><h2>Funzioni</h2><ul><li>Sposta l’orario di un orologio sbagliato</li><li>Data per scansioni e vecchie foto</li><li>Recupera la data dal nome</li><li>Immagine intatta, annulla con un clic</li><li>Offline, nessun caricamento, niente pubblicità</li><li>Gratis: tutte le correzioni della data, fino a 20 foto alla volta · Pro: qualsiasi numero di foto insieme</li></ul></section>
+<section id="features"><h2>Funzioni</h2><ul><li>Cambio della data di scatto di foto e video</li><li>Editor di date EXIF per JPEG, HEIC, PNG, WebP, TIFF, MP4 e MOV</li><li>Date sbagliate in rosso, con il motivo</li><li>Date da oltre 200 schemi di nomi file</li><li>Fuso orario corretto dopo un viaggio, con l’ora legale</li><li>Ora delle fotocamere sincronizzata con una coppia di foto</li><li>Esportazioni di Google Takeout, iCloud e Snapchat ripristinate dallo ZIP</li><li>La data che Windows mostrerà, prima e dopo</li><li>Date di creazione e modifica di qualsiasi file o cartella</li><li>Rinomina per data con una regola come {yyyy-MM-dd_HHmmss}</li><li>Ordinamento per data in cartelle come 2024-05</li><li>Foto su una mappa del mondo offline</li><li>Luogo aggiunto per nome della città o spillo</li><li>Luogo o tutti i metadati tolti prima di condividere</li><li>Annullamento delle ultime 30 modifiche, anche dopo la riapertura</li><li>Correzione delle date dal menu contestuale di Esplora file</li></ul></section>
 <section id="faq"><h2>Domande frequenti</h2>
-<details id="q-pro"><summary>Che cos’è Pro?</summary><p>Pro è un componente aggiuntivo con acquisto una tantum su Microsoft Store, non un abbonamento. Funziona sui PC Windows con lo stesso account Microsoft.</p></details>
-<details id="q-restore"><summary>Come ripristino Pro su un altro PC o dopo la reinstallazione?</summary><p>Accedi a Microsoft Store con l’account dell’acquisto, quindi seleziona Guida &gt; Ripristina acquisto.</p></details>
-<details id="q-refund"><summary>Come ottengo un rimborso?</summary><p>Pagamenti e rimborsi sono gestiti da Microsoft. Vai su account.microsoft.com &gt; Cronologia ordini, seleziona l’ordine e richiedi il rimborso. Si applica la politica di rimborso di Microsoft.</p></details>
-<details id="q-offline"><summary>L’app richiede Internet? I miei dati vengono inviati?</summary><p>No. File e dati vengono elaborati solo su questo PC e non vengono mai caricati. Nessun account, pubblicità o tracciamento. Internet serve solo per acquisti e aggiornamenti di Microsoft Store.</p></details>
-<details id="q-formats"><summary>Quali formati di file sono supportati?</summary><p>Foto JPEG con data EXIF. Per altri file immagine e video si può impostare la data di modifica.</p></details>
-<details id="q-update"><summary>Come aggiorno l’app?</summary><p>Microsoft Store installa gli aggiornamenti automaticamente. Per controllare subito, apri Microsoft Store &gt; Raccolta e seleziona Ottieni aggiornamenti.</p></details></section>
+<details id="q-restore"><summary>Come ripristino Pro su un altro PC o dopo la reinstallazione?</summary><p>Accedi a Microsoft Store con l’account dell’acquisto, poi Guida &gt; Ripristina acquisto.</p></details>
+<details id="q-refund"><summary>Come ottengo un rimborso?</summary><p>Richiedilo su account.microsoft.com &gt; Cronologia ordini.</p></details>
+<details id="q-offline"><summary>L’app richiede Internet? I miei dati vengono inviati?</summary><p>Solo per acquisti e aggiornamenti di Microsoft Store.</p></details>
+<details id="q-formats"><summary>Quali formati di file sono supportati?</summary><p>Foto JPEG, HEIC/HEIF, PNG, WebP e TIFF; video MP4 e MOV.</p></details>
+<details id="q-update"><summary>Come aggiorno l’app?</summary><p>Microsoft Store &gt; Raccolta &gt; Ottieni aggiornamenti.</p></details></section>
 <section id="trouble"><h2>Risoluzione dei problemi</h2>
-<details id="q-nodate"><summary>Un’altra app mostra ancora la data vecchia.</summary><p>Alcune app ordinano per data di modifica anziché EXIF. Attiva l’opzione corrispondente e riapplica. I servizi foto cloud possono richiedere un nuovo caricamento.</p></details>
-<details id="q-fileOpen"><summary>Un file non si apre.</summary><p>Il file potrebbe essere aperto in un’altra app, danneggiato o in un formato non supportato. Chiudi le app che lo usano e riprova. Vedi i formati supportati sopra.</p></details>
-<details id="q-save"><summary>Impossibile salvare o esportare.</summary><p>La cartella potrebbe essere di sola lettura o il disco pieno. Scegli un’altra cartella, ad esempio Documenti. Se l’accesso controllato alle cartelle è attivo in Sicurezza di Windows, consenti questa app.</p></details>
-<details id="q-proLocked"><summary>Ho acquistato Pro, ma le funzioni sono ancora bloccate.</summary><p>Seleziona Guida &gt; Ripristina acquisto. Verifica che Microsoft Store sia connesso con l’account dell’acquisto. Subito dopo l’acquisto, la conferma può richiedere alcuni minuti.</p></details>
-<details id="q-reset"><summary>L’app non si avvia o non risponde.</summary><p>Chiudi e riapri l’app. Se il problema continua, vai in Impostazioni &gt; App &gt; App installate &gt; Opzioni avanzate dell’app e seleziona Ripristina. Reimposta cancella anche le impostazioni dell’app.</p></details></section>
+<details id="q-nodate"><summary>Un’altra app mostra ancora la data vecchia.</summary><p>Attiva l’opzione corrispondente e riapplica.</p></details>
+<details id="q-fileOpen"><summary>Un file non si apre.</summary><p>Chiudi le altre app che lo usano e riprova; altrimenti è danneggiato o non supportato.</p></details>
+<details id="q-proLocked"><summary>Ho acquistato Pro, ma le funzioni sono ancora bloccate.</summary><p>Guida &gt; Ripristina acquisto, con Microsoft Store sull’account dell’acquisto.</p></details>
+<details id="q-heicnodate"><summary>Un file HEIC o TIFF mostra «Nessun campo data: solo date del file».</summary><p>Gli altri ricevono le date di creazione e modifica, usate da Esplora file e dalla maggior parte delle app.</p></details>
+<details id="q-onedrive"><summary>Alcuni file di OneDrive mostrano «Solo online, saltato».</summary><p>In Esplora file fai clic destro sulla cartella, scegli Mantieni sempre su questo dispositivo, attendi e aggiungila di nuovo.</p></details>
+<details id="q-explorerMenu30"><summary>Non vedo Correggi le date con Date Mender con il clic destro.</summary><p>Il comando compare su foto, video e cartelle dopo aver aperto Date Mender una volta.</p></details></section>
 <section id="contact" class="contact"><h2>Contatta l’assistenza</h2><p>Scrivi a hello@earntolink.com indicando nome e versione dell’app. Nell’app, Guida &gt; Contatta l’assistenza aggiunge queste informazioni automaticamente.</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BDate%20Mender%5D%20Support">Invia e-mail</a> <a href="privacy/">Informativa sulla privacy</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/date-mender/" hreflang="en">English</a> · <a href="../../ko/date-mender/" hreflang="ko">한국어</a> · <a href="../../ja/date-mender/" hreflang="ja">日本語</a> · <a href="../../zh/date-mender/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/date-mender/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/date-mender/" hreflang="de">Deutsch</a> · <a href="../../fr/date-mender/" hreflang="fr">Français</a> · <a href="../../es/date-mender/" hreflang="es">Español</a> · <a href="../../pt/date-mender/" hreflang="pt-BR">Português</a> · <span aria-current="true">Italiano</span></p>
+<p class="langs"><a href="../../en/date-mender/" hreflang="en">English</a> · <a href="../../ko/date-mender/" hreflang="ko">한국어</a> · <a href="../../ja/date-mender/" hreflang="ja">日本語</a> · <a href="../../zh/date-mender/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/date-mender/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/date-mender/" hreflang="de">Deutsch</a> · <a href="../../fr/date-mender/" hreflang="fr">Français</a> · <a href="../../es/date-mender/" hreflang="es">Español</a> · <a href="../../pt/date-mender/" hreflang="pt-BR">Português</a> · <span aria-current="true">Italiano</span> · <a href="../../ru/date-mender/" hreflang="ru">Русский</a> · <a href="../../pl/date-mender/" hreflang="pl">Polski</a> · <a href="../../id/date-mender/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/date-mender/" hreflang="nl">Nederlands</a> · <a href="../../tr/date-mender/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

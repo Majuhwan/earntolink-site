@@ -4,14 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Inboxvault</title>
+<link rel="canonical" href="https://earntolink.com/help/inboxvault/">
+<link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/inboxvault/">
+<link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/inboxvault/">
+<link rel="alternate" hreflang="ja" href="https://earntolink.com/help/ja/inboxvault/">
+<link rel="alternate" hreflang="zh-Hans" href="https://earntolink.com/help/zh/inboxvault/">
+<link rel="alternate" hreflang="zh-Hant" href="https://earntolink.com/help/zh-Hant/inboxvault/">
+<link rel="alternate" hreflang="de" href="https://earntolink.com/help/de/inboxvault/">
+<link rel="alternate" hreflang="fr" href="https://earntolink.com/help/fr/inboxvault/">
+<link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/inboxvault/">
+<link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/inboxvault/">
+<link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/inboxvault/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/inboxvault/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/inboxvault/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/inboxvault/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/inboxvault/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/inboxvault/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/inboxvault/">
 <link rel="stylesheet" href="../style.css">
 <script>
 (function () {
+  var a = ['en','ko','ja','zh','zh-Hant','de','fr','es','pt','it','ru','pl','id','nl','tr'];
   var n = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
   n = n.toLowerCase();
   var l = 'en';
   if (n.indexOf('zh') === 0) l = (n.indexOf('hant') > 0 || /-(tw|hk|mo)/.test(n)) ? 'zh-Hant' : 'zh';
-  else { var c = n.split('-')[0]; if (['ko','ja','de','fr','es','pt','it'].indexOf(c) >= 0) l = c; }
+  else { var c = n.split('-')[0]; if (a.indexOf(c) >= 0) l = c; }
+  if (a.indexOf(l) < 0) l = 'en';
   location.replace('../' + l + '/inboxvault/');
 })();
 </script>
@@ -27,5 +46,10 @@
 <li><a href="../es/inboxvault/" hreflang="es">Español</a></li>
 <li><a href="../pt/inboxvault/" hreflang="pt-BR">Português</a></li>
 <li><a href="../it/inboxvault/" hreflang="it">Italiano</a></li>
+<li><a href="../ru/inboxvault/" hreflang="ru">Русский</a></li>
+<li><a href="../pl/inboxvault/" hreflang="pl">Polski</a></li>
+<li><a href="../id/inboxvault/" hreflang="id">Bahasa Indonesia</a></li>
+<li><a href="../nl/inboxvault/" hreflang="nl">Nederlands</a></li>
+<li><a href="../tr/inboxvault/" hreflang="tr">Türkçe</a></li>
 </ul></main></body>
 </html>

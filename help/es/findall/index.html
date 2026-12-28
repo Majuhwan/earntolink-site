@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Findall · Ayuda</title>
-<meta name="description" content="Findall · Ayuda">
+<title>Findall: Instant File Search · Ayuda</title>
+<meta name="description" content="Encuentra archivos al escribir, también dentro de documentos, PDF y texto en imágenes. Se abre con Ctrl+Alt+Espacio o, si la activas en los ajustes, con la…">
 <link rel="canonical" href="https://earntolink.com/help/es/findall/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/findall/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/findall/">
@@ -16,7 +16,77 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/findall/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/findall/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/findall/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/findall/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/findall/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/findall/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/findall/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/findall/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/findall/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Findall",
+   "url": "https://earntolink.com/help/es/findall/",
+   "description": "Encuentra archivos al escribir, también dentro de documentos, PDF y texto en imágenes. Se abre con Ctrl+Alt+Espacio o, si la activas en los ajustes, con la…",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "UtilitiesApplication",
+   "inLanguage": "es",
+   "downloadUrl": "https://apps.microsoft.com/detail/9NV4NVGX0R4X?cid=help_findall",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Cómo recupero Pro en otro PC o tras reinstalar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Inicie sesión en Microsoft Store con la cuenta de la compra y elija Ayuda > Restaurar compra."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo obtengo un reembolso?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Solicítelo en account.microsoft.com > Historial de pedidos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿La aplicación necesita internet? ¿Se envían mis datos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Para compras y actualizaciones de Microsoft Store, y una vez para descargar un modelo en algunas funciones."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo actualizo la aplicación?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > Biblioteca > Obtener actualizaciones."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,40 +96,59 @@
 <main class="wrap">
 <p class="crumb"><a href="../">Todas las aplicaciones</a></p>
 <h1>Findall <span class="sub">Ayuda</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9NV4NVGX0R4X">Obtener en Microsoft Store</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9NV4NVGX0R4X?cid=help_findall"><picture><source srcset="../../badges/es-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/es-dark.svg" alt="Obtener en Microsoft Store" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>Guías</h2><ul class="plain"><li><a href="how-to-search-inside-files/">Cómo buscar dentro de archivos PDF y Word en Windows</a></li><li><a href="how-to-find-files-fast/">Cómo encontrar archivos rápido con un atajo de teclado</a></li><li><a href="how-to-search-folder-from-explorer/">Cómo buscar en una sola carpeta desde el Explorador de archivos</a></li><li><a href="how-to-find-recently-changed-files/">Cómo encontrar archivos modificados recientemente en Windows</a></li><li><a href="how-to-filter-files-by-type-size-date/">Cómo filtrar la búsqueda de archivos por tipo, tamaño y fecha</a></li></ul></section>
 <nav class="toc"><a href="#how">Guías</a><a href="#features">Funciones</a><a href="#faq">Preguntas frecuentes</a><a href="#trouble">Solución de problemas</a><a href="#contact">Contactar con soporte</a></nav>
 <section id="how"><h2>Guías</h2>
 <article class="topic" id="search"><h3>Buscar archivos por nombre</h3><ol>
-<li>Elija una vez las unidades y carpetas que indexar. Los archivos nuevos, renombrados y eliminados se actualizan solos.</li>
-<li>Los resultados aparecen al escribir. Filtre por tipo, tamaño o fecha y use ext:pdf, size:&gt;100mb, dm:2025-06, "frase exacta" o !excluir.</li>
+<li>Elija una vez las unidades y carpetas que indexar.</li>
+<li>Los resultados aparecen al escribir.</li>
+<li>Filtre por tipo, tamaño o fecha y use ext:pdf, size:&gt;100mb, dm:2025-06, "frase exacta" o !excluir.</li>
 </ol></article>
 <article class="topic" id="hotkey"><h3>Buscar desde cualquier lugar</h3><ol>
-<li>Pulse el atajo global para abrir una ventana de búsqueda pequeña. La aplicación puede esperar en el área de notificación.</li>
+<li>Pulse el atajo global para abrir una ventana de búsqueda pequeña.</li>
 <li>↑ ↓ y Entrar para abrir, Ctrl+Entrar para mostrar en la carpeta y Ctrl+Mayús+C para copiar la ruta.</li>
 </ol></article>
-<article class="topic" id="deep"><h3>Buscar dentro de archivos (Pro)</h3><ol>
-<li>Active la indexación de contenido para PDF, Word, Excel, PowerPoint, texto y código. La versión gratuita muestra cuántos archivos contienen las palabras.</li>
-<li>Pro muestra los archivos con fragmentos resaltados, texto en imágenes (OCR), búsqueda de fotos por descripción y personas.</li>
+<article class="topic" id="deep"><h3>Buscar dentro de archivos</h3><ol>
+<li>Abre Contenido de archivos, elige las carpetas (se sugieren Documentos, Escritorio y Descargas) y selecciona Indexar ahora.</li>
+<li>Escriba palabras; las líneas que coinciden se resaltan.</li>
+<li>Active Texto en imágenes para leer capturas y escaneos.</li>
+</ol></article>
+<article class="topic" id="saved"><h3>Recientes, búsquedas guardadas y CSV</h3><ol>
+<li>Cambiados recientemente muestra los archivos de los últimos 7 días, primero los más nuevos.</li>
+</ol></article>
+<article class="topic" id="live"><h3>Siempre al día</h3><ol>
+<li>Tras la primera lista, Findall vigila los lugares que elegiste.</li>
+<li>Configuración › Iniciar con Windows, desactivado hasta que lo actives, deja Findall esperando en la bandeja: el atajo se abre al instante y la lista sigue al día.</li>
+</ol></article>
+<article class="topic" id="chips"><h3>Filtros y vista previa</h3><ol>
+<li>Los filtros bajo el cuadro de búsqueda filtran por tipo, tamaño, fecha y carpeta.</li>
+<li>Selecciona un archivo para verlo en la vista previa.</li>
+</ol></article>
+<article class="topic" id="explorer"><h3>Desde el Explorador y la línea de comandos</h3><ol>
+<li>Haz clic derecho en una carpeta, una unidad o el espacio vacío de una carpeta y elige Buscar aquí con Findall, en Windows 11 está en el primer menú.</li>
+<li>Añade --json para salida legible por máquina; findall --help lo muestra todo.</li>
 </ol></article>
 </section>
-<section id="features"><h2>Funciones</h2><ul><li>Nombres de archivo al escribir: un millón en milisegundos, actualizado en vivo</li><li>Filtros, comodines, regex, tamaño y fecha; ordenar, vista previa y arrastrar</li><li>Un atajo global abre un cuadro de búsqueda pequeño sobre cualquier app</li><li>Busca dentro de PDF, Word, Excel, PowerPoint, texto y código (Pro)</li><li>Encuentra fotos describiéndolas o por las personas que salen (Pro)</li><li>Sin conexión, sin cuenta ni permisos de administrador</li></ul></section>
+<section id="features"><h2>Funciones</h2><ul><li>Nombres de archivo al escribir en todas las unidades</li><li>Un índice que sigue archivos nuevos, renombrados y eliminados</li><li>Búsqueda dentro de PDF, Word, Excel, PowerPoint y código</li><li>Líneas coincidentes resaltadas en la vista previa</li><li>Ventana de búsqueda con la tecla Windows o Ctrl+Alt+Espacio</li><li>El motivo de un archivo que no aparece, con Incluir</li><li>Excluir una carpeta con clic derecho</li><li>Filtros por tipo, tamaño, fecha y carpeta</li><li>Texto de capturas y escaneos</li><li>Unidades de red y NAS</li><li>Búsquedas guardadas y resultados en CSV</li><li>Buscar aquí con Findall en el menú del Explorador</li><li>Archivos cambiados en los últimos 7 días</li><li>Sin permisos de administrador</li></ul></section>
 <section id="faq"><h2>Preguntas frecuentes</h2>
-<details id="q-pro"><summary>¿Qué es Pro?</summary><p>Pro es un complemento de compra única en Microsoft Store, no una suscripción. Funciona en los PC con Windows que usen la misma cuenta Microsoft.</p></details>
-<details id="q-restore"><summary>¿Cómo recupero Pro en otro PC o tras reinstalar?</summary><p>Inicie sesión en Microsoft Store con la cuenta de la compra y seleccione Ayuda &gt; Restaurar compra.</p></details>
-<details id="q-refund"><summary>¿Cómo obtengo un reembolso?</summary><p>Microsoft gestiona los pagos y reembolsos. Vaya a account.microsoft.com &gt; Historial de pedidos, seleccione el pedido y solicite un reembolso. Se aplica la directiva de reembolso de Microsoft.</p></details>
-<details id="q-offlineDownload"><summary>¿La aplicación necesita internet? ¿Se envían mis datos?</summary><p>Los archivos y datos se procesan solo en este PC y nunca se envían. Algunas funciones descargan un modelo o componente una sola vez, al usarlas por primera vez, y después funcionan sin conexión. No hay cuentas, anuncios ni seguimiento.</p></details>
-<details id="q-update"><summary>¿Cómo actualizo la aplicación?</summary><p>Microsoft Store instala las actualizaciones automáticamente. Para comprobarlo ahora, abra Microsoft Store &gt; Biblioteca y seleccione Obtener actualizaciones.</p></details></section>
+<details id="q-restore"><summary>¿Cómo recupero Pro en otro PC o tras reinstalar?</summary><p>Inicie sesión en Microsoft Store con la cuenta de la compra y elija Ayuda &gt; Restaurar compra.</p></details>
+<details id="q-refund"><summary>¿Cómo obtengo un reembolso?</summary><p>Solicítelo en account.microsoft.com &gt; Historial de pedidos.</p></details>
+<details id="q-offlineDownload"><summary>¿La aplicación necesita internet? ¿Se envían mis datos?</summary><p>Para compras y actualizaciones de Microsoft Store, y una vez para descargar un modelo en algunas funciones.</p></details>
+<details id="q-update"><summary>¿Cómo actualizo la aplicación?</summary><p>Microsoft Store &gt; Biblioteca &gt; Obtener actualizaciones.</p></details></section>
 <section id="trouble"><h2>Solución de problemas</h2>
-<details id="q-missing"><summary>No aparece un archivo que existe.</summary><p>Compruebe que la unidad o carpeta esté en la configuración del índice. Se omiten unidades de red y carpetas no accesibles.</p></details>
-<details id="q-slow"><summary>El procesamiento es lento.</summary><p>Los archivos grandes o numerosos tardan más. Cierre otras aplicaciones pesadas, conecte el portátil a la corriente y evite que el PC entre en suspensión hasta terminar.</p></details>
-<details id="q-proLocked"><summary>Compré Pro, pero las funciones siguen bloqueadas.</summary><p>Seleccione Ayuda &gt; Restaurar compra. Compruebe que Microsoft Store tiene iniciada la sesión con la cuenta de la compra. Justo después de comprar, la confirmación puede tardar unos minutos.</p></details>
-<details id="q-language"><summary>¿Cómo cambio el idioma de la aplicación?</summary><p>La aplicación usa el idioma de Windows. Cámbielo en Configuración &gt; Hora e idioma &gt; Idioma y región y reinicie la aplicación.</p></details>
-<details id="q-reset"><summary>La aplicación no se inicia o deja de responder.</summary><p>Cierre y vuelva a abrir la aplicación. Si continúa, vaya a Configuración &gt; Aplicaciones &gt; Aplicaciones instaladas &gt; Opciones avanzadas de la aplicación y seleccione Reparar. Restablecer también borra la configuración.</p></details></section>
+<details id="q-missing"><summary>No aparece un archivo que existe.</summary><p>Compruebe que la unidad o carpeta esté en la configuración del índice.</p></details>
+<details id="q-slow"><summary>El procesamiento es lento.</summary><p>Cierre otras aplicaciones pesadas y deje el portátil enchufado.</p></details>
+<details id="q-ocrtext"><summary>No se encuentra el texto de mis capturas.</summary><p>Activa Texto en imágenes en Contenido de archivos y elige Indexar ahora.</p></details>
+<details id="q-cloudonly"><summary>No se encuentran palabras dentro de archivos de OneDrive.</summary><p>Elige Mantener siempre en este dispositivo para una carpeta y luego Indexar ahora.</p></details>
+<details id="q-proLocked"><summary>Compré Pro, pero las funciones siguen bloqueadas.</summary><p>Ayuda &gt; Restaurar compra, con Microsoft Store en la cuenta de la compra.</p></details>
+<details id="q-language"><summary>¿Cómo cambio el idioma de la aplicación?</summary><p>La aplicación sigue a Windows: Configuración &gt; Hora e idioma &gt; Idioma y región, y reiníciela.</p></details>
+<details id="q-reset"><summary>La aplicación no se inicia o deja de responder.</summary><p>Vuelva a abrir la aplicación o use Configuración &gt; Aplicaciones &gt; Aplicaciones instaladas &gt; Opciones avanzadas &gt; Reparar.</p></details></section>
 <section id="contact" class="contact"><h2>Contactar con soporte</h2><p>Escriba a hello@earntolink.com con el nombre y la versión de la aplicación. En la aplicación, Ayuda &gt; Contactar con soporte añade esta información automáticamente.</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BFindall%5D%20Support">Enviar correo</a> <a href="privacy/">Política de privacidad</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/findall/" hreflang="en">English</a> · <a href="../../ko/findall/" hreflang="ko">한국어</a> · <a href="../../ja/findall/" hreflang="ja">日本語</a> · <a href="../../zh/findall/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/findall/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/findall/" hreflang="de">Deutsch</a> · <a href="../../fr/findall/" hreflang="fr">Français</a> · <span aria-current="true">Español</span> · <a href="../../pt/findall/" hreflang="pt-BR">Português</a> · <a href="../../it/findall/" hreflang="it">Italiano</a></p>
+<p class="langs"><a href="../../en/findall/" hreflang="en">English</a> · <a href="../../ko/findall/" hreflang="ko">한국어</a> · <a href="../../ja/findall/" hreflang="ja">日本語</a> · <a href="../../zh/findall/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/findall/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/findall/" hreflang="de">Deutsch</a> · <a href="../../fr/findall/" hreflang="fr">Français</a> · <span aria-current="true">Español</span> · <a href="../../pt/findall/" hreflang="pt-BR">Português</a> · <a href="../../it/findall/" hreflang="it">Italiano</a> · <a href="../../ru/findall/" hreflang="ru">Русский</a> · <a href="../../pl/findall/" hreflang="pl">Polski</a> · <a href="../../id/findall/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/findall/" hreflang="nl">Nederlands</a> · <a href="../../tr/findall/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

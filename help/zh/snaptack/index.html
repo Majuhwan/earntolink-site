@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Snaptack · 帮助</title>
-<meta name="description" content="Snaptack · 帮助">
+<title>Snaptack: 截图工具与 OCR 文字识别 · 帮助</title>
+<meta name="description" content="一个键截图并复制其中的文字，用步骤编号标注，或截取整个滚动页面。Pro 为一次性购买。">
 <link rel="canonical" href="https://earntolink.com/help/zh/snaptack/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/snaptack/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/snaptack/">
@@ -16,7 +16,85 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/snaptack/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/snaptack/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/snaptack/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/snaptack/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/snaptack/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/snaptack/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/snaptack/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/snaptack/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/snaptack/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Snaptack",
+   "url": "https://earntolink.com/help/zh/snaptack/",
+   "description": "一个键截图并复制其中的文字，用步骤编号标注，或截取整个滚动页面。Pro 为一次性购买。",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "BusinessApplication",
+   "inLanguage": "zh-Hans",
+   "downloadUrl": "https://apps.microsoft.com/detail/9P2QV9T7WPTR?cid=help_snaptack",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "如何在其他电脑上或重新安装后恢复 Pro？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "用购买时的帐户登录 Microsoft Store → “帮助” > “恢复购买”"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何申请退款？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "在 account.microsoft.com > 订单历史记录 中申请"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "需要联网吗？我的数据会被发送吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "仅在 Microsoft Store 购买和更新时需要"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "支持哪些文件格式？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "保存：PNG、JPG、WEBP、PDF。导入：图像文件或剪贴板。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何更新应用？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > “库” > “获取更新”"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,40 +104,66 @@
 <main class="wrap">
 <p class="crumb"><a href="../">所有应用</a></p>
 <h1>Snaptack <span class="sub">帮助</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9P2QV9T7WPTR">从 Microsoft Store 获取</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9P2QV9T7WPTR?cid=help_snaptack"><picture><source srcset="../../badges/zh-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/zh-dark.svg" alt="从 Microsoft Store 获取" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>操作指南</h2><ul class="plain"><li><a href="how-to-copy-text-from-screen/">如何复制屏幕上任何内容里的文字</a></li><li><a href="how-to-find-screenshot-by-text/">如何按图中文字找到旧截图</a></li><li><a href="how-to-take-scrolling-screenshot/">如何在 Windows 上滚动截取整个网页</a></li><li><a href="how-to-pick-color-from-screen/">如何从屏幕上任意位置取色</a></li></ul></section>
 <nav class="toc"><a href="#how">使用方法</a><a href="#features">功能</a><a href="#faq">常见问题</a><a href="#trouble">疑难解答</a><a href="#contact">联系支持</a></nav>
 <section id="how"><h2>使用方法</h2>
 <article class="topic" id="capture"><h3>截图</h3><ol>
-<li>按截图快捷键，或选择区域、窗口、活动窗口或全屏模式。</li>
-<li>在区域模式下，单击可吸附到窗口、面板或按钮，拖动可自行选择。放大镜可帮助精确定位边缘。</li>
+<li>按截图快捷键或选择模式</li>
+<li>单击窗口或按钮自动吸附，或拖动选择区域</li>
 </ol></article>
 <article class="topic" id="annotate"><h3>标注截图</h3><ol>
-<li>使用箭头、形状、荧光笔、文字、编号步骤、模糊或聚光灯。撤销和重做不限次数。</li>
-<li>复制、保存或拖到其他应用中。</li>
+<li>在工具栏中选择工具，在截图上绘制</li>
+<li>复制，或拖到其他应用</li>
 </ol></article>
 <article class="topic" id="text"><h3>复制屏幕上的文字</h3><ol>
-<li>选择“复制文字”并拖动选择区域。使用 Windows 文字识别离线读取，也能读取二维码。免费版每天 10 次。</li>
+<li>选择“复制文字”，然后拖动选择区域</li>
+</ol></article>
+<article class="topic" id="tools"><h3>屏幕工具</h3><ol>
+<li>选择“钉在屏幕上”，拖动区域使其置顶</li>
+<li>选择“取色”，单击像素复制其 HEX</li>
+<li>选择“标尺”或“识别二维码”，然后拖动选择区域</li>
+</ol></article>
+<article class="topic" id="table"><h3>复制表格和文字</h3><ol>
+<li>按“提取文字”快捷键，然后拖过文字</li>
+<li>成列的文字按表格复制，粘贴到 Excel 即为单元格</li>
+</ol></article>
+<article class="topic" id="history"><h3>按文字查找截图</h3><ol>
+<li>打开“库”，在搜索框中输入</li>
+<li>用引号括住词语以精确查找</li>
+<li>要少保留截图，在“设置”中关闭“保留截图历史”</li>
+</ol></article>
+<article class="topic" id="callout"><h3>标注框和背景</h3><ol>
+<li>选择气泡注释工具（O），拖出一个框，再拖动尾巴</li>
+<li>在面板中选择箭头或标注样式</li>
+<li>在“边框和导出”中选择背景和 16:9 等尺寸</li>
+</ol></article>
+<article class="topic" id="explorer"><h3>从文件资源管理器和命令行编辑</h3><ol>
+<li>在文件资源管理器中右键单击图片，选择“用 Snaptack 编辑”</li>
+<li>在终端中运行 snaptack ocr 图片.png 输出图片中的文字</li>
+<li>snaptack search 词语 列出匹配的截图</li>
 </ol></article>
 </section>
-<section id="features"><h2>功能</h2><ul><li>区域、窗口、全屏和滚动截图,带放大镜与窗口/元素自动吸附（滚动：Pro）</li><li>箭头、文字、编号步骤、荧光笔、模糊和马赛克、聚光灯与放大镜标注（步骤与样式预设：Pro）</li><li>用离线 Windows OCR 复制屏幕上任何文字,也能读取二维码（免费：每天 10 次）</li><li>可搜索的图库:连同标注重新打开,按文字、标题或标签查找</li><li>保存为 PNG、JPG、WEBP 或 PDF,复制为图片或文件,拖到任意应用</li><li>全局快捷键、托盘常驻、支持多显示器和高 DPI — 无需账户,完全离线</li></ul></section>
+<section id="features"><h2>功能</h2><ul><li>用 Print Screen 键截取区域、窗口、全屏或显示器</li><li>其他应用占用 Print Screen 键时提醒，并给出修复方法</li><li>滚动截取长页面</li><li>复制屏幕文字，表格保留列</li><li>整理中文、日文和韩文文字，保留或合并换行</li><li>文件资源管理器菜单中的“从图片复制文字”</li><li>把整个文件夹图片中的文字提取为 TXT 或一个 CSV</li><li>最长 20 秒、保存前可修剪的 GIF 录制</li><li>HDR 屏幕上颜色正确</li><li>读取屏幕上的二维码</li><li>箭头、方框、步骤编号、文字、荧光笔、模糊和聚光灯</li><li>用截图制作分步指南（PDF、HTML、Markdown）</li><li>60 种箭头和标注样式以及 50 种背景</li><li>按里面的文字查找截图</li><li>把截图固定在最上层，可缩放和调整透明度</li><li>按自定义文件名保存为 PNG、JPG、WEBP 或 PDF</li></ul></section>
 <section id="faq"><h2>常见问题</h2>
-<details id="q-pro"><summary>什么是 Pro？</summary><p>Pro 是在 Microsoft Store 中一次性购买的附加组件，不是订阅。可在使用同一 Microsoft 帐户登录的 Windows 电脑上使用。</p></details>
-<details id="q-restore"><summary>如何在其他电脑上或重新安装后恢复 Pro？</summary><p>使用购买时的帐户登录 Microsoft Store，然后选择“帮助”&gt;“恢复购买”。</p></details>
-<details id="q-refund"><summary>如何申请退款？</summary><p>付款和退款由 Microsoft 处理。前往 account.microsoft.com &gt;“订单历史记录”，选择订单并申请退款。适用 Microsoft 退款政策。</p></details>
-<details id="q-offline"><summary>需要联网吗？我的数据会被发送吗？</summary><p>不需要。文件和输入内容仅在此电脑上处理，不会上传。没有帐户、广告或跟踪。仅在 Microsoft Store 购买和更新时使用网络。</p></details>
+<details id="q-restore"><summary>如何在其他电脑上或重新安装后恢复 Pro？</summary><p>用购买时的帐户登录 Microsoft Store → “帮助” &gt; “恢复购买”</p></details>
+<details id="q-refund"><summary>如何申请退款？</summary><p>在 account.microsoft.com &gt; 订单历史记录 中申请</p></details>
+<details id="q-offline"><summary>需要联网吗？我的数据会被发送吗？</summary><p>仅在 Microsoft Store 购买和更新时需要</p></details>
 <details id="q-formats"><summary>支持哪些文件格式？</summary><p>保存：PNG、JPG、WEBP、PDF。导入：图像文件或剪贴板。</p></details>
-<details id="q-update"><summary>如何更新应用？</summary><p>Microsoft Store 会自动安装更新。要立即检查，请打开 Microsoft Store &gt;“库”，然后选择“获取更新”。</p></details></section>
+<details id="q-update"><summary>如何更新应用？</summary><p>Microsoft Store &gt; “库” &gt; “获取更新”</p></details></section>
 <section id="trouble"><h2>疑难解答</h2>
-<details id="q-prtsc"><summary>按 Print Screen 键会打开其他工具。</summary><p>在 Windows“设置”&gt;“辅助功能”&gt;“键盘”中关闭“使用 Print Screen 键打开屏幕截图”，然后在本应用中启用 Print Screen。</p></details>
-<details id="q-black"><summary>截图部分区域为黑色。</summary><p>部分应用（如受保护的视频播放器）会阻止截图，这些区域无法截取。</p></details>
-<details id="q-proLocked"><summary>已购买 Pro，但功能仍被锁定。</summary><p>选择“帮助”&gt;“恢复购买”。请确认 Microsoft Store 已使用购买时的帐户登录。刚购买后，确认可能需要几分钟。</p></details>
-<details id="q-language"><summary>如何更改应用语言？</summary><p>应用跟随 Windows 显示语言。在“设置”&gt;“时间和语言”&gt;“语言和区域”中更改，然后重新启动应用。</p></details>
-<details id="q-reset"><summary>应用无法启动或无响应。</summary><p>关闭并重新打开应用。如果问题仍存在，请前往“设置”&gt;“应用”&gt;“安装的应用”，打开此应用的“高级选项”并选择“修复”。“重置”会同时清除应用设置。</p></details></section>
+<details id="q-prtsc"><summary>按 Print Screen 键会打开其他工具。</summary><p>关闭“设置” &gt; “辅助功能” &gt; “键盘” &gt; “使用 Print Screen 键打开屏幕截图”</p></details>
+<details id="q-black"><summary>截图部分区域为黑色。</summary><p>某些视频播放器等受保护的应用会阻止截图</p></details>
+<details id="q-proLocked"><summary>已购买 Pro，但功能仍被锁定。</summary><p>用购买时的帐户登录 Microsoft Store → “帮助” &gt; “恢复购买”</p></details>
+<details id="q-language"><summary>如何更改应用语言？</summary><p>在 Windows “设置” &gt; “时间和语言” &gt; “语言和区域” 中更改，然后重启应用</p></details>
+<details id="q-reset"><summary>应用无法启动或无响应。</summary><p>重新打开应用，或选择“设置” &gt; “应用” &gt; “已安装的应用” &gt; “高级选项” &gt; “修复”</p></details>
+<details id="q-scrollLimit"><summary>滚动截图在 15,000 像素处停止了。</summary><p>长页面可分两次截图</p></details>
+<details id="q-pinClose"><summary>如何关闭钉住的图片？</summary><p>双击或按 Esc</p></details></section>
 <section id="contact" class="contact"><h2>联系支持</h2><p>请发送邮件至 hello@earntolink.com，并注明应用名称和版本。在应用中使用“帮助”&gt;“联系支持”会自动填入这些信息。</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BSnaptack%5D%20Support">发送邮件</a> <a href="privacy/">隐私政策</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/snaptack/" hreflang="en">English</a> · <a href="../../ko/snaptack/" hreflang="ko">한국어</a> · <a href="../../ja/snaptack/" hreflang="ja">日本語</a> · <span aria-current="true">简体中文</span> · <a href="../../zh-Hant/snaptack/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/snaptack/" hreflang="de">Deutsch</a> · <a href="../../fr/snaptack/" hreflang="fr">Français</a> · <a href="../../es/snaptack/" hreflang="es">Español</a> · <a href="../../pt/snaptack/" hreflang="pt-BR">Português</a> · <a href="../../it/snaptack/" hreflang="it">Italiano</a></p>
+<p class="langs"><a href="../../en/snaptack/" hreflang="en">English</a> · <a href="../../ko/snaptack/" hreflang="ko">한국어</a> · <a href="../../ja/snaptack/" hreflang="ja">日本語</a> · <span aria-current="true">简体中文</span> · <a href="../../zh-Hant/snaptack/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/snaptack/" hreflang="de">Deutsch</a> · <a href="../../fr/snaptack/" hreflang="fr">Français</a> · <a href="../../es/snaptack/" hreflang="es">Español</a> · <a href="../../pt/snaptack/" hreflang="pt-BR">Português</a> · <a href="../../it/snaptack/" hreflang="it">Italiano</a> · <a href="../../ru/snaptack/" hreflang="ru">Русский</a> · <a href="../../pl/snaptack/" hreflang="pl">Polski</a> · <a href="../../id/snaptack/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/snaptack/" hreflang="nl">Nederlands</a> · <a href="../../tr/snaptack/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

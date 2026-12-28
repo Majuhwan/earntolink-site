@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Drive Pace · 帮助</title>
-<meta name="description" content="Drive Pace · 帮助">
+<title>Drive Pace: 硬盘测速与 SSD 健康检测 · 帮助</title>
+<meta name="description" content="测量 SSD、硬盘和 U 盘的真实速度，查明 USB 端口为什么慢，检查硬盘健康，找出扩容 U 盘。Pro 为一次性购买。速度测试、健康状态和假 U 盘检测免费。">
 <link rel="canonical" href="https://earntolink.com/help/zh/drive-pace/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/drive-pace/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/drive-pace/">
@@ -16,7 +16,77 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/drive-pace/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/drive-pace/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/drive-pace/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/drive-pace/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/drive-pace/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/drive-pace/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/drive-pace/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/drive-pace/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/drive-pace/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Drive Pace",
+   "url": "https://earntolink.com/help/zh/drive-pace/",
+   "description": "测量 SSD、硬盘和 U 盘的真实速度，查明 USB 端口为什么慢，检查硬盘健康，找出扩容 U 盘。Pro 为一次性购买。速度测试、健康状态和假 U 盘检测免费。",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "UtilitiesApplication",
+   "inLanguage": "zh-Hans",
+   "downloadUrl": "https://apps.microsoft.com/detail/9NZCCGW4WKS7?cid=help_drive-pace",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "如何在其他电脑上或重新安装后恢复 Pro？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "用购买时的帐户登录 Microsoft Store → “帮助” > “恢复购买”"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何申请退款？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "在 account.microsoft.com > 订单历史记录 中申请"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "需要联网吗？我的数据会被发送吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "仅在 Microsoft Store 购买和更新时需要"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何更新应用？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > “库” > “获取更新”"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,36 +96,71 @@
 <main class="wrap">
 <p class="crumb"><a href="../">所有应用</a></p>
 <h1>Drive Pace <span class="sub">帮助</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9NZCCGW4WKS7">从 Microsoft Store 获取</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9NZCCGW4WKS7?cid=help_drive-pace"><picture><source srcset="../../badges/zh-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/zh-dark.svg" alt="从 Microsoft Store 获取" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>操作指南</h2><ul class="plain"><li><a href="how-to-check-fake-usb/">如何检查 U 盘或 SD 卡是不是扩容假货</a></li><li><a href="how-to-check-ssd-health/">如何在 Windows 上查看 SSD 健康状况和温度</a></li><li><a href="how-to-why-usb-drive-slow/">如何查明 USB 驱动器为什么慢</a></li><li><a href="how-to-test-drive-speed/">如何在 Windows 上测试 SSD 和 U 盘的速度</a></li></ul></section>
 <nav class="toc"><a href="#how">使用方法</a><a href="#features">功能</a><a href="#faq">常见问题</a><a href="#trouble">疑难解答</a><a href="#contact">联系支持</a></nav>
 <section id="how"><h2>使用方法</h2>
 <article class="topic" id="run"><h3>测量驱动器速度</h3><ol>
-<li>在侧栏中选择驱动器、U 盘或文件夹。</li>
-<li>选择测试大小并开始。顺序读写速度会与常见设备速度并列显示。</li>
+<li>选择“速度测试”，并在侧栏中选择驱动器、U 盘或文件夹。</li>
+<li>选择 256 MB、1 GB 或 4 GB，然后选择“开始测试”。</li>
+<li>选择“另存为图片”分享结果卡片，或“复制为文本”。</li>
 </ol></article>
-<article class="topic" id="random"><h3>测试 4K 随机速度 (Pro)</h3><ol>
-<li>选择 4K 随机项可测量小块随机读写的 MB/s 和 IOPS。</li>
-<li>4 GB 测试大小也需 Pro。</li>
+<article class="topic" id="health"><h3>查看磁盘健康</h3><ol>
+<li>选择“磁盘健康”。</li>
+<li>如需阈值和 NVMe 健康日志，请选择“显示详细信息（管理员）”。</li>
+<li>属性”可查看所有值。</li>
+</ol></article>
+<article class="topic" id="fake"><h3>检测 U 盘或存储卡是否扩容</h3><ol>
+<li>插入 U 盘或存储卡并选择“假 U 盘检测”。</li>
+<li>选择“开始检测”。</li>
+<li>查看结果：正确读回的真实容量、速度和空间分布图。</li>
+</ol></article>
+<article class="topic" id="slc"><h3>查看磁盘何时变慢</h3><ol>
+<li>在“持续写入”中选择“开始”。</li>
+<li>曲线显示写入一个大文件时的速度。</li>
+</ol></article>
+<article class="topic" id="pro"><h3>自定义测试、历史记录和健康监视</h3><ol>
+<li>测试设置：选择块大小、队列、线程和 16、32 或 64 GB。</li>
+<li>历史记录保存每次完成的测试：选择两项比较，或导出 CSV。</li>
+<li>自动检查状态：在打开 Drive Pace 和登录 Windows 时检查磁盘。</li>
+</ol></article>
+<article class="topic" id="why"><h3>这个 USB 端口为何慢？</h3><ol>
+<li>在左侧选择磁盘。</li>
+<li>每行都会说明换更好的端口或插槽能达到多快。</li>
+</ol></article>
+<article class="topic" id="work"><h3>实际工作测试</h3><ol>
+<li>在侧边栏选择“实际工作”，在左侧选择磁盘。</li>
+<li>“全部运行”会依次运行三项。</li>
+</ol></article>
+<article class="topic" id="fakecontinue"><h3>暂停和继续假 U 盘检测</h3><ol>
+<li>选择“暂停”，测试文件会留在 U 盘上，Drive Pace 会记住进度。</li>
+<li>再次打开“假 U 盘检测”，在提示栏中选择“继续”。</li>
+</ol></article>
+<article class="topic" id="watch"><h3>温度、登录监视、文件资源管理器和命令行</h3><ol>
+<li>速度测试运行时，温度曲线每隔几秒显示磁盘温度（磁盘报告时）和警告温度。</li>
+<li>在文件资源管理器中右键单击磁盘，选择“用 Drive Pace 测量速度”。</li>
 </ol></article>
 </section>
-<section id="features"><h2>功能</h2><ul><li>顺序读写</li><li>4K 随机读写及 IOPS（Pro）</li><li>绕过系统缓存</li><li>内置、外置和 U 盘</li><li>与常见速度对比</li><li>免费：顺序读写（256 MB、1 GB）· Pro：4K 随机测试和 4 GB</li></ul></section>
+<section id="features"><h2>功能</h2><ul><li>SSD、硬盘和 U 盘的顺序与 4K 随机读写测试</li><li>找出驱动器变慢的原因，并给出最多 3 件要做的事</li><li>测试大小 256 MB、1 GB 或 4 GB</li><li>查明 USB 端口为什么慢，细到数据线、集线器和传输模式</li><li>依据 41 种接口，显示结果占连接速度的比例</li><li>以良好、注意或差判断 SSD 和硬盘健康</li><li>一次管理员确认后显示完整 S.M.A.R.T. 表和 NVMe 健康日志</li><li>找出 U 盘和 SD 卡真实容量的扩容检查</li><li>较长的扩容检查暂停后接着做，重启后同样</li><li>保存假 U 盘检测报告，含全部数值、首个错误位置和分布图</li><li>小文件、游戏加载和视频剪辑的实际工作测试</li><li>测试期间的驱动器温度图</li><li>驱动器型号、固件、接口和 TRIM</li><li>可分享的结果图片</li><li>文件资源管理器菜单中的“用 Drive Pace 测量速度”</li><li>测试时关闭 Windows 文件缓存，测试文件随后删除</li></ul></section>
 <section id="faq"><h2>常见问题</h2>
-<details id="q-pro"><summary>什么是 Pro？</summary><p>Pro 是在 Microsoft Store 中一次性购买的附加组件，不是订阅。可在使用同一 Microsoft 帐户登录的 Windows 电脑上使用。</p></details>
-<details id="q-restore"><summary>如何在其他电脑上或重新安装后恢复 Pro？</summary><p>使用购买时的帐户登录 Microsoft Store，然后选择“帮助”&gt;“恢复购买”。</p></details>
-<details id="q-refund"><summary>如何申请退款？</summary><p>付款和退款由 Microsoft 处理。前往 account.microsoft.com &gt;“订单历史记录”，选择订单并申请退款。适用 Microsoft 退款政策。</p></details>
-<details id="q-offline"><summary>需要联网吗？我的数据会被发送吗？</summary><p>不需要。文件和输入内容仅在此电脑上处理，不会上传。没有帐户、广告或跟踪。仅在 Microsoft Store 购买和更新时使用网络。</p></details>
-<details id="q-update"><summary>如何更新应用？</summary><p>Microsoft Store 会自动安装更新。要立即检查，请打开 Microsoft Store &gt;“库”，然后选择“获取更新”。</p></details></section>
+<details id="q-restore"><summary>如何在其他电脑上或重新安装后恢复 Pro？</summary><p>用购买时的帐户登录 Microsoft Store → “帮助” &gt; “恢复购买”</p></details>
+<details id="q-refund"><summary>如何申请退款？</summary><p>在 account.microsoft.com &gt; 订单历史记录 中申请</p></details>
+<details id="q-offline"><summary>需要联网吗？我的数据会被发送吗？</summary><p>仅在 Microsoft Store 购买和更新时需要</p></details>
+<details id="q-update"><summary>如何更新应用？</summary><p>Microsoft Store &gt; “库” &gt; “获取更新”</p></details></section>
 <section id="trouble"><h2>疑难解答</h2>
-<details id="q-space"><summary>因剩余空间不足无法开始测试。</summary><p>测试会写入所选大小的临时文件并在结束后删除。请选择更小的大小或释放驱动器空间。</p></details>
-<details id="q-vary"><summary>每次测试结果不同。</summary><p>驱动器缓存、发热、电源模式和其他应用都会影响结果。请关闭其他应用、接通电源并测试两次。</p></details>
-<details id="q-proLocked"><summary>已购买 Pro，但功能仍被锁定。</summary><p>选择“帮助”&gt;“恢复购买”。请确认 Microsoft Store 已使用购买时的帐户登录。刚购买后，确认可能需要几分钟。</p></details>
-<details id="q-language"><summary>如何更改应用语言？</summary><p>应用跟随 Windows 显示语言。在“设置”&gt;“时间和语言”&gt;“语言和区域”中更改，然后重新启动应用。</p></details>
-<details id="q-reset"><summary>应用无法启动或无响应。</summary><p>关闭并重新打开应用。如果问题仍存在，请前往“设置”&gt;“应用”&gt;“安装的应用”，打开此应用的“高级选项”并选择“修复”。“重置”会同时清除应用设置。</p></details></section>
+<details id="q-space"><summary>因剩余空间不足无法开始测试。</summary><p>请选择更小的大小或释放驱动器空间。</p></details>
+<details id="q-vary"><summary>每次测试结果不同。</summary><p>请关闭其他应用、接通电源并测试两次。</p></details>
+<details id="q-proLocked"><summary>已购买 Pro，但功能仍被锁定。</summary><p>用购买时的帐户登录 Microsoft Store → “帮助” &gt; “恢复购买”</p></details>
+<details id="q-language"><summary>如何更改应用语言？</summary><p>在 Windows “设置” &gt; “时间和语言” &gt; “语言和区域” 中更改，然后重启应用</p></details>
+<details id="q-reset"><summary>应用无法启动或无响应。</summary><p>重新打开应用，或选择“设置” &gt; “应用” &gt; “已安装的应用” &gt; “高级选项” &gt; “修复”</p></details>
+<details id="q-uac"><summary>Windows 请求管理员权限。</summary><p>只有在选择“显示详细信息（管理员）”后才会出现。</p></details>
+<details id="q-nosmart"><summary>U 盘没有健康数值。</summary><p>值。</p></details>
+<details id="q-fakefail"><summary>检测结果显示为假货或故障。</summary><p>请先把文件复制到别处，然后退货，或只使用正确读回的容量。</p></details></section>
 <section id="contact" class="contact"><h2>联系支持</h2><p>请发送邮件至 hello@earntolink.com，并注明应用名称和版本。在应用中使用“帮助”&gt;“联系支持”会自动填入这些信息。</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BDrive%20Pace%5D%20Support">发送邮件</a> <a href="privacy/">隐私政策</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/drive-pace/" hreflang="en">English</a> · <a href="../../ko/drive-pace/" hreflang="ko">한국어</a> · <a href="../../ja/drive-pace/" hreflang="ja">日本語</a> · <span aria-current="true">简体中文</span> · <a href="../../zh-Hant/drive-pace/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/drive-pace/" hreflang="de">Deutsch</a> · <a href="../../fr/drive-pace/" hreflang="fr">Français</a> · <a href="../../es/drive-pace/" hreflang="es">Español</a> · <a href="../../pt/drive-pace/" hreflang="pt-BR">Português</a> · <a href="../../it/drive-pace/" hreflang="it">Italiano</a></p>
+<p class="langs"><a href="../../en/drive-pace/" hreflang="en">English</a> · <a href="../../ko/drive-pace/" hreflang="ko">한국어</a> · <a href="../../ja/drive-pace/" hreflang="ja">日本語</a> · <span aria-current="true">简体中文</span> · <a href="../../zh-Hant/drive-pace/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/drive-pace/" hreflang="de">Deutsch</a> · <a href="../../fr/drive-pace/" hreflang="fr">Français</a> · <a href="../../es/drive-pace/" hreflang="es">Español</a> · <a href="../../pt/drive-pace/" hreflang="pt-BR">Português</a> · <a href="../../it/drive-pace/" hreflang="it">Italiano</a> · <a href="../../ru/drive-pace/" hreflang="ru">Русский</a> · <a href="../../pl/drive-pace/" hreflang="pl">Polski</a> · <a href="../../id/drive-pace/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/drive-pace/" hreflang="nl">Nederlands</a> · <a href="../../tr/drive-pace/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

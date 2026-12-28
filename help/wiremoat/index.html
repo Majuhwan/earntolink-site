@@ -4,14 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wiremoat</title>
+<link rel="canonical" href="https://earntolink.com/help/wiremoat/">
+<link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/wiremoat/">
+<link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/wiremoat/">
+<link rel="alternate" hreflang="ja" href="https://earntolink.com/help/ja/wiremoat/">
+<link rel="alternate" hreflang="zh-Hans" href="https://earntolink.com/help/zh/wiremoat/">
+<link rel="alternate" hreflang="zh-Hant" href="https://earntolink.com/help/zh-Hant/wiremoat/">
+<link rel="alternate" hreflang="de" href="https://earntolink.com/help/de/wiremoat/">
+<link rel="alternate" hreflang="fr" href="https://earntolink.com/help/fr/wiremoat/">
+<link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/wiremoat/">
+<link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/wiremoat/">
+<link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/wiremoat/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/wiremoat/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/wiremoat/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/wiremoat/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/wiremoat/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/wiremoat/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/wiremoat/">
 <link rel="stylesheet" href="../style.css">
 <script>
 (function () {
+  var a = ['en','ko','ja','zh','zh-Hant','de','fr','es','pt','it','ru','pl','id','nl','tr'];
   var n = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
   n = n.toLowerCase();
   var l = 'en';
   if (n.indexOf('zh') === 0) l = (n.indexOf('hant') > 0 || /-(tw|hk|mo)/.test(n)) ? 'zh-Hant' : 'zh';
-  else { var c = n.split('-')[0]; if (['ko','ja','de','fr','es','pt','it'].indexOf(c) >= 0) l = c; }
+  else { var c = n.split('-')[0]; if (a.indexOf(c) >= 0) l = c; }
+  if (a.indexOf(l) < 0) l = 'en';
   location.replace('../' + l + '/wiremoat/');
 })();
 </script>
@@ -27,5 +46,10 @@
 <li><a href="../es/wiremoat/" hreflang="es">Español</a></li>
 <li><a href="../pt/wiremoat/" hreflang="pt-BR">Português</a></li>
 <li><a href="../it/wiremoat/" hreflang="it">Italiano</a></li>
+<li><a href="../ru/wiremoat/" hreflang="ru">Русский</a></li>
+<li><a href="../pl/wiremoat/" hreflang="pl">Polski</a></li>
+<li><a href="../id/wiremoat/" hreflang="id">Bahasa Indonesia</a></li>
+<li><a href="../nl/wiremoat/" hreflang="nl">Nederlands</a></li>
+<li><a href="../tr/wiremoat/" hreflang="tr">Türkçe</a></li>
 </ul></main></body>
 </html>

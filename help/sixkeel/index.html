@@ -4,14 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sixkeel</title>
+<link rel="canonical" href="https://earntolink.com/help/sixkeel/">
+<link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/sixkeel/">
+<link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/sixkeel/">
+<link rel="alternate" hreflang="ja" href="https://earntolink.com/help/ja/sixkeel/">
+<link rel="alternate" hreflang="zh-Hans" href="https://earntolink.com/help/zh/sixkeel/">
+<link rel="alternate" hreflang="zh-Hant" href="https://earntolink.com/help/zh-Hant/sixkeel/">
+<link rel="alternate" hreflang="de" href="https://earntolink.com/help/de/sixkeel/">
+<link rel="alternate" hreflang="fr" href="https://earntolink.com/help/fr/sixkeel/">
+<link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/sixkeel/">
+<link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/sixkeel/">
+<link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/sixkeel/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/sixkeel/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/sixkeel/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/sixkeel/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/sixkeel/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/sixkeel/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/sixkeel/">
 <link rel="stylesheet" href="../style.css">
 <script>
 (function () {
+  var a = ['en','ko','ja','zh','zh-Hant','de','fr','es','pt','it','ru','pl','id','nl','tr'];
   var n = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
   n = n.toLowerCase();
   var l = 'en';
   if (n.indexOf('zh') === 0) l = (n.indexOf('hant') > 0 || /-(tw|hk|mo)/.test(n)) ? 'zh-Hant' : 'zh';
-  else { var c = n.split('-')[0]; if (['ko','ja','de','fr','es','pt','it'].indexOf(c) >= 0) l = c; }
+  else { var c = n.split('-')[0]; if (a.indexOf(c) >= 0) l = c; }
+  if (a.indexOf(l) < 0) l = 'en';
   location.replace('../' + l + '/sixkeel/');
 })();
 </script>
@@ -27,5 +46,10 @@
 <li><a href="../es/sixkeel/" hreflang="es">Español</a></li>
 <li><a href="../pt/sixkeel/" hreflang="pt-BR">Português</a></li>
 <li><a href="../it/sixkeel/" hreflang="it">Italiano</a></li>
+<li><a href="../ru/sixkeel/" hreflang="ru">Русский</a></li>
+<li><a href="../pl/sixkeel/" hreflang="pl">Polski</a></li>
+<li><a href="../id/sixkeel/" hreflang="id">Bahasa Indonesia</a></li>
+<li><a href="../nl/sixkeel/" hreflang="nl">Nederlands</a></li>
+<li><a href="../tr/sixkeel/" hreflang="tr">Türkçe</a></li>
 </ul></main></body>
 </html>

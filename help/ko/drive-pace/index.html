@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Drive Pace · 도움말</title>
-<meta name="description" content="Drive Pace · 도움말">
+<title>Drive Pace: SSD 속도 측정, 상태 확인 · 도움말</title>
+<meta name="description" content="SSD, 하드 디스크, USB 메모리의 실제 읽기와 쓰기 속도를 재고, USB 포트가 느린 이유를 찾고, 드라이브 상태를 확인하고, 가짜 USB를 가려내요. Pro는 한 번만 결제해요. 속도 측정, 드라이브 상태, 가짜 USB 검사는 무료예요.">
 <link rel="canonical" href="https://earntolink.com/help/ko/drive-pace/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/drive-pace/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/drive-pace/">
@@ -16,7 +16,77 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/drive-pace/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/drive-pace/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/drive-pace/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/drive-pace/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/drive-pace/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/drive-pace/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/drive-pace/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/drive-pace/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/drive-pace/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Drive Pace",
+   "url": "https://earntolink.com/help/ko/drive-pace/",
+   "description": "SSD, 하드 디스크, USB 메모리의 실제 읽기와 쓰기 속도를 재고, USB 포트가 느린 이유를 찾고, 드라이브 상태를 확인하고, 가짜 USB를 가려내요. Pro는 한 번만 결제해요. 속도 측정, 드라이브 상태, 가짜 USB 검사는 무료예요.",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "UtilitiesApplication",
+   "inLanguage": "ko",
+   "downloadUrl": "https://apps.microsoft.com/detail/9NZCCGW4WKS7?cid=help_drive-pace",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "다른 PC에서 Pro를 다시 쓰려면?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "구매한 계정으로 Microsoft Store 로그인 → 도움말 > 구매 복원"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "환불을 받으려면?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "account.microsoft.com > 주문 기록에서 요청"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "인터넷이 필요한 경우",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store 구매와 업데이트에만 필요"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "앱을 업데이트하려면?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > 라이브러리 > 업데이트 받기"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,36 +96,71 @@
 <main class="wrap">
 <p class="crumb"><a href="../">모든 앱</a></p>
 <h1>Drive Pace <span class="sub">도움말</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9NZCCGW4WKS7">Microsoft Store에서 받기</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9NZCCGW4WKS7?cid=help_drive-pace"><picture><source srcset="../../badges/ko-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/ko-dark.svg" alt="Microsoft Store에서 받기" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>방법 안내</h2><ul class="plain"><li><a href="how-to-check-fake-usb/">USB 메모리나 SD 카드의 가짜 용량 확인하기</a></li><li><a href="how-to-check-ssd-health/">Windows 에서 SSD 상태와 온도 확인하기</a></li><li><a href="how-to-why-usb-drive-slow/">USB 드라이브가 왜 느린지 알아보기</a></li><li><a href="how-to-test-drive-speed/">Windows에서 SSD, USB 속도 측정하기</a></li></ul></section>
 <nav class="toc"><a href="#how">사용법</a><a href="#features">기능</a><a href="#faq">자주 묻는 질문</a><a href="#trouble">문제 해결</a><a href="#contact">문의하기</a></nav>
 <section id="how"><h2>사용법</h2>
 <article class="topic" id="run"><h3>드라이브 속도 측정</h3><ol>
-<li>사이드바에서 드라이브, USB 메모리, 폴더 중 하나를 고릅니다.</li>
-<li>측정 크기를 고르고 시작합니다. 순차 읽기·쓰기 속도가 보통 장치 속도와 나란히 표시됩니다.</li>
+<li>속도 측정 → 사이드바에서 드라이브 고르기</li>
+<li>측정 크기를 고르고 측정 시작</li>
+<li>그림으로 저장이나 글로 복사로 결과 공유</li>
 </ol></article>
-<article class="topic" id="random"><h3>4K 무작위 속도 측정 (Pro)</h3><ol>
-<li>4K 무작위 항목을 선택하면 작은 무작위 읽기·쓰기의 MB/s와 IOPS를 측정합니다.</li>
-<li>4 GB 측정 크기도 Pro에서 사용할 수 있습니다.</li>
+<article class="topic" id="health"><h3>드라이브 상태 확인</h3><ol>
+<li>드라이브 상태 → 디스크마다 판정</li>
+<li>임계값은 자세히 보기(관리자)</li>
+<li>주의나 나쁨이 나오면 중요한 파일 백업</li>
+</ol></article>
+<article class="topic" id="fake"><h3>USB 메모리·메모리 카드 가짜 용량 검사</h3><ol>
+<li>USB 메모리나 카드를 꽂고 가짜 USB 검사</li>
+<li>검사 시작 → 남은 공간을 채우고 다시 읽음</li>
+<li>결과에 제대로 읽힌 진짜 용량이 나옴</li>
+</ol></article>
+<article class="topic" id="slc"><h3>드라이브가 느려지는 지점 보기</h3><ol>
+<li>지속 쓰기 → 시작</li>
+<li>큰 파일 하나를 쓰는 동안의 속도가 그래프로 나옴</li>
+</ol></article>
+<article class="topic" id="pro"><h3>내 측정, 기록, 상태 감시</h3><ol>
+<li>측정 설정에서 블록, 큐, 스레드 고르기</li>
+<li>기록에 측정이 모두 남고 두 개를 골라 비교</li>
+<li>자동으로 상태 확인 → 나빠지면 앱 안에 경고</li>
+</ol></article>
+<article class="topic" id="why"><h3>이 USB 포트는 왜 느릴까?</h3><ol>
+<li>드라이브를 고르면 결과 아래 연결에 지금 연결 방식이 나옴</li>
+<li>더 좋은 포트에서 얼마나 나오는지도 나옴</li>
+</ol></article>
+<article class="topic" id="work"><h3>실제 작업 측정</h3><ol>
+<li>사이드바에서 실제 작업, 왼쪽에서 드라이브 고르기</li>
+<li>셋 다 실행 → 차례로 모두 측정</li>
+</ol></article>
+<article class="topic" id="fakecontinue"><h3>가짜 USB 검사 일시 정지·이어서 하기</h3><ol>
+<li>일시 중지 → 어디까지 했는지 기억</li>
+<li>가짜 USB 검사를 다시 열고 이어서 검사</li>
+</ol></article>
+<article class="topic" id="watch"><h3>온도·파일 탐색기·명령줄</h3><ol>
+<li>속도 측정 중 그래프에 드라이브 온도가 나옴</li>
+<li>파일 탐색기에서 드라이브를 마우스 오른쪽 단추로 누르고 Drive Pace로 속도 측정</li>
 </ol></article>
 </section>
-<section id="features"><h2>기능</h2><ul><li>순차 읽기·쓰기</li><li>4K 무작위 읽기·쓰기와 IOPS(Pro)</li><li>시스템 캐시 없이 측정</li><li>내장·외장·USB 드라이브</li><li>보통 장치 속도와 비교</li><li>무료: 순차 읽기·쓰기(256MB·1GB) · Pro: 4K 무작위 측정·4GB</li></ul></section>
+<section id="features"><h2>기능</h2><ul><li>SSD, 하드 디스크, USB 메모리의 순차, 4K 무작위 읽기와 쓰기 측정</li><li>드라이브가 느려진 이유와 할 일을 세 가지까지 확인</li><li>측정 크기 256 MB, 1 GB, 4 GB</li><li>USB 포트가 느린 이유를 케이블, 허브, 전송 방식까지 표시</li><li>결과를 연결 방식이 내는 속도와 비교, 인터페이스 41개 기준</li><li>SSD와 하드 디스크 상태를 좋음, 주의, 나쁨으로 판정</li><li>관리자 확인 한 번으로 전체 S.M.A.R.T. 표와 NVMe 상태 로그</li><li>USB 메모리와 SD 카드의 실제 용량을 찾는 가짜 USB 검사</li><li>긴 가짜 USB 검사는 PC를 다시 시작해도 이어서</li><li>가짜 USB 검사 보고서에 모든 수치, 첫 오류 위치, 지도 저장</li><li>작은 파일, 게임 불러오기, 영상 편집 실제 작업 측정</li><li>측정 중 드라이브 온도 그래프</li><li>드라이브 모델, 펌웨어, 인터페이스, TRIM</li><li>공유용 결과 그림</li><li>파일 탐색기 메뉴의 Drive Pace로 속도 측정</li><li>측정 중 Windows 파일 캐시 끄기, 측정 파일은 끝나면 삭제</li></ul></section>
 <section id="faq"><h2>자주 묻는 질문</h2>
-<details id="q-pro"><summary>Pro는 무엇입니까?</summary><p>Pro는 Microsoft Store에서 한 번 구매하는 추가 기능이며 구독이 아닙니다. 같은 Microsoft 계정으로 로그인한 Windows PC에서 사용합니다.</p></details>
-<details id="q-restore"><summary>다른 PC나 다시 설치한 뒤 Pro를 쓰려면 어떻게 합니까?</summary><p>구매에 사용한 계정으로 Microsoft Store에 로그인한 뒤 도움말 &gt; 구매 복원을 선택합니다.</p></details>
-<details id="q-refund"><summary>환불은 어떻게 받습니까?</summary><p>결제와 환불은 Microsoft가 처리합니다. account.microsoft.com &gt; 주문 기록에서 주문을 선택하고 환불을 요청합니다. Microsoft 환불 정책이 적용됩니다.</p></details>
-<details id="q-offline"><summary>인터넷 연결이 필요합니까? 내 데이터가 전송됩니까?</summary><p>아니요. 파일과 입력한 내용은 이 PC에서만 처리하며 외부로 보내지 않습니다. 계정, 광고, 추적이 없습니다. 인터넷은 Microsoft Store 구매와 업데이트에만 사용합니다.</p></details>
-<details id="q-update"><summary>앱은 어떻게 업데이트합니까?</summary><p>Microsoft Store가 업데이트를 자동으로 설치합니다. 바로 확인하려면 Microsoft Store &gt; 라이브러리에서 업데이트 받기를 선택합니다.</p></details></section>
+<details id="q-restore"><summary>다른 PC에서 Pro를 다시 쓰려면?</summary><p>구매한 계정으로 Microsoft Store 로그인 → 도움말 &gt; 구매 복원</p></details>
+<details id="q-refund"><summary>환불을 받으려면?</summary><p>account.microsoft.com &gt; 주문 기록에서 요청</p></details>
+<details id="q-offline"><summary>인터넷이 필요한 경우</summary><p>Microsoft Store 구매와 업데이트에만 필요</p></details>
+<details id="q-update"><summary>앱을 업데이트하려면?</summary><p>Microsoft Store &gt; 라이브러리 &gt; 업데이트 받기</p></details></section>
 <section id="trouble"><h2>문제 해결</h2>
-<details id="q-space"><summary>남은 공간 때문에 측정이 시작되지 않습니다.</summary><p>측정은 고른 크기만큼 임시 파일을 쓰고 끝나면 지웁니다. 더 작은 크기를 고르거나 드라이브 공간을 비웁니다.</p></details>
-<details id="q-vary"><summary>측정할 때마다 결과가 다릅니다.</summary><p>드라이브 캐시, 발열, 전원 모드, 드라이브를 쓰는 다른 앱 때문에 결과가 달라집니다. 다른 앱을 닫고 노트북 전원을 연결한 뒤 두 번 측정합니다.</p></details>
-<details id="q-proLocked"><summary>Pro를 구매했는데 기능이 잠겨 있습니다.</summary><p>도움말 &gt; 구매 복원을 선택합니다. Microsoft Store에 구매한 계정으로 로그인되어 있는지 확인합니다. 구매 직후에는 확인에 몇 분 걸릴 수 있습니다.</p></details>
-<details id="q-language"><summary>앱 언어를 바꾸려면 어떻게 합니까?</summary><p>앱은 Windows 표시 언어를 따릅니다. 설정 &gt; 시간 및 언어 &gt; 언어 및 지역에서 바꾼 뒤 앱을 다시 시작합니다.</p></details>
-<details id="q-reset"><summary>앱이 시작되지 않거나 응답하지 않습니다.</summary><p>앱을 닫고 다시 엽니다. 계속되면 설정 &gt; 앱 &gt; 설치된 앱에서 이 앱의 고급 옵션을 열고 복구를 선택합니다. 초기화를 선택하면 앱 설정도 지워집니다.</p></details></section>
-<section id="contact" class="contact"><h2>문의하기</h2><p>앱 이름과 버전을 적어 hello@earntolink.com(으)로 메일을 보내십시오. 앱의 도움말 &gt; 문의하기를 사용하면 이 정보가 자동으로 들어갑니다.</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BDrive%20Pace%5D%20Support">메일 보내기</a> <a href="privacy/">개인정보 처리방침</a></p></section>
+<details id="q-space"><summary>남은 공간 때문에 측정이 시작되지 않음</summary><p>더 작은 크기를 고르거나 공간 비우기</p></details>
+<details id="q-vary"><summary>측정할 때마다 결과가 다름</summary><p>다른 앱을 닫고 노트북 전원을 연결한 뒤 두 번 측정</p></details>
+<details id="q-proLocked"><summary>Pro를 샀는데 기능이 잠김</summary><p>구매한 계정으로 Microsoft Store 로그인 → 도움말 &gt; 구매 복원</p></details>
+<details id="q-language"><summary>앱 언어를 바꾸려면?</summary><p>Windows 설정 &gt; 시간 및 언어 &gt; 언어 및 지역에서 바꾼 뒤 앱 다시 시작</p></details>
+<details id="q-reset"><summary>앱이 시작되지 않거나 멈춤</summary><p>앱 다시 열기, 또는 설정 &gt; 앱 &gt; 설치된 앱 &gt; 고급 옵션 &gt; 복구</p></details>
+<details id="q-uac"><summary>Windows가 관리자 권한을 물음</summary><p>자세히 보기에서만 물음, 아니요를 누르면 요약만</p></details>
+<details id="q-nosmart"><summary>USB 메모리에 상태 값이 없음</summary><p>USB 메모리와 카드는 가짜 USB 검사와 속도 측정 사용</p></details>
+<details id="q-fakefail"><summary>검사 결과가 가짜이거나 고장이라고 나옴</summary><p>파일을 다른 곳에 복사한 뒤 반품</p></details></section>
+<section id="contact" class="contact"><h2>문의하기</h2><p>앱 이름과 버전을 적어 hello@earntolink.com(으)로 메일을 보내 주세요. 앱의 도움말 &gt; 문의하기를 쓰면 이 정보가 자동으로 들어가요.</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BDrive%20Pace%5D%20Support">메일 보내기</a> <a href="privacy/">개인정보 처리방침</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/drive-pace/" hreflang="en">English</a> · <span aria-current="true">한국어</span> · <a href="../../ja/drive-pace/" hreflang="ja">日本語</a> · <a href="../../zh/drive-pace/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/drive-pace/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/drive-pace/" hreflang="de">Deutsch</a> · <a href="../../fr/drive-pace/" hreflang="fr">Français</a> · <a href="../../es/drive-pace/" hreflang="es">Español</a> · <a href="../../pt/drive-pace/" hreflang="pt-BR">Português</a> · <a href="../../it/drive-pace/" hreflang="it">Italiano</a></p>
+<p class="langs"><a href="../../en/drive-pace/" hreflang="en">English</a> · <span aria-current="true">한국어</span> · <a href="../../ja/drive-pace/" hreflang="ja">日本語</a> · <a href="../../zh/drive-pace/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/drive-pace/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/drive-pace/" hreflang="de">Deutsch</a> · <a href="../../fr/drive-pace/" hreflang="fr">Français</a> · <a href="../../es/drive-pace/" hreflang="es">Español</a> · <a href="../../pt/drive-pace/" hreflang="pt-BR">Português</a> · <a href="../../it/drive-pace/" hreflang="it">Italiano</a> · <a href="../../ru/drive-pace/" hreflang="ru">Русский</a> · <a href="../../pl/drive-pace/" hreflang="pl">Polski</a> · <a href="../../id/drive-pace/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/drive-pace/" hreflang="nl">Nederlands</a> · <a href="../../tr/drive-pace/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

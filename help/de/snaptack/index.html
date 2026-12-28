@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Snaptack · Hilfe</title>
-<meta name="description" content="Snaptack · Hilfe">
+<title>Snaptack: Screenshot &amp; Texterkennung (OCR) · Hilfe</title>
+<meta name="description" content="Screenshot mit einer Taste, den Text darin kopieren, mit nummerierten Schritten beschriften oder eine ganze scrollende Seite aufnehmen. Pro wird einmalig…">
 <link rel="canonical" href="https://earntolink.com/help/de/snaptack/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/snaptack/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/snaptack/">
@@ -16,7 +16,85 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/snaptack/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/snaptack/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/snaptack/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/snaptack/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/snaptack/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/snaptack/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/snaptack/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/snaptack/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/snaptack/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Snaptack",
+   "url": "https://earntolink.com/help/de/snaptack/",
+   "description": "Screenshot mit einer Taste, den Text darin kopieren, mit nummerierten Schritten beschriften oder eine ganze scrollende Seite aufnehmen. Pro wird einmalig…",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "BusinessApplication",
+   "inLanguage": "de",
+   "downloadUrl": "https://apps.microsoft.com/detail/9P2QV9T7WPTR?cid=help_snaptack",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Wie erhalte ich Pro auf einem anderen PC oder nach einer Neuinstallation zurück?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Mit dem Kaufkonto im Microsoft Store anmelden, dann Hilfe > Kauf wiederherstellen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wie erhalte ich eine Erstattung?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Unter account.microsoft.com > Bestellverlauf anfordern."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Braucht die App Internet? Werden meine Daten gesendet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nur für Käufe und Updates im Microsoft Store."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Welche Dateiformate werden unterstützt?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Speichern: PNG, JPG, WEBP, PDF. Importieren: Bilddateien oder Zwischenablage."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wie aktualisiere ich die App?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > Bibliothek > Updates abrufen."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,40 +104,66 @@
 <main class="wrap">
 <p class="crumb"><a href="../">Alle Apps</a></p>
 <h1>Snaptack <span class="sub">Hilfe</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9P2QV9T7WPTR">Im Microsoft Store herunterladen</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9P2QV9T7WPTR?cid=help_snaptack"><picture><source srcset="../../badges/de-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/de-dark.svg" alt="Im Microsoft Store herunterladen" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>Anleitungen</h2><ul class="plain"><li><a href="how-to-copy-text-from-screen/">Text von allem auf dem Bildschirm kopieren</a></li><li><a href="how-to-find-screenshot-by-text/">Einen alten Screenshot über den Text darin finden</a></li><li><a href="how-to-take-scrolling-screenshot/">Unter Windows eine scrollende Aufnahme einer Webseite machen</a></li><li><a href="how-to-pick-color-from-screen/">Eine Farbe an beliebiger Stelle des Bildschirms aufnehmen</a></li></ul></section>
 <nav class="toc"><a href="#how">Anleitungen</a><a href="#features">Funktionen</a><a href="#faq">Häufige Fragen</a><a href="#trouble">Problembehandlung</a><a href="#contact">Support kontaktieren</a></nav>
 <section id="how"><h2>Anleitungen</h2>
 <article class="topic" id="capture"><h3>Screenshot aufnehmen</h3><ol>
-<li>Drücken Sie das Aufnahme-Tastenkürzel oder wählen Sie Bereich, Fenster, aktives Fenster oder Vollbild.</li>
-<li>Im Bereichsmodus rastet ein Klick an Fenster, Bereiche oder Schaltflächen ein; Ziehen wählt frei. Die Lupe hilft bei genauen Kanten.</li>
+<li>Aufnahme-Tastenkürzel drücken oder einen Modus wählen.</li>
+<li>Auf ein Fenster oder eine Schaltfläche klicken oder einen Bereich aufziehen.</li>
 </ol></article>
 <article class="topic" id="annotate"><h3>Aufnahme markieren</h3><ol>
-<li>Nutzen Sie Pfeile, Formen, Textmarker, Text, nummerierte Schritte, Weichzeichner oder Spotlight. Rückgängig und Wiederholen sind unbegrenzt.</li>
-<li>Kopieren, speichern oder ziehen Sie das Bild in eine andere App.</li>
+<li>Werkzeug in der Leiste wählen und auf der Aufnahme zeichnen.</li>
+<li>Kopieren oder in eine andere App ziehen.</li>
 </ol></article>
 <article class="topic" id="text"><h3>Text vom Bildschirm kopieren</h3><ol>
-<li>Wählen Sie Text kopieren und ziehen Sie über einen Bereich. Die Windows-Texterkennung liest offline, auch QR-Codes. Kostenlos 10-mal pro Tag.</li>
+<li>Text kopieren wählen, dann über den Bereich ziehen.</li>
+</ol></article>
+<article class="topic" id="tools"><h3>Bildschirmwerkzeuge</h3><ol>
+<li>Anheften wählen und einen Bereich aufziehen; er bleibt im Vordergrund.</li>
+<li>Farbe aufnehmen wählen und auf ein Pixel klicken, um den HEX-Wert zu kopieren.</li>
+<li>Messen oder QR-Code lesen wählen, dann über den Bereich ziehen.</li>
+</ol></article>
+<article class="topic" id="table"><h3>Tabellen und Text kopieren</h3><ol>
+<li>Kürzel für „Text erkennen“ drücken und über den Text ziehen.</li>
+<li>Text in Spalten wird als Tabelle kopiert und landet in Excel in Zellen.</li>
+</ol></article>
+<article class="topic" id="history"><h3>Aufnahmen über ihre Wörter finden</h3><ol>
+<li>Bibliothek öffnen und ins Suchfeld tippen.</li>
+<li>Wörter in Anführungszeichen setzen, um eine genaue Wortfolge zu finden.</li>
+<li>Für weniger Aufnahmen „Aufnahmeverlauf behalten“ in den Einstellungen ausschalten.</li>
+</ol></article>
+<article class="topic" id="callout"><h3>Sprechblasen und Hintergründe</h3><ol>
+<li>Sprechblasen-Werkzeug (O) wählen, Rahmen aufziehen, dann die Spitze ziehen.</li>
+<li>Im Bereich einen Pfeil- oder Sprechblasenstil wählen.</li>
+<li>Unter „Rahmen &amp; Export“ einen Hintergrund und eine Größe wie 16:9 wählen.</li>
+</ol></article>
+<article class="topic" id="explorer"><h3>Aus dem Explorer und der Befehlszeile bearbeiten</h3><ol>
+<li>Im Explorer mit der rechten Maustaste auf ein Bild klicken und „Mit Snaptack bearbeiten“ wählen.</li>
+<li>Im Terminal gibt snaptack ocr bild.png den Text eines Bildes aus.</li>
+<li>snaptack search wort listet passende Aufnahmen auf.</li>
 </ol></article>
 </section>
-<section id="features"><h2>Funktionen</h2><ul><li>Bereich, Fenster, Vollbild und Scroll-Aufnahme mit Lupe und Ausrichtung an Fenstern und Elementen (Scrollen: Pro)</li><li>Pfeile, Text, nummerierte Schritte, Textmarker, Weichzeichnen und Verpixeln, Spotlight und Lupe (Schritt- und Stilvorlagen: Pro)</li><li>Text von allem auf dem Bildschirm kopieren mit Offline-OCR von Windows; liest auch QR-Codes (gratis: 10 pro Tag)</li><li>Durchsuchbare Bibliothek: Aufnahmen samt Markierungen öffnen, nach Text, Titel oder Tag finden</li><li>Als PNG, JPG, WEBP oder PDF speichern, als Bild oder Datei kopieren, in jede App ziehen</li><li>Globale Tastenkürzel, Infobereich, mehrere Monitore und hohe DPI — ohne Konto, komplett offline</li></ul></section>
+<section id="features"><h2>Funktionen</h2><ul><li>Bereich, Fenster, ganzen Bildschirm oder Monitor mit der Druck-Taste aufnehmen</li><li>Hinweis, wenn eine andere App die Druck-Taste belegt, mit Lösung</li><li>Scrollende Aufnahme langer Seiten</li><li>Text vom Bildschirm kopieren, Tabellen mit ihren Spalten</li><li>Chinesischer, japanischer und koreanischer Text bereinigt, Zeilen behalten oder verbunden</li><li>Text aus Bild kopieren im Explorer-Menü</li><li>Text aus einem ganzen Bilderordner als TXT oder eine CSV</li><li>GIF-Aufnahmen bis 20 Sekunden, vor dem Speichern gekürzt</li><li>Richtige Farben auf HDR-Bildschirmen</li><li>QR-Codes von allem auf dem Bildschirm lesen</li><li>Pfeile, Rahmen, nummerierte Schritte, Text, Textmarker, Unschärfe und Spotlight</li><li>Schritt-für-Schritt-Anleitung (PDF, HTML, Markdown) aus Ihren Aufnahmen</li><li>60 Pfeil- und Sprechblasenstile und 50 Hintergründe</li><li>Aufnahmen über die Wörter darin finden</li><li>Aufnahme oben anheften, zoomen und Deckkraft ändern</li><li>Als PNG, JPG, WEBP oder PDF mit eigenen Dateinamen speichern</li></ul></section>
 <section id="faq"><h2>Häufige Fragen</h2>
-<details id="q-pro"><summary>Was ist Pro?</summary><p>Pro ist ein einmaliger Add-on-Kauf im Microsoft Store, kein Abonnement. Es gilt auf Windows-PCs, die mit demselben Microsoft-Konto angemeldet sind.</p></details>
-<details id="q-restore"><summary>Wie erhalte ich Pro auf einem anderen PC oder nach einer Neuinstallation zurück?</summary><p>Melden Sie sich mit dem Kaufkonto im Microsoft Store an und wählen Sie dann Hilfe &gt; Kauf wiederherstellen.</p></details>
-<details id="q-refund"><summary>Wie erhalte ich eine Erstattung?</summary><p>Zahlungen und Erstattungen wickelt Microsoft ab. Öffnen Sie account.microsoft.com &gt; Bestellverlauf, wählen Sie die Bestellung und beantragen Sie eine Erstattung. Es gelten die Erstattungsrichtlinien von Microsoft.</p></details>
-<details id="q-offline"><summary>Braucht die App Internet? Werden meine Daten gesendet?</summary><p>Nein. Dateien und Eingaben werden nur auf diesem PC verarbeitet und nie hochgeladen. Keine Konten, Werbung oder Tracking. Das Internet wird nur für Käufe und Updates im Microsoft Store genutzt.</p></details>
+<details id="q-restore"><summary>Wie erhalte ich Pro auf einem anderen PC oder nach einer Neuinstallation zurück?</summary><p>Mit dem Kaufkonto im Microsoft Store anmelden, dann Hilfe &gt; Kauf wiederherstellen.</p></details>
+<details id="q-refund"><summary>Wie erhalte ich eine Erstattung?</summary><p>Unter account.microsoft.com &gt; Bestellverlauf anfordern.</p></details>
+<details id="q-offline"><summary>Braucht die App Internet? Werden meine Daten gesendet?</summary><p>Nur für Käufe und Updates im Microsoft Store.</p></details>
 <details id="q-formats"><summary>Welche Dateiformate werden unterstützt?</summary><p>Speichern: PNG, JPG, WEBP, PDF. Importieren: Bilddateien oder Zwischenablage.</p></details>
-<details id="q-update"><summary>Wie aktualisiere ich die App?</summary><p>Der Microsoft Store installiert Updates automatisch. Zum sofortigen Prüfen öffnen Sie Microsoft Store &gt; Bibliothek und wählen Updates abrufen.</p></details></section>
+<details id="q-update"><summary>Wie aktualisiere ich die App?</summary><p>Microsoft Store &gt; Bibliothek &gt; Updates abrufen.</p></details></section>
 <section id="trouble"><h2>Problembehandlung</h2>
-<details id="q-prtsc"><summary>Die Druck-Taste öffnet ein anderes Werkzeug.</summary><p>Deaktivieren Sie unter Einstellungen &gt; Barrierefreiheit &gt; Tastatur „Druck-Taste zum Öffnen der Bildschirmaufnahme verwenden“ und aktivieren Sie dann die Option in dieser App.</p></details>
-<details id="q-black"><summary>Ein Teil der Aufnahme ist schwarz.</summary><p>Manche Apps, etwa geschützte Videoplayer, blockieren Aufnahmen. Diese Bereiche lassen sich nicht erfassen.</p></details>
-<details id="q-proLocked"><summary>Ich habe Pro gekauft, aber die Funktionen sind gesperrt.</summary><p>Wählen Sie Hilfe &gt; Kauf wiederherstellen. Prüfen Sie, ob der Microsoft Store mit dem Kaufkonto angemeldet ist. Direkt nach dem Kauf kann die Bestätigung einige Minuten dauern.</p></details>
-<details id="q-language"><summary>Wie ändere ich die Sprache der App?</summary><p>Die App verwendet die Windows-Anzeigesprache. Ändern Sie sie unter Einstellungen &gt; Zeit und Sprache &gt; Sprache und Region und starten Sie die App neu.</p></details>
-<details id="q-reset"><summary>Die App startet nicht oder reagiert nicht mehr.</summary><p>Schließen und öffnen Sie die App erneut. Wenn das Problem bleibt, öffnen Sie Einstellungen &gt; Apps &gt; Installierte Apps &gt; Erweiterte Optionen der App und wählen Reparieren. Zurücksetzen löscht auch die App-Einstellungen.</p></details></section>
+<details id="q-prtsc"><summary>Die Druck-Taste öffnet ein anderes Werkzeug.</summary><p>Einstellungen &gt; Barrierefreiheit &gt; Tastatur &gt; Druck-Taste zum Öffnen der Bildschirmaufnahme verwenden ausschalten.</p></details>
+<details id="q-black"><summary>Ein Teil der Aufnahme ist schwarz.</summary><p>Geschützte Apps wie manche Videoplayer blockieren Aufnahmen.</p></details>
+<details id="q-proLocked"><summary>Ich habe Pro gekauft, aber die Funktionen sind gesperrt.</summary><p>Hilfe &gt; Kauf wiederherstellen, im Microsoft Store mit dem Kaufkonto angemeldet.</p></details>
+<details id="q-language"><summary>Wie ändere ich die Sprache der App?</summary><p>Die App folgt Windows: Einstellungen &gt; Zeit und Sprache &gt; Sprache und Region, dann die App neu starten.</p></details>
+<details id="q-reset"><summary>Die App startet nicht oder reagiert nicht mehr.</summary><p>App neu öffnen oder Einstellungen &gt; Apps &gt; Installierte Apps &gt; Erweiterte Optionen &gt; Reparieren.</p></details>
+<details id="q-scrollLimit"><summary>Meine Scroll-Aufnahme endet bei 15.000 Pixeln.</summary><p>Lange Seiten in zwei Teilen aufnehmen.</p></details>
+<details id="q-pinClose"><summary>Wie schließe ich ein angeheftetes Bild?</summary><p>Doppelklicken oder Esc drücken.</p></details></section>
 <section id="contact" class="contact"><h2>Support kontaktieren</h2><p>Senden Sie eine E-Mail mit App-Name und Version an hello@earntolink.com. In der App fügt Hilfe &gt; Support kontaktieren diese Angaben automatisch hinzu.</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BSnaptack%5D%20Support">E-Mail senden</a> <a href="privacy/">Datenschutzerklärung</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/snaptack/" hreflang="en">English</a> · <a href="../../ko/snaptack/" hreflang="ko">한국어</a> · <a href="../../ja/snaptack/" hreflang="ja">日本語</a> · <a href="../../zh/snaptack/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/snaptack/" hreflang="zh-Hant">繁體中文</a> · <span aria-current="true">Deutsch</span> · <a href="../../fr/snaptack/" hreflang="fr">Français</a> · <a href="../../es/snaptack/" hreflang="es">Español</a> · <a href="../../pt/snaptack/" hreflang="pt-BR">Português</a> · <a href="../../it/snaptack/" hreflang="it">Italiano</a></p>
+<p class="langs"><a href="../../en/snaptack/" hreflang="en">English</a> · <a href="../../ko/snaptack/" hreflang="ko">한국어</a> · <a href="../../ja/snaptack/" hreflang="ja">日本語</a> · <a href="../../zh/snaptack/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/snaptack/" hreflang="zh-Hant">繁體中文</a> · <span aria-current="true">Deutsch</span> · <a href="../../fr/snaptack/" hreflang="fr">Français</a> · <a href="../../es/snaptack/" hreflang="es">Español</a> · <a href="../../pt/snaptack/" hreflang="pt-BR">Português</a> · <a href="../../it/snaptack/" hreflang="it">Italiano</a> · <a href="../../ru/snaptack/" hreflang="ru">Русский</a> · <a href="../../pl/snaptack/" hreflang="pl">Polski</a> · <a href="../../id/snaptack/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/snaptack/" hreflang="nl">Nederlands</a> · <a href="../../tr/snaptack/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

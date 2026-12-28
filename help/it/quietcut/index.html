@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quietcut · Guida</title>
-<meta name="description" content="Quietcut · Guida">
+<title>Quietcut: Silence Remover &amp; Video Cutter · Guida</title>
+<meta name="description" content="Taglia silenzi e intercalari dai video, tieni le parti in cui lo schermo si muove, aggiungi sottotitoli e crea clip verticali, senza filigrana. Pro si…">
 <link rel="canonical" href="https://earntolink.com/help/it/quietcut/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/quietcut/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/quietcut/">
@@ -16,7 +16,85 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/quietcut/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/quietcut/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/quietcut/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/quietcut/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/quietcut/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/quietcut/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/quietcut/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/quietcut/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/quietcut/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Quietcut",
+   "url": "https://earntolink.com/help/it/quietcut/",
+   "description": "Taglia silenzi e intercalari dai video, tieni le parti in cui lo schermo si muove, aggiungi sottotitoli e crea clip verticali, senza filigrana. Pro si…",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "UtilitiesApplication",
+   "inLanguage": "it",
+   "downloadUrl": "https://apps.microsoft.com/detail/9NJN7LW1QLWT?cid=help_quietcut",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Come ripristino Pro su un altro PC o dopo la reinstallazione?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Accedi a Microsoft Store con l’account dell’acquisto, poi Guida > Ripristina acquisto."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Come ottengo un rimborso?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Richiedilo su account.microsoft.com > Cronologia ordini."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "L’app richiede Internet? I miei dati vengono inviati?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Per acquisti e aggiornamenti di Microsoft Store e una volta per scaricare un modello per alcune funzioni."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quali formati di file sono supportati?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Apri: video e audio riproducibili da Windows, come MP4, MOV, MKV, MP3, WAV, M4A."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Come aggiorno l’app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > Raccolta > Ottieni aggiornamenti."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,41 +104,70 @@
 <main class="wrap">
 <p class="crumb"><a href="../">Tutte le app</a></p>
 <h1>Quietcut <span class="sub">Guida</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9NJN7LW1QLWT">Scarica da Microsoft Store</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9NJN7LW1QLWT?cid=help_quietcut"><picture><source srcset="../../badges/it-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/it-dark.svg" alt="Scarica da Microsoft Store" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>Guide</h2><ul class="plain"><li><a href="how-to-remove-silence/">Come eliminare i silenzi da un video in Windows</a></li><li><a href="how-to-cut-video-by-text/">Come tagliare un video modificandone il testo in Windows</a></li><li><a href="how-to-compress-video-to-size/">Come comprimere un video a una dimensione precisa su Windows</a></li><li><a href="how-to-reduce-background-noise/">Come togliere il rumore di fondo da un video o una registrazione</a></li></ul></section>
 <nav class="toc"><a href="#how">Guide</a><a href="#features">Funzioni</a><a href="#faq">Domande frequenti</a><a href="#trouble">Risoluzione dei problemi</a><a href="#contact">Contatta l’assistenza</a></nav>
 <section id="how"><h2>Guide</h2>
+<h3 class="group" id="sec-cut">Tagliare</h3>
 <article class="topic" id="silence"><h3>Tagliare i silenzi</h3><ol>
-<li>Apri una registrazione. I silenzi vengono trovati automaticamente.</li>
-<li>Scegli un preset (Stretto, Normale, Ampio) o imposta soglia, silenzio minimo e margine. Il tempo risparmiato si aggiorna subito.</li>
+<li>Apri una registrazione.</li>
+<li>Scegli un preset (Stretto, Normale, Ampio) o imposta soglia, silenzio minimo e margine.</li>
+</ol></article>
+<article class="topic" id="textcut"><h3>Taglia dal testo</h3><ol>
+<li>Apri una registrazione e scegli Trascrivi sotto Taglia dal testo.</li>
+<li>Clicca una parola, Maiusc+clic per sceglierne altre e premi Canc: quelle parole vengono tagliate dal video.</li>
+<li>I tagli compaiono sulla timeline con gli altri, si possono annullare e valgono per ogni esportazione.</li>
+</ol></article>
+<article class="topic" id="multitrack"><h3>Più tracce di una registrazione</h3><ol>
+<li>Aggiungi tutti i file di una registrazione – un microfono per persona e la telecamera.</li>
+<li>Attiva Stessi tagli su tutti i file.</li>
+<li>Esporta: tutti i file hanno gli stessi tagli e la stessa durata, quindi le tracce restano sincronizzate nel montaggio.</li>
 </ol></article>
 <article class="topic" id="review"><h3>Rivedere e regolare i tagli</h3><ol>
-<li>Riproduci l’anteprima; le parti tagliate vengono saltate. J/K/L riproduce, C taglia o mantiene, I/O/X taglia un intervallo.</li>
-<li>Pro: trova anche intercalari (ehm, uh) in 9 lingue. Il riconoscimento vocale avviene su questo PC.</li>
+<li>Riproduci l’anteprima; le parti tagliate vengono saltate.</li>
+<li>J/K/L riproduce, C taglia o mantiene, I/O/X taglia un intervallo.</li>
+<li>Trova intercalari come “ehm”.</li>
+</ol></article>
+<article class="topic" id="lossless"><h3>Tagliare senza perdita di qualità</h3><ol>
+<li>Apri Taglio senza perdita e scegli Apri video, oppure trascina un video nella finestra.</li>
+<li>All’inizio di una parte scegli Segna inizio (I), alla fine Segna fine (O), poi Aggiungi segmento.</li>
+<li>In Output scegli Mantieni o Rimuovi, Un file o Uno per segmento e il formato, poi Esporta.</li>
+</ol></article>
+<h3 class="group" id="sec-cleanExport">Pulire l’audio ed esportare</h3>
+<article class="topic" id="podcast"><h3>Pulisci il podcast</h3><ol>
+<li>Apri una registrazione e seleziona Pulizia podcast nella barra degli strumenti.</li>
+<li>Controlla i tagli ed esporta in MP3 o MP4.</li>
+</ol></article>
+<article class="topic" id="hum"><h3>Rimuovere il ronzio</h3><ol>
+<li>In Ripulisci l’audio, imposta Rimuovi il ronzio (50/60 Hz) su Automatico, 50 Hz o 60 Hz, frequenza di rete dove hai registrato.</li>
+<li>Usalo con Riduci rumore di fondo e Uniforma volume.</li>
 </ol></article>
 <article class="topic" id="export"><h3>Esportare</h3><ol>
-<li>Seleziona Esporta e scegli MP4, solo audio o sottotitoli SRT. Gratis fino a 15 minuti.</li>
-<li>Pro: esporta elenchi di tagli per Final Cut Pro, DaVinci Resolve (FCPXML), Premiere Pro (XML) o EDL ed elabora più registrazioni in batch.</li>
+<li>Seleziona Esporta e scegli MP4, solo audio (MP3, M4A, WAV, FLAC) o sottotitoli SRT.</li>
+</ol></article>
+<article class="topic" id="tools"><h3>Tagliare, comprimere o convertire un video</h3><ol>
+<li>Seleziona Strumenti rapidi nella barra laterale e scegli uno strumento: Taglia, Comprimi, Converti, Video in MP3, Unisci, Ritaglia, Ruota, Volume o Riduzione del rumore.</li>
+<li>Aggiungi i file e seleziona Avvia.</li>
 </ol></article>
 </section>
-<section id="features"><h2>Funzioni</h2><ul><li>Trova subito i silenzi e gli intercalari con riconoscimento locale (intercalari: Pro)</li><li>Timeline con forma d’onda: mantieni, taglia, regola, annulla</li><li>Anteprima che salta i tagli, J/K/L e montaggio da tastiera</li><li>Esporta MP4 (preciso o taglio intelligente), audio e SRT (gratis: file fino a 15 minuti)</li><li>Elenchi tagli per Final Cut, DaVinci Resolve, Premiere ed EDL (Pro)</li><li>Elaborazione batch, offline, senza account, Pro ad acquisto unico (batch: Pro)</li></ul></section>
+<section id="features"><h2>Funzioni</h2><ul><li>Togliere i silenzi da video, registrazioni e file audio</li><li>Riprese ripetute tagliate</li><li>Tenere le parti in cui lo schermo si muove, con digitazione e clic</li><li>Accorciare o accelerare le pause lunghe invece di tagliarle</li><li>Suono ammorbidito a ogni taglio</li><li>Sottotitoli dal parlato impressi nel video</li><li>Esportazioni verticale 9:16, 1:1 e 4:5</li><li>Capitoli di YouTube dal montaggio</li><li>Intercalari in 9 lingue</li><li>Pulizia dei podcast da silenzi, rumore e volume</li><li>Taglio dal testo</li><li>Taglio senza perdita, accorciamento e divisione</li><li>Compressione di un video a una dimensione da 8 a 500 MB</li><li>Esportazione senza filigrana</li><li>Montaggio salvato mentre lavori e riproposto dopo un arresto</li></ul></section>
 <section id="faq"><h2>Domande frequenti</h2>
-<details id="q-pro"><summary>Che cos’è Pro?</summary><p>Pro è un componente aggiuntivo con acquisto una tantum su Microsoft Store, non un abbonamento. Funziona sui PC Windows con lo stesso account Microsoft.</p></details>
-<details id="q-restore"><summary>Come ripristino Pro su un altro PC o dopo la reinstallazione?</summary><p>Accedi a Microsoft Store con l’account dell’acquisto, quindi seleziona Guida &gt; Ripristina acquisto.</p></details>
-<details id="q-refund"><summary>Come ottengo un rimborso?</summary><p>Pagamenti e rimborsi sono gestiti da Microsoft. Vai su account.microsoft.com &gt; Cronologia ordini, seleziona l’ordine e richiedi il rimborso. Si applica la politica di rimborso di Microsoft.</p></details>
-<details id="q-offlineDownload"><summary>L’app richiede Internet? I miei dati vengono inviati?</summary><p>File e dati vengono elaborati solo su questo PC e non vengono mai caricati. Alcune funzioni scaricano un modello o un componente una sola volta, al primo utilizzo, e poi funzionano offline. Nessun account, pubblicità o tracciamento.</p></details>
-<details id="q-formats"><summary>Quali formati di file sono supportati?</summary><p>Apri: video e audio riproducibili da Windows, come MP4, MOV, MKV, MP3, WAV, M4A. Esporta: MP4, M4A, MP3, WAV, FLAC, SRT; FCPXML, XML Premiere ed EDL con Pro.</p></details>
-<details id="q-update"><summary>Come aggiorno l’app?</summary><p>Microsoft Store installa gli aggiornamenti automaticamente. Per controllare subito, apri Microsoft Store &gt; Raccolta e seleziona Ottieni aggiornamenti.</p></details></section>
+<details id="q-restore"><summary>Come ripristino Pro su un altro PC o dopo la reinstallazione?</summary><p>Accedi a Microsoft Store con l’account dell’acquisto, poi Guida &gt; Ripristina acquisto.</p></details>
+<details id="q-refund"><summary>Come ottengo un rimborso?</summary><p>Richiedilo su account.microsoft.com &gt; Cronologia ordini.</p></details>
+<details id="q-offlineDownload"><summary>L’app richiede Internet? I miei dati vengono inviati?</summary><p>Per acquisti e aggiornamenti di Microsoft Store e una volta per scaricare un modello per alcune funzioni.</p></details>
+<details id="q-formats"><summary>Quali formati di file sono supportati?</summary><p>Apri: video e audio riproducibili da Windows, come MP4, MOV, MKV, MP3, WAV, M4A.</p></details>
+<details id="q-update"><summary>Come aggiorno l’app?</summary><p>Microsoft Store &gt; Raccolta &gt; Ottieni aggiornamenti.</p></details></section>
 <section id="trouble"><h2>Risoluzione dei problemi</h2>
-<details id="q-nopreview"><summary>L’anteprima non mostra immagini.</summary><p>L’anteprima usa Windows Media Foundation. Alcuni codec come HEVC richiedono l’estensione di Microsoft Store. L’esportazione funziona comunque.</p></details>
-<details id="q-gpu"><summary>L’anteprima scatta o la grafica è errata.</summary><p>Aggiorna il driver grafico dal produttore del PC o della GPU. Sui portatili collega l’alimentatore e usa la modalità di risparmio energia Prestazioni migliori.</p></details>
-<details id="q-slow"><summary>L’elaborazione è lenta.</summary><p>File grandi o numerosi richiedono più tempo. Chiudi le altre app pesanti, collega il portatile alla corrente ed evita la sospensione fino al termine.</p></details>
-<details id="q-proLocked"><summary>Ho acquistato Pro, ma le funzioni sono ancora bloccate.</summary><p>Seleziona Guida &gt; Ripristina acquisto. Verifica che Microsoft Store sia connesso con l’account dell’acquisto. Subito dopo l’acquisto, la conferma può richiedere alcuni minuti.</p></details>
-<details id="q-reset"><summary>L’app non si avvia o non risponde.</summary><p>Chiudi e riapri l’app. Se il problema continua, vai in Impostazioni &gt; App &gt; App installate &gt; Opzioni avanzate dell’app e seleziona Ripristina. Reimposta cancella anche le impostazioni dell’app.</p></details></section>
+<details id="q-nopreview"><summary>L’anteprima non mostra immagini.</summary><p>Alcuni codec come HEVC richiedono l’estensione di Microsoft Store.</p></details>
+<details id="q-gpu"><summary>L’anteprima scatta o la grafica è errata.</summary><p>Aggiorna il driver grafico e tieni il portatile collegato.</p></details>
+<details id="q-slow"><summary>L’elaborazione è lenta.</summary><p>Chiudi le altre app pesanti e tieni il portatile collegato.</p></details>
+<details id="q-proLocked"><summary>Ho acquistato Pro, ma le funzioni sono ancora bloccate.</summary><p>Guida &gt; Ripristina acquisto, con Microsoft Store sull’account dell’acquisto.</p></details>
+<details id="q-reset"><summary>L’app non si avvia o non risponde.</summary><p>Riapri l’app o usa Impostazioni &gt; App &gt; App installate &gt; Opzioni avanzate &gt; Ripristina.</p></details></section>
 <section id="contact" class="contact"><h2>Contatta l’assistenza</h2><p>Scrivi a hello@earntolink.com indicando nome e versione dell’app. Nell’app, Guida &gt; Contatta l’assistenza aggiunge queste informazioni automaticamente.</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BQuietcut%5D%20Support">Invia e-mail</a> <a href="privacy/">Informativa sulla privacy</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/quietcut/" hreflang="en">English</a> · <a href="../../ko/quietcut/" hreflang="ko">한국어</a> · <a href="../../ja/quietcut/" hreflang="ja">日本語</a> · <a href="../../zh/quietcut/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/quietcut/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/quietcut/" hreflang="de">Deutsch</a> · <a href="../../fr/quietcut/" hreflang="fr">Français</a> · <a href="../../es/quietcut/" hreflang="es">Español</a> · <a href="../../pt/quietcut/" hreflang="pt-BR">Português</a> · <span aria-current="true">Italiano</span></p>
+<p class="langs"><a href="../../en/quietcut/" hreflang="en">English</a> · <a href="../../ko/quietcut/" hreflang="ko">한국어</a> · <a href="../../ja/quietcut/" hreflang="ja">日本語</a> · <a href="../../zh/quietcut/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/quietcut/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/quietcut/" hreflang="de">Deutsch</a> · <a href="../../fr/quietcut/" hreflang="fr">Français</a> · <a href="../../es/quietcut/" hreflang="es">Español</a> · <a href="../../pt/quietcut/" hreflang="pt-BR">Português</a> · <span aria-current="true">Italiano</span> · <a href="../../ru/quietcut/" hreflang="ru">Русский</a> · <a href="../../pl/quietcut/" hreflang="pl">Polski</a> · <a href="../../id/quietcut/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/quietcut/" hreflang="nl">Nederlands</a> · <a href="../../tr/quietcut/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

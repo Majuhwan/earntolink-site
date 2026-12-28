@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Date Mender · 說明</title>
-<meta name="description" content="Date Mender · 說明">
+<title>Date Mender: 修改相片日期與 EXIF 編輯 · 說明</title>
+<meta name="description" content="從單一檔案到整個 Google 匯出或 Snapchat 匯出，修正相片和影片錯誤的拍攝日期。">
 <link rel="canonical" href="https://earntolink.com/help/zh-Hant/date-mender/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/date-mender/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/date-mender/">
@@ -16,7 +16,85 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/date-mender/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/date-mender/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/date-mender/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/date-mender/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/date-mender/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/date-mender/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/date-mender/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/date-mender/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/date-mender/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Date Mender",
+   "url": "https://earntolink.com/help/zh-Hant/date-mender/",
+   "description": "從單一檔案到整個 Google 匯出或 Snapchat 匯出，修正相片和影片錯誤的拍攝日期。",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "MultimediaApplication",
+   "inLanguage": "zh-Hant",
+   "downloadUrl": "https://apps.microsoft.com/detail/9N6DWVH3G2QS?cid=help_date-mender",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "如何在其他電腦上或重新安裝後還原 Pro？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "以購買時的帳戶登入 Microsoft Store → 「說明」>「還原購買」"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何申請退款？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "在 account.microsoft.com > 訂單記錄 中申請"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "需要連線嗎？我的資料會被傳送嗎？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "僅在 Microsoft Store 購買和更新時需要"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "支援哪些檔案格式？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "JPEG、HEIC/HEIF、PNG、WebP 和 TIFF 相片；MP4 和 MOV 影片。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何更新應用程式？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > 「媒體櫃」>「取得更新」"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,41 +104,96 @@
 <main class="wrap">
 <p class="crumb"><a href="../">所有應用程式</a></p>
 <h1>Date Mender <span class="sub">說明</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9N6DWVH3G2QS">從 Microsoft Store 取得</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9N6DWVH3G2QS?cid=help_date-mender"><picture><source srcset="../../badges/zh-Hant-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/zh-Hant-dark.svg" alt="從 Microsoft Store 取得" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>操作指南</h2><ul class="plain"><li><a href="how-to-restore-google-takeout-photo-dates/">如何在 Google 匯出資料後還原相片日期</a></li><li><a href="how-to-rename-photos-by-date/">如何在 Windows 上依拍攝日期重新命名相片和影片</a></li><li><a href="how-to-sync-camera-times/">如何同步兩台相機所拍相片的時間</a></li><li><a href="how-to-change-date-taken/">如何在 Windows 上變更照片的拍攝日期</a></li><li><a href="how-to-fix-whatsapp-photo-dates/">如何在 Windows 上修正 WhatsApp 照片的日期</a></li></ul></section>
 <nav class="toc"><a href="#how">使用方式</a><a href="#features">功能</a><a href="#faq">常見問題</a><a href="#trouble">疑難排解</a><a href="#contact">聯絡支援</a></nav>
 <section id="how"><h2>使用方式</h2>
-<article class="topic" id="shift"><h3>修正相機時鐘錯誤</h3><ol>
-<li>新增相片或資料夾，然後選擇「平移時間」。</li>
-<li>輸入天、小時和分鐘，查看前後預覽，然後套用。</li>
+<h3 class="group" id="sec-fixDates">修正日期</h3>
+<article class="topic" id="shift"><h3>修正相片和影片日期</h3><ol>
+<li>新增相片、影片或整個資料夾（拖入或選擇「新增資料夾」）。</li>
+<li>選擇方式：平移時間（相機時鐘或時區錯誤）、指定日期（掃描檔）、從檔名（IMG_20240503_142210、WhatsApp、Telegram、Signal 等）或使用檔案日期。</li>
+<li>檢查「新日期」欄，然後選擇「套用」。</li>
 </ol></article>
-<article class="topic" id="name"><h3>從檔案名稱還原日期</h3><ol>
-<li>選擇「從檔案名稱」。可識別 IMG_20240503_142210 等名稱以及通訊軟體和螢幕擷取畫面的名稱。</li>
-<li>可選擇同時設定檔案修改日期，然後套用。</li>
+<article class="topic" id="cameras30"><h3>同步多台相機</h3><ol>
+<li>新增一次旅行或活動的相片，選擇「同步相機」。</li>
+<li>對其他每台相機選擇「選擇一對…」，從兩台相機中各選一張在同一時刻拍的相片。</li>
+<li>選擇「同步」後，該相機的所有相片都依同一差值修正。</li>
 </ol></article>
-<article class="topic" id="set"><h3>為掃描相片設定日期</h3><ol>
-<li>選擇「設定日期」，輸入日期和時間後套用。</li>
-<li>原始檔案會備份，可一次復原。免費版一次最多 20 張。</li>
+<article class="topic" id="tz30"><h3>旅行後修正時區</h3><ol>
+<li>修正方式選擇「時區」。</li>
+<li>檢查「新日期」欄，然後選擇「套用」。</li>
+</ol></article>
+<article class="topic" id="suspect30"><h3>找出錯誤的日期</h3><ol>
+<li>新增檔案後，看起來錯誤的日期會以紅色顯示，清單上方會顯示數量。</li>
+<li>選擇「只顯示這些」處理紅色日期，再用任一方式修正（例如「從檔名」）。</li>
+</ol></article>
+<article class="topic" id="filedates"><h3>變更任何檔案的日期</h3><ol>
+<li>開啟「變更檔案日期」，或在檔案總管中以滑鼠右鍵按一下檔案或資料夾，選擇 Date Mender › 變更檔案日期。</li>
+<li>選擇方式（指定、平移、從名稱、從拍攝日期）以及要改的日期：建立、修改、存取。</li>
+<li>選擇「變更日期」。</li>
+</ol></article>
+<article class="topic" id="windows"><h3>查看 Windows 顯示的日期</h3><ol>
+<li>「修正日期」中的「Windows 顯示」欄就是檔案總管排序所用的日期。</li>
+<li>紅點表示檔案中的另一個日期欄位仍是舊日期。</li>
+<li>選擇「全部修正」即可把同一日期寫入每個日期欄位。</li>
+</ol></article>
+<article class="topic" id="undo30"><h3>復原和已停止的批次處理</h3><ol>
+<li>變更檔案前會先儲存原本的位元組，因此即使關閉後重新開啟 Date Mender，也能復原（Ctrl+Z）。</li>
+<li>如果在大量批次處理過程中電腦關機，下次啟動時會出現提示列：「繼續」完成剩餘部分，「復原已完成的部分」還原已變更的檔案。</li>
+</ol></article>
+<h3 class="group" id="sec-restoreOrganize">復原與整理</h3>
+<article class="topic" id="restore"><h3>還原匯出的相片</h3><ol>
+<li>開啟「還原匯出」，選擇下載的 ZIP 檔（所有分割檔）或解壓縮後的資料夾。</li>
+<li>查看摘要和儲存位置。</li>
+<li>選擇「還原」。</li>
+</ol></article>
+<article class="topic" id="takeout"><h3>還原 Google 匯出資料的日期</h3><ol>
+<li>將所有匯出 ZIP 解壓縮到同一個資料夾。</li>
+<li>在 Date Mender 的「Google 匯出資料」中新增該資料夾。</li>
+<li>選擇「套用」，拍攝日期（JPEG、PNG、WebP 還有位置）會寫入每個檔案，檔案日期也會一致。</li>
+</ol></article>
+<article class="topic" id="rename"><h3>依日期重新命名和整理</h3><ol>
+<li>依日期重新命名：輸入規則，如 {yyyy-MM-dd}。</li>
+<li>依日期整理到資料夾：選擇目的地和 2024\05、2024-05 等結構，然後移動或複製。</li>
+<li>不會覆寫任何檔案，復原可全部還原。</li>
+</ol></article>
+<article class="topic" id="meta"><h3>檢視和移除位置</h3><ol>
+<li>「中繼資料和位置」顯示每個檔案的相機、鏡頭、尺寸、曝光和 GPS。</li>
+<li>「移除位置」可在分享前清除相片和影片的 GPS（檔案大小不變）。</li>
+</ol></article>
+<article class="topic" id="location"><h3>新增位置</h3><ol>
+<li>輸入城市名稱，或點按地圖放置圖釘。</li>
+<li>在清單中選取相片，不選則新增到所有沒有位置的相片。</li>
+<li>地圖只顯示國家和城市，沒有街道名稱。</li>
+</ol></article>
+<article class="topic" id="explorer30"><h3>檔案總管和鍵盤</h3><ol>
+<li>在檔案總管中以滑鼠右鍵按一下相片、影片或資料夾，選擇「用 Date Mender 修正日期」。</li>
+<li>Ctrl+K 尋找所有命令，Ctrl+O 新增檔案，Ctrl+Enter 套用，Ctrl+Z 復原。</li>
+</ol></article>
+<article class="topic" id="pro"><h3>更多工具</h3><ol>
+<li>「從 GPX 新增位置」會依每張相片的拍攝時間，從手機、手錶或 GPS 軌跡寫入位置（可校正相機時鐘）。</li>
+<li>「中繼資料 CSV」可將所有檔案匯出到 Excel，並匯入編輯後的日期和位置。</li>
 </ol></article>
 </section>
-<section id="features"><h2>功能</h2><ul><li>修正相機時鐘錯誤和時差</li><li>為掃描檔和老照片設定日期</li><li>從檔名還原日期</li><li>影像不變，一鍵復原</li><li>離線，不上傳，無廣告</li><li>免費：全部日期修正功能，每次最多 20 張 · Pro：每次張數不限</li></ul></section>
+<section id="features"><h2>功能</h2><ul><li>修改相片和影片的拍攝日期</li><li>適用於 JPEG、HEIC、PNG、WebP、TIFF、MP4 和 MOV 的 EXIF 日期編輯器</li><li>錯誤日期標紅並說明原因</li><li>從 200 多種檔名格式讀取日期</li><li>旅行後修正時區，考慮日光節約時間</li><li>用一對相片同步相機時間</li><li>從 ZIP 還原 Google 匯出、iCloud 和 Snapchat 匯出</li><li>修正前後 Windows 會顯示的日期</li><li>修改檔案和資料夾的建立日期和修改日期</li><li>依 {yyyy-MM-dd_HHmmss} 這樣的規則以日期命名</li><li>整理到 2024-05 這樣的日期資料夾</li><li>在離線世界地圖上查看相片</li><li>用城市名稱或地圖圖釘新增位置</li><li>分享前移除位置或全部中繼資料</li><li>重新開啟後仍可復原最近 30 次變更</li><li>從檔案總管右鍵選單修正日期</li></ul></section>
 <section id="faq"><h2>常見問題</h2>
-<details id="q-pro"><summary>什麼是 Pro？</summary><p>Pro 是在 Microsoft Store 中一次性購買的附加元件，不是訂閱。可在使用同一 Microsoft 帳戶登入的 Windows 電腦上使用。</p></details>
-<details id="q-restore"><summary>如何在其他電腦上或重新安裝後還原 Pro？</summary><p>使用購買時的帳戶登入 Microsoft Store，然後選取「說明」&gt;「還原購買」。</p></details>
-<details id="q-refund"><summary>如何申請退款？</summary><p>付款和退款由 Microsoft 處理。前往 account.microsoft.com &gt;「訂單記錄」，選取訂單並申請退款。適用 Microsoft 退款政策。</p></details>
-<details id="q-offline"><summary>需要連線嗎？我的資料會被傳送嗎？</summary><p>不需要。檔案和輸入內容僅在此電腦上處理，不會上傳。沒有帳戶、廣告或追蹤。僅在 Microsoft Store 購買和更新時使用網路。</p></details>
-<details id="q-formats"><summary>支援哪些檔案格式？</summary><p>帶 EXIF 日期的 JPEG 相片。其他影像和影片檔案可設定檔案修改日期。</p></details>
-<details id="q-update"><summary>如何更新應用程式？</summary><p>Microsoft Store 會自動安裝更新。若要立即檢查，請開啟 Microsoft Store &gt;「媒體櫃」，然後選取「取得更新」。</p></details></section>
+<details id="q-restore"><summary>如何在其他電腦上或重新安裝後還原 Pro？</summary><p>以購買時的帳戶登入 Microsoft Store → 「說明」&gt;「還原購買」</p></details>
+<details id="q-refund"><summary>如何申請退款？</summary><p>在 account.microsoft.com &gt; 訂單記錄 中申請</p></details>
+<details id="q-offline"><summary>需要連線嗎？我的資料會被傳送嗎？</summary><p>僅在 Microsoft Store 購買和更新時需要</p></details>
+<details id="q-formats"><summary>支援哪些檔案格式？</summary><p>JPEG、HEIC/HEIF、PNG、WebP 和 TIFF 相片；MP4 和 MOV 影片。</p></details>
+<details id="q-update"><summary>如何更新應用程式？</summary><p>Microsoft Store &gt; 「媒體櫃」&gt;「取得更新」</p></details></section>
 <section id="trouble"><h2>疑難排解</h2>
-<details id="q-nodate"><summary>在其他應用程式中仍顯示舊日期。</summary><p>部分應用程式依檔案修改日期而非 EXIF 日期排序。請開啟同時設定修改日期的選項並重新套用。雲端相簿服務可能需要重新上傳。</p></details>
-<details id="q-fileOpen"><summary>檔案無法開啟。</summary><p>檔案可能正被其他應用程式使用、已損毀或格式不受支援。關閉正在使用該檔案的應用程式後重試。支援的格式請見上方問題。</p></details>
-<details id="q-save"><summary>無法儲存或匯出。</summary><p>資料夾可能為唯讀，或磁碟空間不足。請選擇其他資料夾，例如「文件」。如果在 Windows 安全性中開啟了「受控資料夾存取權」，請允許此應用程式。</p></details>
-<details id="q-proLocked"><summary>已購買 Pro，但功能仍被鎖定。</summary><p>選取「說明」&gt;「還原購買」。請確認 Microsoft Store 已使用購買時的帳戶登入。剛購買後，確認可能需要幾分鐘。</p></details>
-<details id="q-reset"><summary>應用程式無法啟動或沒有回應。</summary><p>關閉並重新開啟應用程式。如果問題仍存在，請前往「設定」&gt;「應用程式」&gt;「已安裝的應用程式」，開啟此應用程式的「進階選項」並選取「修復」。「重設」也會清除應用程式設定。</p></details></section>
+<details id="q-nodate"><summary>在其他應用程式中仍顯示舊日期。</summary><p>請開啟同時設定修改日期的選項並重新套用。</p></details>
+<details id="q-fileOpen"><summary>檔案無法開啟。</summary><p>關閉使用該檔案的其他應用程式後重試；仍不行則檔案已損毀或格式不受支援</p></details>
+<details id="q-proLocked"><summary>已購買 Pro，但功能仍被鎖定。</summary><p>以購買時的帳戶登入 Microsoft Store → 「說明」&gt;「還原購買」</p></details>
+<details id="q-heicnodate"><summary>HEIC 或 TIFF 檔案顯示「無日期欄位：僅檔案日期」。</summary><p>沒有該欄位的檔案會變更建立和修改日期，檔案總管和大多數應用程式依此排序。</p></details>
+<details id="q-onedrive"><summary>部分 OneDrive 檔案顯示「僅限線上，已略過」。</summary><p>請在檔案總管中以滑鼠右鍵按一下資料夾，選擇「一律保留在此裝置上」，下載完成後再次新增。</p></details>
+<details id="q-explorerMenu30"><summary>按滑鼠右鍵時看不到「用 Date Mender 修正日期」。</summary><p>開啟過一次 Date Mender 後，此命令會出現在相片、影片和資料夾上。</p></details></section>
 <section id="contact" class="contact"><h2>聯絡支援</h2><p>請傳送郵件至 hello@earntolink.com，並註明應用程式名稱和版本。在應用程式中使用「說明」&gt;「聯絡支援」會自動填入這些資訊。</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BDate%20Mender%5D%20Support">傳送郵件</a> <a href="privacy/">隱私權政策</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/date-mender/" hreflang="en">English</a> · <a href="../../ko/date-mender/" hreflang="ko">한국어</a> · <a href="../../ja/date-mender/" hreflang="ja">日本語</a> · <a href="../../zh/date-mender/" hreflang="zh-Hans">简体中文</a> · <span aria-current="true">繁體中文</span> · <a href="../../de/date-mender/" hreflang="de">Deutsch</a> · <a href="../../fr/date-mender/" hreflang="fr">Français</a> · <a href="../../es/date-mender/" hreflang="es">Español</a> · <a href="../../pt/date-mender/" hreflang="pt-BR">Português</a> · <a href="../../it/date-mender/" hreflang="it">Italiano</a></p>
+<p class="langs"><a href="../../en/date-mender/" hreflang="en">English</a> · <a href="../../ko/date-mender/" hreflang="ko">한국어</a> · <a href="../../ja/date-mender/" hreflang="ja">日本語</a> · <a href="../../zh/date-mender/" hreflang="zh-Hans">简体中文</a> · <span aria-current="true">繁體中文</span> · <a href="../../de/date-mender/" hreflang="de">Deutsch</a> · <a href="../../fr/date-mender/" hreflang="fr">Français</a> · <a href="../../es/date-mender/" hreflang="es">Español</a> · <a href="../../pt/date-mender/" hreflang="pt-BR">Português</a> · <a href="../../it/date-mender/" hreflang="it">Italiano</a> · <a href="../../ru/date-mender/" hreflang="ru">Русский</a> · <a href="../../pl/date-mender/" hreflang="pl">Polski</a> · <a href="../../id/date-mender/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/date-mender/" hreflang="nl">Nederlands</a> · <a href="../../tr/date-mender/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

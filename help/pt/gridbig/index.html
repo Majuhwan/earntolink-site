@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gridbig · Ajuda</title>
-<meta name="description" content="Gridbig · Ajuda">
+<title>Gridbig: Large CSV &amp; Parquet Viewer · Ajuda</title>
+<meta name="description" content="Abra arquivos grandes, inclusive os CSV que o Excel corta em 1.048.576 linhas, e salve as alterações no próprio arquivo. Pro é comprado uma única vez. Abrir…">
 <link rel="canonical" href="https://earntolink.com/help/pt/gridbig/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/gridbig/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/gridbig/">
@@ -16,7 +16,85 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/gridbig/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/gridbig/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/gridbig/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/gridbig/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/gridbig/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/gridbig/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/gridbig/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/gridbig/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/gridbig/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Gridbig",
+   "url": "https://earntolink.com/help/pt/gridbig/",
+   "description": "Abra arquivos grandes, inclusive os CSV que o Excel corta em 1.048.576 linhas, e salve as alterações no próprio arquivo. Pro é comprado uma única vez. Abrir…",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "UtilitiesApplication",
+   "inLanguage": "pt-BR",
+   "downloadUrl": "https://apps.microsoft.com/detail/9N3CRPL428B0?cid=help_gridbig",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Como recuperar o Pro em outro PC ou após reinstalar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Entre na Microsoft Store com a conta da compra e escolha Ajuda > Restaurar compra."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como obtenho um reembolso?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Solicite em account.microsoft.com > Histórico de pedidos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O aplicativo precisa de internet? Meus dados são enviados?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Só para compras e atualizações da Microsoft Store."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quais formatos de arquivo são compatíveis?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Abrir: CSV, TSV, TXT, Excel (.xlsx), Parquet, JSON. Codificação detectada automaticamente (UTF-8/16, CP949/EUC-KR, Shift-JIS, GBK, Big5, Windows-1252, Windows-1251, KOI8-R, Windows-1250, ISO-8859-2, Windows-1254, ISO-8859-9). Exportar: CSV/TSV com codificação escolhida, .xlsx, Parquet, JSON."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como atualizo o aplicativo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > Biblioteca > Obter atualizações."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,44 +104,58 @@
 <main class="wrap">
 <p class="crumb"><a href="../">Todos os aplicativos</a></p>
 <h1>Gridbig <span class="sub">Ajuda</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9N3CRPL428B0">Obter na Microsoft Store</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9N3CRPL428B0?cid=help_gridbig"><picture><source srcset="../../badges/pt-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/pt-dark.svg" alt="Obter na Microsoft Store" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>Guias</h2><ul class="plain"><li><a href="how-to-repair-broken-csv/">Como consertar no Windows um arquivo CSV quebrado que o Excel ou outros aplicativos não abrem</a></li></ul></section>
 <nav class="toc"><a href="#how">Guias</a><a href="#features">Recursos</a><a href="#faq">Perguntas frequentes</a><a href="#trouble">Solução de problemas</a><a href="#contact">Fale com o suporte</a></nav>
 <section id="how"><h2>Guias</h2>
+<h3 class="group" id="sec-open">Abrir e ver</h3>
 <article class="topic" id="open"><h3>Abrir um arquivo grande</h3><ol>
-<li>Abra um arquivo ou arraste-o. Separador, cabeçalho, tipos e codificação são detectados.</li>
+<li>Abra um arquivo ou arraste-o.</li>
 <li>As primeiras linhas aparecem na hora; o restante é preparado em segundo plano com progresso e Cancelar.</li>
+</ol></article>
+<article class="topic" id="formats11"><h3>Parquet, JSON Lines e codificações antigas</h3><ol>
+<li>Parquet, JSON, JSON Lines (.jsonl, .ndjson) e Excel abrem como CSV – todas as linhas, sem carregar o arquivo na memória.</li>
+<li>“Abrir com opções” permite escolher.</li>
+</ol></article>
+<article class="topic" id="summary11"><h3>Resumo das colunas</h3><ol>
+<li>Abra um arquivo e escolha “Resumo das colunas” na barra, ou Ctrl+K › resumo.</li>
+<li>Segue o filtro atual.</li>
 </ol></article>
 <article class="topic" id="filter"><h3>Classificar, filtrar e localizar</h3><ol>
 <li>Selecione um cabeçalho para classificar ou adicione um filtro (contém, igual, maior/menor, vazio, regex).</li>
-<li>Localizar pesquisa todas as colunas e mostra a contagem. As estatísticas ficam no painel lateral.</li>
+<li>Localizar pesquisa todas as colunas e mostra a contagem.</li>
 </ol></article>
+<h3 class="group" id="sec-change">Alterar e salvar</h3>
 <article class="topic" id="edit"><h3>Limpar colunas</h3><ol>
 <li>As ferramentas de coluna dividem, juntam, removem espaços, mudam maiúsculas ou tipo, preenchem vazios, substituem ou criam colunas com SQL.</li>
 <li>Toda alteração pode ser desfeita e refeita.</li>
 </ol></article>
+<article class="topic" id="repair11"><h3>Reparar um arquivo CSV</h3><ol>
+<li>Na tela de abertura escolha “Reparar um arquivo CSV”, ou Ctrl+K › reparar, e o arquivo.</li>
+<li>O Gridbig grava ao lado “nome, repaired.csv”: UTF-8, vírgula, o mesmo número de colunas em cada linha (linhas curtas completadas, campos a mais unidos na última coluna, aspas soltas como texto) e o abre.</li>
+</ol></article>
 <article class="topic" id="export"><h3>Exportar a exibição atual</h3><ol>
-<li>Selecione Exportar, escolha formato e codificação (UTF-8 com BOM para Excel) e salve. Grátis até 100.000 linhas.</li>
+<li>Selecione Exportar, escolha formato e codificação, UTF-8 com BOM para Excel, e salve.</li>
 </ol></article>
 </section>
-<section id="features"><h2>Recursos</h2><ul><li>Abra CSV, Excel, Parquet e JSON de 10 GB+ sem carregar tudo na RAM</li><li>Detecta delimitador, tipos e codificações automaticamente</li><li>Grade virtual suave com milhões de linhas, com desfazer</li><li>Ordenar, filtros, localizar e substituir, estatísticas</li><li>Dividir, mesclar, limpar, remover duplicados, dinâmicas, SQL (juntar, dividir arquivos, tabela dinâmica e SQL: Pro)</li><li>Exporte para CSV (qualquer codificação), Excel, Parquet e JSON (grátis: até 100 mil linhas)</li></ul></section>
+<section id="features"><h2>Recursos</h2><ul><li>Abre CSV, Excel, Parquet e JSON Lines de mais de 10 GB sem carregar na memória</li><li>Divida um arquivo grande para o Excel em arquivos XLSX ou planilhas de 1.048.575 linhas, cada um com o cabeçalho.</li><li>Salvar no próprio arquivo, no formato original</li><li>Exportar o que você vê depois de filtrar</li><li>Ocultar, congelar, dividir colunas e mudar o tipo</li><li>Resumo de colunas com células vazias, valores distintos, mínimo e máximo</li><li>Reparar CSVs quebrados</li><li>Acompanhar um arquivo de log que cresce</li><li>Comparar dois CSVs por uma coluna-chave</li></ul></section>
 <section id="faq"><h2>Perguntas frequentes</h2>
-<details id="q-pro"><summary>O que é o Pro?</summary><p>O Pro é um complemento de compra única na Microsoft Store, não uma assinatura. Funciona em PCs com Windows conectados à mesma conta Microsoft.</p></details>
-<details id="q-restore"><summary>Como recuperar o Pro em outro PC ou após reinstalar?</summary><p>Entre na Microsoft Store com a conta da compra e selecione Ajuda &gt; Restaurar compra.</p></details>
-<details id="q-refund"><summary>Como obtenho um reembolso?</summary><p>Pagamentos e reembolsos são feitos pela Microsoft. Acesse account.microsoft.com &gt; Histórico de pedidos, selecione o pedido e solicite o reembolso. Aplica-se a política de reembolso da Microsoft.</p></details>
-<details id="q-offline"><summary>O aplicativo precisa de internet? Meus dados são enviados?</summary><p>Não. Arquivos e dados são processados apenas neste PC e nunca são enviados. Não há contas, anúncios nem rastreamento. A internet é usada apenas para compras e atualizações da Microsoft Store.</p></details>
-<details id="q-formats"><summary>Quais formatos de arquivo são compatíveis?</summary><p>Abrir: CSV, TSV, TXT, Excel (.xlsx), Parquet, JSON. Codificação detectada automaticamente (UTF-8/16, CP949/EUC-KR, Shift-JIS, GBK, Big5, Windows-1252). Exportar: CSV/TSV com codificação escolhida, .xlsx, Parquet, JSON.</p></details>
-<details id="q-update"><summary>Como atualizo o aplicativo?</summary><p>A Microsoft Store instala as atualizações automaticamente. Para verificar agora, abra Microsoft Store &gt; Biblioteca e selecione Obter atualizações.</p></details></section>
+<details id="q-restore"><summary>Como recuperar o Pro em outro PC ou após reinstalar?</summary><p>Entre na Microsoft Store com a conta da compra e escolha Ajuda &gt; Restaurar compra.</p></details>
+<details id="q-refund"><summary>Como obtenho um reembolso?</summary><p>Solicite em account.microsoft.com &gt; Histórico de pedidos.</p></details>
+<details id="q-offline"><summary>O aplicativo precisa de internet? Meus dados são enviados?</summary><p>Só para compras e atualizações da Microsoft Store.</p></details>
+<details id="q-formats"><summary>Quais formatos de arquivo são compatíveis?</summary><p>Abrir: CSV, TSV, TXT, Excel (.xlsx), Parquet, JSON. Codificação detectada automaticamente (UTF-8/16, CP949/EUC-KR, Shift-JIS, GBK, Big5, Windows-1252, Windows-1251, KOI8-R, Windows-1250, ISO-8859-2, Windows-1254, ISO-8859-9). Exportar: CSV/TSV com codificação escolhida, .xlsx, Parquet, JSON.</p></details>
+<details id="q-update"><summary>Como atualizo o aplicativo?</summary><p>Microsoft Store &gt; Biblioteca &gt; Obter atualizações.</p></details></section>
 <section id="trouble"><h2>Solução de problemas</h2>
 <details id="q-garbled"><summary>O texto aparece ilegível.</summary><p>Escolha a codificação manualmente no menu, por exemplo Windows-1252 para arquivos antigos.</p></details>
-<details id="q-disk"><summary>A classificação de um arquivo muito grande falha.</summary><p>Classificações grandes exigem espaço temporário semelhante ao tamanho dos dados. Libere espaço na unidade do sistema.</p></details>
-<details id="q-save"><summary>Não é possível salvar ou exportar.</summary><p>A pasta pode ser somente leitura ou o disco pode estar cheio. Escolha outra pasta, como Documentos. Se o Acesso controlado a pastas estiver ativado na Segurança do Windows, permita este aplicativo.</p></details>
-<details id="q-proLocked"><summary>Comprei o Pro, mas os recursos continuam bloqueados.</summary><p>Selecione Ajuda &gt; Restaurar compra. Verifique se a Microsoft Store está conectada à conta da compra. Logo após a compra, a confirmação pode levar alguns minutos.</p></details>
-<details id="q-reset"><summary>O aplicativo não abre ou para de responder.</summary><p>Feche e abra o aplicativo novamente. Se continuar, vá em Configurações &gt; Aplicativos &gt; Aplicativos instalados &gt; Opções avançadas do aplicativo e selecione Reparar. Redefinir também apaga as configurações.</p></details></section>
+<details id="q-disk"><summary>A classificação de um arquivo muito grande falha.</summary><p>Libere espaço na unidade do sistema.</p></details>
+<details id="q-save"><summary>Não é possível salvar ou exportar.</summary><p>Escolha outra pasta, como Documentos, ou permita o app no Acesso controlado a pastas.</p></details>
+<details id="q-proLocked"><summary>Comprei o Pro, mas os recursos continuam bloqueados.</summary><p>Ajuda &gt; Restaurar compra, com a Microsoft Store na conta da compra.</p></details>
+<details id="q-reset"><summary>O aplicativo não abre ou para de responder.</summary><p>Reabra o app ou use Configurações &gt; Aplicativos &gt; Aplicativos instalados &gt; Opções avançadas &gt; Reparar.</p></details></section>
 <section id="contact" class="contact"><h2>Fale com o suporte</h2><p>Envie um email para hello@earntolink.com com o nome e a versão do aplicativo. No aplicativo, Ajuda &gt; Fale com o suporte adiciona essas informações automaticamente.</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BGridbig%5D%20Support">Enviar email</a> <a href="privacy/">Política de privacidade</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/gridbig/" hreflang="en">English</a> · <a href="../../ko/gridbig/" hreflang="ko">한국어</a> · <a href="../../ja/gridbig/" hreflang="ja">日本語</a> · <a href="../../zh/gridbig/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/gridbig/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/gridbig/" hreflang="de">Deutsch</a> · <a href="../../fr/gridbig/" hreflang="fr">Français</a> · <a href="../../es/gridbig/" hreflang="es">Español</a> · <span aria-current="true">Português</span> · <a href="../../it/gridbig/" hreflang="it">Italiano</a></p>
+<p class="langs"><a href="../../en/gridbig/" hreflang="en">English</a> · <a href="../../ko/gridbig/" hreflang="ko">한국어</a> · <a href="../../ja/gridbig/" hreflang="ja">日本語</a> · <a href="../../zh/gridbig/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/gridbig/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/gridbig/" hreflang="de">Deutsch</a> · <a href="../../fr/gridbig/" hreflang="fr">Français</a> · <a href="../../es/gridbig/" hreflang="es">Español</a> · <span aria-current="true">Português</span> · <a href="../../it/gridbig/" hreflang="it">Italiano</a> · <a href="../../ru/gridbig/" hreflang="ru">Русский</a> · <a href="../../pl/gridbig/" hreflang="pl">Polski</a> · <a href="../../id/gridbig/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/gridbig/" hreflang="nl">Nederlands</a> · <a href="../../tr/gridbig/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

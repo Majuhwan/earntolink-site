@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gridbig · 帮助</title>
-<meta name="description" content="Gridbig · 帮助">
+<title>Gridbig: Large CSV &amp; Parquet Viewer · 帮助</title>
+<meta name="description" content="打开 Excel 在 1,048,576 行处截断的大型 CSV，查看每一行并原位保存。Pro 为一次性购买。打开、编辑和原位保存免费。">
 <link rel="canonical" href="https://earntolink.com/help/zh/gridbig/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/gridbig/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/gridbig/">
@@ -16,7 +16,85 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/gridbig/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/gridbig/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/gridbig/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/gridbig/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/gridbig/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/gridbig/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/gridbig/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/gridbig/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/gridbig/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Gridbig",
+   "url": "https://earntolink.com/help/zh/gridbig/",
+   "description": "打开 Excel 在 1,048,576 行处截断的大型 CSV，查看每一行并原位保存。Pro 为一次性购买。打开、编辑和原位保存免费。",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "UtilitiesApplication",
+   "inLanguage": "zh-Hans",
+   "downloadUrl": "https://apps.microsoft.com/detail/9N3CRPL428B0?cid=help_gridbig",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "如何在其他电脑上或重新安装后恢复 Pro？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "用购买时的帐户登录 Microsoft Store → “帮助” > “恢复购买”"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何申请退款？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "在 account.microsoft.com > 订单历史记录 中申请"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "需要联网吗？我的数据会被发送吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "仅在 Microsoft Store 购买和更新时需要"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "支持哪些文件格式？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "打开：CSV、TSV、TXT、Excel (.xlsx)、Parquet、JSON。自动检测编码（UTF-8/16、CP949/EUC-KR、Shift-JIS、GBK、Big5、Windows-1252、Windows-1251、KOI8-R、Windows-1250、ISO-8859-2、Windows-1254、ISO-8859-9）。导出：可选编码的 CSV/TSV、.xlsx、Parquet、JSON。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何更新应用？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > “库” > “获取更新”"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,44 +104,58 @@
 <main class="wrap">
 <p class="crumb"><a href="../">所有应用</a></p>
 <h1>Gridbig <span class="sub">帮助</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9N3CRPL428B0">从 Microsoft Store 获取</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9N3CRPL428B0?cid=help_gridbig"><picture><source srcset="../../badges/zh-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/zh-dark.svg" alt="从 Microsoft Store 获取" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>操作指南</h2><ul class="plain"><li><a href="how-to-repair-broken-csv/">如何在 Windows 上修复 Excel 等打不开的损坏 CSV 文件</a></li></ul></section>
 <nav class="toc"><a href="#how">使用方法</a><a href="#features">功能</a><a href="#faq">常见问题</a><a href="#trouble">疑难解答</a><a href="#contact">联系支持</a></nav>
 <section id="how"><h2>使用方法</h2>
+<h3 class="group" id="sec-open">打开和查看</h3>
 <article class="topic" id="open"><h3>打开大文件</h3><ol>
-<li>打开文件或将其拖入窗口。会自动检测分隔符、标题行、列类型和编码。</li>
+<li>打开文件或将其拖入窗口。</li>
 <li>前几行立即显示，其余部分在后台准备，可查看进度并取消。</li>
+</ol></article>
+<article class="topic" id="formats11"><h3>Parquet、JSON Lines 和旧编码</h3><ol>
+<li>Parquet、JSON、JSON Lines（.jsonl、.ndjson）和 Excel 与 CSV 一样打开——所有行，无需全部载入内存。</li>
+<li>也可在“带选项打开”中选择。</li>
+</ol></article>
+<article class="topic" id="summary11"><h3>列摘要</h3><ol>
+<li>打开文件，然后在工具栏选择“列摘要”（或 Ctrl+K › 列摘要）。</li>
+<li>随当前筛选变化。</li>
 </ol></article>
 <article class="topic" id="filter"><h3>排序、筛选和查找</h3><ol>
 <li>选择列标题进行排序或添加筛选（包含、等于、大于/小于、为空、正则）。</li>
-<li>使用“查找”搜索所有列并显示匹配数。列统计信息显示在侧面板中。</li>
+<li>使用“查找”搜索所有列并显示匹配数。</li>
 </ol></article>
+<h3 class="group" id="sec-change">修改和保存</h3>
 <article class="topic" id="edit"><h3>整理列</h3><ol>
 <li>使用列工具拆分、合并、去除空格、更改大小写或类型、填充空白、替换，或用 SQL 表达式新建列。</li>
 <li>所有更改都可撤销和重做。</li>
 </ol></article>
+<article class="topic" id="repair11"><h3>修复 CSV 文件</h3><ol>
+<li>在打开界面选择“修复 CSV 文件”（或 Ctrl+K › 修复）并选取文件。</li>
+<li>在旁边写入“名称 (repaired).csv”：UTF-8、逗号、每行列数相同（短行补齐，多余字段并入最后一列，不成对的引号保留为文字），然后打开。</li>
+</ol></article>
 <article class="topic" id="export"><h3>导出当前视图</h3><ol>
-<li>选择“导出”，选择格式和编码（用于 Excel 选 UTF-8 BOM）后保存。免费版最多 10 万行。</li>
+<li>选择“导出”，选择格式和编码（用于 Excel 选 UTF-8 BOM）后保存。</li>
 </ol></article>
 </section>
-<section id="features"><h2>功能</h2><ul><li>打开 10 GB 以上的 CSV、Excel、Parquet、JSON，无需全部载入内存</li><li>自动识别分隔符、类型和编码（含 GBK、Big5、Shift-JIS）</li><li>数百万行流畅滚动的虚拟表格，可编辑可撤销</li><li>排序、筛选、查找替换、列统计</li><li>拆分、合并、清理、去重、透视、连接和 SQL（连接、拆分文件、透视和 SQL：Pro）</li><li>导出为 CSV（可选编码）、Excel、Parquet、JSON（免费：最多 10 万行）</li></ul></section>
+<section id="features"><h2>功能</h2><ul><li>不载入内存即可打开 10 GB 以上的 CSV、Excel、Parquet 和 JSON Lines</li><li>把大文件按每 1,048,575 行拆成 XLSX 文件或工作表，每个都带标题行。</li><li>保持原格式、原地保存</li><li>原样导出筛选结果</li><li>隐藏、冻结、拆分列和更改列类型</li><li>显示空单元格、不同值、最小值和最大值的列摘要</li><li>修复损坏的 CSV</li><li>跟踪不断增长的日志文件</li><li>按关键列比较两个 CSV 文件</li></ul></section>
 <section id="faq"><h2>常见问题</h2>
-<details id="q-pro"><summary>什么是 Pro？</summary><p>Pro 是在 Microsoft Store 中一次性购买的附加组件，不是订阅。可在使用同一 Microsoft 帐户登录的 Windows 电脑上使用。</p></details>
-<details id="q-restore"><summary>如何在其他电脑上或重新安装后恢复 Pro？</summary><p>使用购买时的帐户登录 Microsoft Store，然后选择“帮助”&gt;“恢复购买”。</p></details>
-<details id="q-refund"><summary>如何申请退款？</summary><p>付款和退款由 Microsoft 处理。前往 account.microsoft.com &gt;“订单历史记录”，选择订单并申请退款。适用 Microsoft 退款政策。</p></details>
-<details id="q-offline"><summary>需要联网吗？我的数据会被发送吗？</summary><p>不需要。文件和输入内容仅在此电脑上处理，不会上传。没有帐户、广告或跟踪。仅在 Microsoft Store 购买和更新时使用网络。</p></details>
-<details id="q-formats"><summary>支持哪些文件格式？</summary><p>打开：CSV、TSV、TXT、Excel (.xlsx)、Parquet、JSON。自动检测编码（UTF-8/16、CP949/EUC-KR、Shift-JIS、GBK、Big5、Windows-1252）。导出：可选编码的 CSV/TSV、.xlsx、Parquet、JSON。</p></details>
-<details id="q-update"><summary>如何更新应用？</summary><p>Microsoft Store 会自动安装更新。要立即检查，请打开 Microsoft Store &gt;“库”，然后选择“获取更新”。</p></details></section>
+<details id="q-restore"><summary>如何在其他电脑上或重新安装后恢复 Pro？</summary><p>用购买时的帐户登录 Microsoft Store → “帮助” &gt; “恢复购买”</p></details>
+<details id="q-refund"><summary>如何申请退款？</summary><p>在 account.microsoft.com &gt; 订单历史记录 中申请</p></details>
+<details id="q-offline"><summary>需要联网吗？我的数据会被发送吗？</summary><p>仅在 Microsoft Store 购买和更新时需要</p></details>
+<details id="q-formats"><summary>支持哪些文件格式？</summary><p>打开：CSV、TSV、TXT、Excel (.xlsx)、Parquet、JSON。自动检测编码（UTF-8/16、CP949/EUC-KR、Shift-JIS、GBK、Big5、Windows-1252、Windows-1251、KOI8-R、Windows-1250、ISO-8859-2、Windows-1254、ISO-8859-9）。导出：可选编码的 CSV/TSV、.xlsx、Parquet、JSON。</p></details>
+<details id="q-update"><summary>如何更新应用？</summary><p>Microsoft Store &gt; “库” &gt; “获取更新”</p></details></section>
 <section id="trouble"><h2>疑难解答</h2>
 <details id="q-garbled"><summary>文字显示乱码。</summary><p>从编码菜单手动选择，例如简体中文选 GBK，日文选 Shift-JIS。</p></details>
-<details id="q-disk"><summary>超大文件排序失败。</summary><p>大型排序需要与数据大小相当的临时磁盘空间。请释放系统盘空间后重试。</p></details>
-<details id="q-save"><summary>无法保存或导出。</summary><p>文件夹可能为只读，或磁盘空间不足。请选择其他文件夹，例如“文档”。如果在 Windows 安全中心开启了“受控制文件夹的访问权限”，请允许此应用。</p></details>
-<details id="q-proLocked"><summary>已购买 Pro，但功能仍被锁定。</summary><p>选择“帮助”&gt;“恢复购买”。请确认 Microsoft Store 已使用购买时的帐户登录。刚购买后，确认可能需要几分钟。</p></details>
-<details id="q-reset"><summary>应用无法启动或无响应。</summary><p>关闭并重新打开应用。如果问题仍存在，请前往“设置”&gt;“应用”&gt;“安装的应用”，打开此应用的“高级选项”并选择“修复”。“重置”会同时清除应用设置。</p></details></section>
+<details id="q-disk"><summary>超大文件排序失败。</summary><p>请释放系统盘空间后重试。</p></details>
+<details id="q-save"><summary>无法保存或导出。</summary><p>选择其他文件夹（如“文档”），或在“受控制文件夹的访问”中允许此应用</p></details>
+<details id="q-proLocked"><summary>已购买 Pro，但功能仍被锁定。</summary><p>用购买时的帐户登录 Microsoft Store → “帮助” &gt; “恢复购买”</p></details>
+<details id="q-reset"><summary>应用无法启动或无响应。</summary><p>重新打开应用，或选择“设置” &gt; “应用” &gt; “已安装的应用” &gt; “高级选项” &gt; “修复”</p></details></section>
 <section id="contact" class="contact"><h2>联系支持</h2><p>请发送邮件至 hello@earntolink.com，并注明应用名称和版本。在应用中使用“帮助”&gt;“联系支持”会自动填入这些信息。</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BGridbig%5D%20Support">发送邮件</a> <a href="privacy/">隐私政策</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/gridbig/" hreflang="en">English</a> · <a href="../../ko/gridbig/" hreflang="ko">한국어</a> · <a href="../../ja/gridbig/" hreflang="ja">日本語</a> · <span aria-current="true">简体中文</span> · <a href="../../zh-Hant/gridbig/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/gridbig/" hreflang="de">Deutsch</a> · <a href="../../fr/gridbig/" hreflang="fr">Français</a> · <a href="../../es/gridbig/" hreflang="es">Español</a> · <a href="../../pt/gridbig/" hreflang="pt-BR">Português</a> · <a href="../../it/gridbig/" hreflang="it">Italiano</a></p>
+<p class="langs"><a href="../../en/gridbig/" hreflang="en">English</a> · <a href="../../ko/gridbig/" hreflang="ko">한국어</a> · <a href="../../ja/gridbig/" hreflang="ja">日本語</a> · <span aria-current="true">简体中文</span> · <a href="../../zh-Hant/gridbig/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/gridbig/" hreflang="de">Deutsch</a> · <a href="../../fr/gridbig/" hreflang="fr">Français</a> · <a href="../../es/gridbig/" hreflang="es">Español</a> · <a href="../../pt/gridbig/" hreflang="pt-BR">Português</a> · <a href="../../it/gridbig/" hreflang="it">Italiano</a> · <a href="../../ru/gridbig/" hreflang="ru">Русский</a> · <a href="../../pl/gridbig/" hreflang="pl">Polski</a> · <a href="../../id/gridbig/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/gridbig/" hreflang="nl">Nederlands</a> · <a href="../../tr/gridbig/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

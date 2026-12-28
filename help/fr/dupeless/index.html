@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dupeless · Aide</title>
-<meta name="description" content="Dupeless · Aide">
+<title>Dupeless: Recherche de fichiers en double · Aide</title>
+<meta name="description" content="Trouvez les doublons, les photos similaires et les gros fichiers anciens, voyez l’espace libérable en une analyse et envoyez le surplus à la Corbeille. Pro…">
 <link rel="canonical" href="https://earntolink.com/help/fr/dupeless/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/dupeless/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/dupeless/">
@@ -16,7 +16,77 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/dupeless/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/dupeless/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/dupeless/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/dupeless/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/dupeless/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/dupeless/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/dupeless/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/dupeless/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/dupeless/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Dupeless",
+   "url": "https://earntolink.com/help/fr/dupeless/",
+   "description": "Trouvez les doublons, les photos similaires et les gros fichiers anciens, voyez l’espace libérable en une analyse et envoyez le surplus à la Corbeille. Pro…",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "UtilitiesApplication",
+   "inLanguage": "fr",
+   "downloadUrl": "https://apps.microsoft.com/detail/9N5BH090N0R8?cid=help_dupeless",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Comment récupérer Pro sur un autre PC ou après une réinstallation ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Connectez-vous au Microsoft Store avec le compte de l’achat, puis Aide > Restaurer l’achat."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Comment obtenir un remboursement ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Demandez-le sur account.microsoft.com > Historique des commandes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "L’application a-t-elle besoin d’Internet ? Mes données sont-elles envoyées ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Uniquement pour les achats et mises à jour du Microsoft Store."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Comment mettre à jour l’application ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > Bibliothèque > Obtenir les mises à jour."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,9 +96,11 @@
 <main class="wrap">
 <p class="crumb"><a href="../">Toutes les applications</a></p>
 <h1>Dupeless <span class="sub">Aide</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9N5BH090N0R8">Obtenir dans le Microsoft Store</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9N5BH090N0R8?cid=help_dupeless"><picture><source srcset="../../badges/fr-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/fr-dark.svg" alt="Obtenir dans le Microsoft Store" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>Guides pratiques</h2><ul class="plain"><li><a href="how-to-find-duplicate-photos/">Trouver les photos en double et les photos similaires sous Windows</a></li><li><a href="how-to-delete-duplicate-files/">Comment supprimer les fichiers en double sous Windows</a></li><li><a href="how-to-find-duplicate-folders/">Trouver les dossiers en double sous Windows</a></li></ul></section>
 <nav class="toc"><a href="#how">Guides</a><a href="#features">Fonctionnalités</a><a href="#faq">Questions fréquentes</a><a href="#trouble">Résolution des problèmes</a><a href="#contact">Contacter le support</a></nav>
 <section id="how"><h2>Guides</h2>
+<h3 class="group" id="sec-duplicates">Fichiers en double</h3>
 <article class="topic" id="find"><h3>Trouver les fichiers en double</h3><ol>
 <li>Ajoutez un ou plusieurs dossiers, puis lancez la recherche.</li>
 <li>Les fichiers sont comparés par contenu (SHA-256) : seules les copies exactes sont regroupées.</li>
@@ -38,28 +110,57 @@
 <li>Au moins un fichier par groupe est toujours conservé.</li>
 </ol></article>
 <article class="topic" id="clean"><h3>Supprimer les doublons</h3><ol>
-<li>Sélectionnez Déplacer vers la Corbeille. Restauration possible depuis la Corbeille Windows.</li>
-<li>La version gratuite déplace jusqu’à 20 fichiers par jour ; le nombre restant s’affiche au-dessus des résultats.</li>
+<li>Sélectionnez Déplacer vers la Corbeille.</li>
+<li>Restauration possible depuis la Corbeille Windows.</li>
+</ol></article>
+<article class="topic" id="speed20"><h3>Deuxième recherche rapide, menu de l’Explorateur, clavier</h3><ol>
+<li>Si une recherche s’arrête, PC éteint, choisissez Continuer pour la terminer avec le même résultat.</li>
+<li>Dans l’Explorateur, cliquez avec le bouton droit sur des dossiers ou un lecteur et choisissez Trouver les doublons avec Dupeless (Windows 11 : premier menu).</li>
+<li>Clavier : Ctrl+K recherche de commandes, Ctrl+Entrée lancer, Alt+↑/↓ groupe suivant, Suppr Corbeille, Ctrl+/ tous les raccourcis.</li>
+</ol></article>
+<h3 class="group" id="sec-folders">Dossiers et photos</h3>
+<article class="topic" id="folders20"><h3>Trouver les dossiers identiques</h3><ol>
+<li>Choisissez Dossiers identiques, ajoutez des dossiers, par exemple un lecteur, et choisissez Trouver les dossiers identiques.</li>
+<li>Le dossier au chemin le plus court est gardé, les autres sont cochés.</li>
+</ol></article>
+<article class="topic" id="compare20"><h3>Comparer deux dossiers</h3><ol>
+<li>Choisissez Comparer deux dossiers, choisissez le dossier A et le dossier B, par exemple un dossier et sa sauvegarde, puis Comparer.</li>
+</ol></article>
+<article class="topic" id="similar"><h3>Trouver les photos similaires</h3><ol>
+<li>Choisissez Photos similaires, ajoutez un dossier, par exemple Images, puis Rechercher les photos similaires.</li>
+<li>La photo la plus nette et la plus grande est marquée Meilleure.</li>
+<li>Choisissez Garder la meilleure, puis déplacez le reste vers la Corbeille.</li>
+</ol></article>
+<article class="topic" id="empty"><h3>Supprimer les dossiers vides</h3><ol>
+<li>Choisissez Dossiers vides, ajoutez un dossier puis Rechercher les dossiers vides.</li>
+<li>Décochez ceux à garder et mettez le reste à la Corbeille.</li>
+</ol></article>
+<h3 class="group" id="sec-pro">Pro</h3>
+<article class="topic" id="pro11"><h3>Règles, liens physiques et plus</h3><ol>
+<li>Sélection auto › Règles de sélection : ordonnez les règles, ajoutez des dossiers préférés, fichiers gardés, et protégés, jamais sélectionnés.</li>
+<li>Plus › Remplacer par des liens physiques : sur un lecteur NTFS, chaque copie garde nom et dossier, le fichier n’est stocké qu’une fois.</li>
+<li>Plus › Exporter en CSV enregistre tous les groupes sous forme de liste.</li>
 </ol></article>
 </section>
-<section id="features"><h2>Fonctionnalités</h2><ul><li>Contenu identique (SHA-256)</li><li>Règles de sélection auto</li><li>Garde toujours une copie</li><li>Suppression sûre vers la corbeille (gratuit : 20 fichiers par jour)</li><li>Hors ligne, sans publicité</li><li>Gratuit : recherche illimitée, 20 fichiers nettoyés par jour · Pro : nettoyage illimité</li></ul></section>
+<section id="features"><h2>Fonctionnalités</h2><ul><li>Recherche de doublons qui compare le contenu avec SHA-256</li><li>Les ZIP Takeout de Google Photos triés, sans les copies de chaque album, chaque photo une fois avec sa date de prise</li><li>Une ligne par groupe qui dit pourquoi les fichiers sont identiques, par exemple octet par octet ou rafale à 0,4 s</li><li>Espace libérable affiché en un chiffre après une analyse</li><li>Photos similaires, y compris HEIC et RAW, meilleure photo selon netteté et exposition</li><li>Dossiers identiques trouvés en entier</li><li>Gros fichiers anciens et anciens programmes d’installation</li><li>Vidéos similaires et mêmes morceaux à tout débit</li><li>Comparaison de deux dossiers fichier par fichier</li><li>Dossiers vides trouvés et supprimés</li><li>Choix rapides du plus ancien, du plus récent, du chemin court ou du nom d’origine</li><li>Au moins une copie gardée par groupe</li><li>Fichiers OneDrive, Google Drive et Dropbox signalés avant le nettoyage</li><li>Corbeille, avec annulation</li><li>Fichiers inchangés ignorés à la recherche suivante</li><li>Trouver les doublons avec Dupeless dans le menu de l’Explorateur</li></ul></section>
 <section id="faq"><h2>Questions fréquentes</h2>
-<details id="q-pro"><summary>Qu’est-ce que Pro ?</summary><p>Pro est un module complémentaire acheté une seule fois dans le Microsoft Store, sans abonnement. Il fonctionne sur les PC Windows connectés au même compte Microsoft.</p></details>
-<details id="q-restore"><summary>Comment récupérer Pro sur un autre PC ou après une réinstallation ?</summary><p>Connectez-vous au Microsoft Store avec le compte de l’achat, puis sélectionnez Aide &gt; Restaurer l’achat.</p></details>
-<details id="q-refund"><summary>Comment obtenir un remboursement ?</summary><p>Les paiements et remboursements sont gérés par Microsoft. Accédez à account.microsoft.com &gt; Historique des commandes, sélectionnez la commande et demandez un remboursement. La politique de remboursement de Microsoft s’applique.</p></details>
-<details id="q-offline"><summary>L’application a-t-elle besoin d’Internet ? Mes données sont-elles envoyées ?</summary><p>Non. Les fichiers et saisies sont traités uniquement sur ce PC et ne sont jamais envoyés. Aucun compte, publicité ni suivi. Internet sert uniquement aux achats et mises à jour du Microsoft Store.</p></details>
-<details id="q-update"><summary>Comment mettre à jour l’application ?</summary><p>Le Microsoft Store installe les mises à jour automatiquement. Pour vérifier maintenant, ouvrez Microsoft Store &gt; Bibliothèque et sélectionnez Obtenir les mises à jour.</p></details></section>
+<details id="q-restore"><summary>Comment récupérer Pro sur un autre PC ou après une réinstallation ?</summary><p>Connectez-vous au Microsoft Store avec le compte de l’achat, puis Aide &gt; Restaurer l’achat.</p></details>
+<details id="q-refund"><summary>Comment obtenir un remboursement ?</summary><p>Demandez-le sur account.microsoft.com &gt; Historique des commandes.</p></details>
+<details id="q-offline"><summary>L’application a-t-elle besoin d’Internet ? Mes données sont-elles envoyées ?</summary><p>Uniquement pour les achats et mises à jour du Microsoft Store.</p></details>
+<details id="q-update"><summary>Comment mettre à jour l’application ?</summary><p>Microsoft Store &gt; Bibliothèque &gt; Obtenir les mises à jour.</p></details></section>
 <section id="trouble"><h2>Résolution des problèmes</h2>
-<details id="q-notfound"><summary>Les photos similaires ne sont pas détectées comme doublons.</summary><p>Seuls les fichiers au contenu identique sont des doublons. Les copies redimensionnées ou modifiées diffèrent. Les fichiers cachés, raccourcis et fichiers sous la taille minimale sont ignorés.</p></details>
-<details id="q-slow"><summary>Le traitement est lent.</summary><p>Les fichiers volumineux ou nombreux prennent plus de temps. Fermez les autres applications lourdes, branchez l’ordinateur portable et empêchez la mise en veille jusqu’à la fin.</p></details>
-<details id="q-proLocked"><summary>J’ai acheté Pro, mais les fonctions restent verrouillées.</summary><p>Sélectionnez Aide &gt; Restaurer l’achat. Vérifiez que le Microsoft Store est connecté au compte de l’achat. Juste après l’achat, la confirmation peut prendre quelques minutes.</p></details>
-<details id="q-language"><summary>Comment changer la langue de l’application ?</summary><p>L’application suit la langue d’affichage de Windows. Modifiez-la dans Paramètres &gt; Heure et langue &gt; Langue et région, puis redémarrez l’application.</p></details>
-<details id="q-reset"><summary>L’application ne démarre pas ou ne répond plus.</summary><p>Fermez puis rouvrez l’application. Si le problème persiste, ouvrez Paramètres &gt; Applications &gt; Applications installées &gt; Options avancées de l’application, puis sélectionnez Réparer. Réinitialiser efface aussi les paramètres.</p></details></section>
+<details id="q-notfound"><summary>Les photos similaires ne sont pas détectées comme doublons.</summary><p>Utilisez Photos similaires pour les trouver.</p></details>
+<details id="q-slow"><summary>Le traitement est lent.</summary><p>Fermez les autres apps lourdes et laissez le portable branché.</p></details>
+<details id="q-proLocked"><summary>J’ai acheté Pro, mais les fonctions restent verrouillées.</summary><p>Aide &gt; Restaurer l’achat, avec le Microsoft Store connecté au compte de l’achat.</p></details>
+<details id="q-language"><summary>Comment changer la langue de l’application ?</summary><p>L’app suit Windows : Paramètres &gt; Heure et langue &gt; Langue et région, puis redémarrez l’app.</p></details>
+<details id="q-reset"><summary>L’application ne démarre pas ou ne répond plus.</summary><p>Rouvrez l’app ou utilisez Paramètres &gt; Applications &gt; Applications installées &gt; Options avancées &gt; Réparer.</p></details>
+<details id="q-cloud"><summary>Certains fichiers OneDrive ont été ignorés.</summary><p>Pour les inclure, clic droit sur le dossier dans l’Explorateur, puis Toujours conserver sur cet appareil.</p></details>
+<details id="q-hardlink"><summary>Certaines copies n’ont pas été remplacées par des liens physiques.</summary><p>Les liens physiques ne fonctionnent qu’entre fichiers d’un même lecteur NTFS (ou ReFS).</p></details></section>
 <section id="contact" class="contact"><h2>Contacter le support</h2><p>Écrivez à hello@earntolink.com en indiquant le nom et la version de l’application. Dans l’application, Aide &gt; Contacter le support ajoute ces informations automatiquement.</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BDupeless%5D%20Support">Envoyer un e-mail</a> <a href="privacy/">Politique de confidentialité</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/dupeless/" hreflang="en">English</a> · <a href="../../ko/dupeless/" hreflang="ko">한국어</a> · <a href="../../ja/dupeless/" hreflang="ja">日本語</a> · <a href="../../zh/dupeless/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/dupeless/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/dupeless/" hreflang="de">Deutsch</a> · <span aria-current="true">Français</span> · <a href="../../es/dupeless/" hreflang="es">Español</a> · <a href="../../pt/dupeless/" hreflang="pt-BR">Português</a> · <a href="../../it/dupeless/" hreflang="it">Italiano</a></p>
+<p class="langs"><a href="../../en/dupeless/" hreflang="en">English</a> · <a href="../../ko/dupeless/" hreflang="ko">한국어</a> · <a href="../../ja/dupeless/" hreflang="ja">日本語</a> · <a href="../../zh/dupeless/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/dupeless/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/dupeless/" hreflang="de">Deutsch</a> · <span aria-current="true">Français</span> · <a href="../../es/dupeless/" hreflang="es">Español</a> · <a href="../../pt/dupeless/" hreflang="pt-BR">Português</a> · <a href="../../it/dupeless/" hreflang="it">Italiano</a> · <a href="../../ru/dupeless/" hreflang="ru">Русский</a> · <a href="../../pl/dupeless/" hreflang="pl">Polski</a> · <a href="../../id/dupeless/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/dupeless/" hreflang="nl">Nederlands</a> · <a href="../../tr/dupeless/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

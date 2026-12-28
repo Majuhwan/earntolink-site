@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zoomcast · 說明</title>
-<meta name="description" content="Zoomcast · 說明">
+<title>Zoomcast: 螢幕錄影與自動縮放 · 說明</title>
+<meta name="description" content="連同聲音錄製螢幕，沒有浮水印，並在你點選的按鈕上平穩地自動放大。Pro 為一次買斷。">
 <link rel="canonical" href="https://earntolink.com/help/zh-Hant/zoomcast/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/zoomcast/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/zoomcast/">
@@ -16,7 +16,85 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/zoomcast/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/zoomcast/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/zoomcast/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/zoomcast/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/zoomcast/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/zoomcast/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/zoomcast/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/zoomcast/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/zoomcast/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Zoomcast",
+   "url": "https://earntolink.com/help/zh-Hant/zoomcast/",
+   "description": "連同聲音錄製螢幕，沒有浮水印，並在你點選的按鈕上平穩地自動放大。Pro 為一次買斷。",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "UtilitiesApplication",
+   "inLanguage": "zh-Hant",
+   "downloadUrl": "https://apps.microsoft.com/detail/9MZ0H6XFMQ5C?cid=help_zoomcast",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "如何在其他電腦上或重新安裝後還原 Pro？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "以購買時的帳戶登入 Microsoft Store → 「說明」>「還原購買」"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何申請退款？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "在 account.microsoft.com > 訂單記錄 中申請"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "需要連線嗎？我的資料會被傳送嗎？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "僅在 Microsoft Store 購買和更新時需要"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "支援哪些檔案格式？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "匯出：MP4、GIF、聊天用小型 MP4。背景圖片：PNG、JPG"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何更新應用程式？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > 「媒體櫃」>「取得更新」"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,40 +104,90 @@
 <main class="wrap">
 <p class="crumb"><a href="../">所有應用程式</a></p>
 <h1>Zoomcast <span class="sub">說明</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9MZ0H6XFMQ5C">從 Microsoft Store 取得</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9MZ0H6XFMQ5C?cid=help_zoomcast"><picture><source srcset="../../badges/zh-Hant-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/zh-Hant-dark.svg" alt="從 Microsoft Store 取得" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>操作指南</h2><ul class="plain"><li><a href="how-to-record-screen-with-sound/">如何在 Windows 上連同聲音錄製螢幕</a></li><li><a href="how-to-show-keyboard-shortcuts-in-video/">如何在螢幕錄影中顯示按下的快速鍵</a></li></ul></section>
 <nav class="toc"><a href="#how">使用方式</a><a href="#features">功能</a><a href="#faq">常見問題</a><a href="#trouble">疑難排解</a><a href="#contact">聯絡支援</a></nav>
 <section id="how"><h2>使用方式</h2>
+<h3 class="group" id="sec-recording">錄製</h3>
 <article class="topic" id="record"><h3>錄製螢幕</h3><ol>
 <li>選擇全螢幕、視窗或拖曳選取區域，並選擇系統聲音和麥克風。</li>
-<li>開始錄製。隨時按 Ctrl+Shift+F9 停止。免費版最多 5 分鐘。</li>
+<li>隨時按 Ctrl+Shift+F9 開始或停止。</li>
 </ol></article>
+<article class="topic" id="quick"><h3>錄製後立即儲存 MP4</h3><ol>
+<li>在錄製頁面開啟「錄製結束後立即儲存 MP4」。</li>
+<li>可選取「在資料夾中顯示」「在編輯器中開啟」或「再次錄製」。</li>
+</ol></article>
+<article class="topic" id="pause"><h3>暫停和浮動列</h3><ol>
+<li>開始錄製後，Zoomcast 會變成螢幕上方的小浮動列。</li>
+<li>選取「暫停」或按 Ctrl+Shift+F8。</li>
+<li>選取「停止」或按 Ctrl+Shift+F9。</li>
+</ol></article>
+<article class="topic" id="webcam"><h3>網路攝影機</h3><ol>
+<li>在「錄製」頁的「網路攝影機」中選擇攝影機。</li>
+<li>在編輯器的「攝影機」索引標籤中設定角落位置、大小以及圓形或圓角形狀。</li>
+<li>關閉「顯示攝影機」即可在影片中隱藏；攝影機錄製仍保留在專案中。</li>
+</ol></article>
+<article class="topic" id="keys"><h3>在影片中顯示快速鍵</h3><ol>
+<li>錄製時保持「顯示鍵盤快速鍵」開啟。</li>
+<li>在編輯器「游標」索引標籤中，快速鍵以底部圓角框顯示。</li>
+</ol></article>
+<h3 class="group" id="sec-editing">編輯</h3>
 <article class="topic" id="zoom"><h3>編輯縮放</h3><ol>
-<li>在按一下或輸入的位置會自動新增縮放。在時間軸上新增、刪除、移動或拉伸。</li>
+<li>在按一下或輸入的位置會自動新增縮放。</li>
+<li>在時間軸上新增、刪除、移動或拉伸。</li>
 <li>設定背景、邊距、圓角和陰影，並修剪開頭和結尾。</li>
 </ol></article>
+<article class="topic" id="calm-zoom"><h3>平緩地縮放到你點擊的地方</h3><ol>
+<li>在編輯器的縮放分頁中選擇平緩、標準或活躍。</li>
+<li>借助 Windows 提供的控制項矩形，縮放會落在你點擊的按鈕或輸入框上。</li>
+</ol></article>
+<article class="topic" id="idle"><h3>加速無操作片段和放大關鍵畫格</h3><ol>
+<li>在編輯器的「編輯」索引標籤中選取「加速閒置片段」。</li>
+<li>復原即可還原。</li>
+<li>放大會在關鍵畫格之間平滑移動。</li>
+</ol></article>
+<article class="topic" id="clean-voice"><h3>淨化你的人聲</h3><ol>
+<li>開啟聲音分頁，按「淨化人聲」。</li>
+<li>開啟或關閉「使用淨化後的人聲」來比較。</li>
+<li>「縮短長停頓」會把 1.5 秒以上的靜音縮短為 0.4 秒。</li>
+</ol></article>
+<article class="topic" id="annotate"><h3>箭頭、方框、文字和模糊框</h3><ol>
+<li>在標註分頁中選擇箭頭、方框、文字、聚光燈、模糊或馬賽克。</li>
+<li>位置由你手動放置，不會自動辨識。</li>
+</ol></article>
+<article class="topic" id="chapters"><h3>標記和 YouTube 章節</h3><ol>
+<li>錄製時按 Ctrl+Shift+M，或按工具列上的標記按鈕。</li>
+<li>在標註分頁中為標記命名。</li>
+<li>MP4 會寫入章節；有 3 個以上且每章不少於 10 秒時，「複製 YouTube 章節」可得到用於說明的 0:00 清單。</li>
+</ol></article>
+<h3 class="group" id="sec-exporting">匯出</h3>
 <article class="topic" id="export"><h3>匯出影片</h3><ol>
-<li>選取「匯出」，選擇長寬比和解析度後儲存為 MP4。可用時使用顯示卡編碼器。</li>
+<li>選取「匯出」，再選 MP4、GIF 或「用於聊天」。</li>
+<li>開啟「依語音產生字幕」即可加入字幕</li>
+</ol></article>
+<article class="topic" id="presets"><h3>匯出預設和複製檔案</h3><ol>
+<li>在匯出中選擇 YouTube 1080p、文件用 GIF、郵件 10 MB 或 Slack · Teams 等預設，下方會顯示最大大小。</li>
+<li>匯出後按「複製檔案」，影片檔會進入剪貼簿。</li>
 </ol></article>
 </section>
-<section id="features"><h2>功能</h2><ul><li>跟隨點擊和輸入平滑自動放大</li><li>可編輯的縮放時間軸：倍數、時間、緩動、焦點</li><li>更大更順滑的游標、點擊波紋和快速鍵提示</li><li>背景、邊距、圓角、陰影和攝影機泡泡（自訂背景和網路攝影機：Pro）</li><li>螢幕、電腦聲音、麥克風、攝影機分軌錄製（網路攝影機：Pro）</li><li>匯出 MP4（最高 4K 60fps）或 GIF，離線，Pro 一次買斷（高於 1080p 30 fps 和 GIF：Pro）</li></ul></section>
+<section id="features"><h2>功能</h2><ul><li>含聲音錄影，沒有浮水印</li><li>講課模式，使用 PDF 投影片和網路攝影機，每頁一個章節，備忘稿顯示在提詞器上</li><li>對準點選的按鈕或輸入欄位自動放大，平穩、標準或活潑</li><li>清理人聲：減少雜音和嗡嗡聲，音量平穩</li><li>音量計和麥克風無聲提醒</li><li>在不會錄進影片的小工具列上暫停</li><li>會變成 YouTube 章節的標記</li><li>箭頭、文字、聚光燈和模糊遮蔽框</li><li>邊緣柔和模糊的 網路攝影機泡泡</li><li>縮短靜音、加速閒置部分，可復原</li><li>先顯示大小的 YouTube、GIF、聊天和郵件預設</li><li>把完成的檔案直接複製到聊天中</li><li>每次點選一張圖片和 Markdown 步驟清單</li><li>平滑游標、點選波紋和快速鍵顯示</li><li>點擊圓圈和點擊聲，右鍵使用另一種顏色</li></ul></section>
 <section id="faq"><h2>常見問題</h2>
-<details id="q-pro"><summary>什麼是 Pro？</summary><p>Pro 是在 Microsoft Store 中一次性購買的附加元件，不是訂閱。可在使用同一 Microsoft 帳戶登入的 Windows 電腦上使用。</p></details>
-<details id="q-restore"><summary>如何在其他電腦上或重新安裝後還原 Pro？</summary><p>使用購買時的帳戶登入 Microsoft Store，然後選取「說明」&gt;「還原購買」。</p></details>
-<details id="q-refund"><summary>如何申請退款？</summary><p>付款和退款由 Microsoft 處理。前往 account.microsoft.com &gt;「訂單記錄」，選取訂單並申請退款。適用 Microsoft 退款政策。</p></details>
-<details id="q-offline"><summary>需要連線嗎？我的資料會被傳送嗎？</summary><p>不需要。檔案和輸入內容僅在此電腦上處理，不會上傳。沒有帳戶、廣告或追蹤。僅在 Microsoft Store 購買和更新時使用網路。</p></details>
-<details id="q-formats"><summary>支援哪些檔案格式？</summary><p>匯出：MP4（1080p；1440p、4K 和 60 fps 需 Pro）和 GIF (Pro)。背景圖片：PNG、JPG。</p></details>
-<details id="q-update"><summary>如何更新應用程式？</summary><p>Microsoft Store 會自動安裝更新。若要立即檢查，請開啟 Microsoft Store &gt;「媒體櫃」，然後選取「取得更新」。</p></details></section>
+<details id="q-restore"><summary>如何在其他電腦上或重新安裝後還原 Pro？</summary><p>以購買時的帳戶登入 Microsoft Store → 「說明」&gt;「還原購買」</p></details>
+<details id="q-refund"><summary>如何申請退款？</summary><p>在 account.microsoft.com &gt; 訂單記錄 中申請</p></details>
+<details id="q-offline"><summary>需要連線嗎？我的資料會被傳送嗎？</summary><p>僅在 Microsoft Store 購買和更新時需要</p></details>
+<details id="q-formats"><summary>支援哪些檔案格式？</summary><p>匯出：MP4、GIF、聊天用小型 MP4。背景圖片：PNG、JPG</p></details>
+<details id="q-update"><summary>如何更新應用程式？</summary><p>Microsoft Store &gt; 「媒體櫃」&gt;「取得更新」</p></details></section>
 <section id="trouble"><h2>疑難排解</h2>
-<details id="q-noaudio"><summary>錄製沒有聲音。</summary><p>請確認錄製前已開啟系統聲音和麥克風並選擇了正確裝置。還需在 Windows 隱私權設定中允許麥克風存取。</p></details>
-<details id="q-gpu"><summary>預覽卡頓或畫面異常。</summary><p>從電腦或顯示卡製造商處將顯示卡驅動程式更新至最新版本。筆電請連接電源變壓器，並將電源模式設為「最佳效能」。</p></details>
-<details id="q-save"><summary>無法儲存或匯出。</summary><p>資料夾可能為唯讀，或磁碟空間不足。請選擇其他資料夾，例如「文件」。如果在 Windows 安全性中開啟了「受控資料夾存取權」，請允許此應用程式。</p></details>
-<details id="q-proLocked"><summary>已購買 Pro，但功能仍被鎖定。</summary><p>選取「說明」&gt;「還原購買」。請確認 Microsoft Store 已使用購買時的帳戶登入。剛購買後，確認可能需要幾分鐘。</p></details>
-<details id="q-reset"><summary>應用程式無法啟動或沒有回應。</summary><p>關閉並重新開啟應用程式。如果問題仍存在，請前往「設定」&gt;「應用程式」&gt;「已安裝的應用程式」，開啟此應用程式的「進階選項」並選取「修復」。「重設」也會清除應用程式設定。</p></details></section>
+<details id="q-noaudio"><summary>錄製沒有聲音。</summary><p>請確認錄製前已開啟系統聲音和麥克風並選擇了正確裝置。</p></details>
+<details id="q-gpu"><summary>預覽卡頓或畫面異常。</summary><p>更新顯示卡驅動程式，筆電保持接上電源</p></details>
+<details id="q-save"><summary>無法儲存或匯出。</summary><p>選擇其他資料夾 (例如「文件」)，或在「受控資料夾存取」中允許此應用程式</p></details>
+<details id="q-proLocked"><summary>已購買 Pro，但功能仍被鎖定。</summary><p>以購買時的帳戶登入 Microsoft Store → 「說明」&gt;「還原購買」</p></details>
+<details id="q-reset"><summary>應用程式無法啟動或沒有回應。</summary><p>重新開啟應用程式，或選取「設定」&gt;「應用程式」&gt;「已安裝的應用程式」&gt;「進階選項」&gt;「修復」</p></details></section>
 <section id="contact" class="contact"><h2>聯絡支援</h2><p>請傳送郵件至 hello@earntolink.com，並註明應用程式名稱和版本。在應用程式中使用「說明」&gt;「聯絡支援」會自動填入這些資訊。</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BZoomcast%5D%20Support">傳送郵件</a> <a href="privacy/">隱私權政策</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/zoomcast/" hreflang="en">English</a> · <a href="../../ko/zoomcast/" hreflang="ko">한국어</a> · <a href="../../ja/zoomcast/" hreflang="ja">日本語</a> · <a href="../../zh/zoomcast/" hreflang="zh-Hans">简体中文</a> · <span aria-current="true">繁體中文</span> · <a href="../../de/zoomcast/" hreflang="de">Deutsch</a> · <a href="../../fr/zoomcast/" hreflang="fr">Français</a> · <a href="../../es/zoomcast/" hreflang="es">Español</a> · <a href="../../pt/zoomcast/" hreflang="pt-BR">Português</a> · <a href="../../it/zoomcast/" hreflang="it">Italiano</a></p>
+<p class="langs"><a href="../../en/zoomcast/" hreflang="en">English</a> · <a href="../../ko/zoomcast/" hreflang="ko">한국어</a> · <a href="../../ja/zoomcast/" hreflang="ja">日本語</a> · <a href="../../zh/zoomcast/" hreflang="zh-Hans">简体中文</a> · <span aria-current="true">繁體中文</span> · <a href="../../de/zoomcast/" hreflang="de">Deutsch</a> · <a href="../../fr/zoomcast/" hreflang="fr">Français</a> · <a href="../../es/zoomcast/" hreflang="es">Español</a> · <a href="../../pt/zoomcast/" hreflang="pt-BR">Português</a> · <a href="../../it/zoomcast/" hreflang="it">Italiano</a> · <a href="../../ru/zoomcast/" hreflang="ru">Русский</a> · <a href="../../pl/zoomcast/" hreflang="pl">Polski</a> · <a href="../../id/zoomcast/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/zoomcast/" hreflang="nl">Nederlands</a> · <a href="../../tr/zoomcast/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

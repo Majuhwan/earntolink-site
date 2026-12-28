@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inboxvault · Help</title>
-<meta name="description" content="Inboxvault · Help">
+<title>Inboxvault: PST Viewer &amp; Email Backup · Help</title>
+<meta name="description" content="A PST viewer for Outlook PST and OST archives, .msg and .eml mails and MBOX files, with no Outlook installed. Archives open read-only, so the originals stay…">
 <link rel="canonical" href="https://earntolink.com/help/en/inboxvault/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/inboxvault/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/inboxvault/">
@@ -16,7 +16,85 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/inboxvault/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/inboxvault/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/inboxvault/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/inboxvault/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/inboxvault/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/inboxvault/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/inboxvault/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/inboxvault/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/inboxvault/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Inboxvault",
+   "url": "https://earntolink.com/help/en/inboxvault/",
+   "description": "A PST viewer for Outlook PST and OST archives, .msg and .eml mails and MBOX files, with no Outlook installed. Archives open read-only, so the originals stay…",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "UtilitiesApplication",
+   "inLanguage": "en",
+   "downloadUrl": "https://apps.microsoft.com/detail/9N0ZHQNBVTKW?cid=help_inboxvault",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I get Pro back on another PC or after reinstalling?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sign in to the Microsoft Store with the purchase account, then select Help > Restore purchase."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I get a refund?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Request it at account.microsoft.com > Order history."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the app need the internet? Is my data sent anywhere?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only for Microsoft Store purchases and updates."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which file formats are supported?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Open: Outlook PST and OST, MSG, winmail.dat, EML, EMLX, MBOX, vCard, iCalendar. Export: EML, MBOX, PDF, CSV, vCard, iCalendar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I update the app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > Library > Get updates."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,40 +104,71 @@
 <main class="wrap">
 <p class="crumb"><a href="../">All apps</a></p>
 <h1>Inboxvault <span class="sub">Help</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9N0ZHQNBVTKW">Get it from Microsoft Store</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9N0ZHQNBVTKW?cid=help_inboxvault"><picture><source srcset="../../badges/en-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/en-dark.svg" alt="Get it from Microsoft Store" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>How-to guides</h2><ul class="plain"><li><a href="how-to-open-msg-file/">How to open a .msg file without Outlook</a></li><li><a href="how-to-open-winmail-dat/">How to open winmail.dat attachments</a></li><li><a href="how-to-search-text-inside-attachments/">How to search old mail archives, including the text inside attachments</a></li><li><a href="how-to-open-pst-without-outlook/">How to open a PST file without Outlook</a></li><li><a href="how-to-open-gmail-takeout-mbox/">How to open a Gmail Takeout MBOX file on Windows</a></li></ul></section>
 <nav class="toc"><a href="#how">How-to</a><a href="#features">Features</a><a href="#faq">FAQ</a><a href="#trouble">Troubleshooting</a><a href="#contact">Contact support</a></nav>
 <section id="how"><h2>How-to</h2>
 <article class="topic" id="open"><h3>Open a mailbox</h3><ol>
-<li>Open a PST, OST, MBOX, or EML file, or drag it into the window. The original folder tree and message counts appear.</li>
+<li>Open a mailbox file (PST, OST, MBOX) or drag it into the window.</li>
+</ol></article>
+<article class="topic" id="mailfile"><h3>Open one mail</h3><ol>
+<li>Double-click a .msg or .eml file, or drop it on Inboxvault.</li>
+<li>For winmail.dat, select Save all or open one file.</li>
+<li>Select Save as PDF, Print or Save as EML.</li>
 </ol></article>
 <article class="topic" id="search"><h3>Search mail</h3><ol>
-<li>Type in the search box to search subjects, people, body text, and attachment names.</li>
-<li>Narrow results by date range, sender, or has attachment, and sort by date, sender, subject, or size.</li>
+<li>Type in the search box to search mail and attachment names.</li>
+<li>Narrow results by date range, sender or has attachment.</li>
 </ol></article>
 <article class="topic" id="export"><h3>Export mail and attachments</h3><ol>
-<li>Select messages, a folder, or search results, then choose Export as EML, MBOX, PDF, or CSV.</li>
-<li>The free version exports 50 messages at a time. Pro adds unlimited export, batch PDF, and extracting all attachments by folder.</li>
+<li>Select messages or a folder, then choose Export and a format.</li>
+</ol></article>
+<article class="topic" id="searchall"><h3>Search every archive, attachments too</h3><ol>
+<li>Open the archives, then select Search everything (Ctrl+Shift+F).</li>
+<li>Press Enter or select a result to open the mail.</li>
+</ol></article>
+<article class="topic" id="attachments"><h3>All attachments in one list</h3><ol>
+<li>Select Attachments to see every attachment in the open archives.</li>
+<li>Tick the ones you want and save them to a folder.</li>
+</ol></article>
+<article class="topic" id="takeout"><h3>Gmail from Google Takeout</h3><ol>
+<li>Open the .mbox file from Google Takeout; labels become folders.</li>
+<li>Export keeps the label folders.</li>
+</ol></article>
+<article class="topic" id="deleted"><h3>Find deleted mail</h3><ol>
+<li>Open a PST or OST file and choose Find deleted mail under its folders.</li>
+<li>Mail deleted for good that is still in the file opens as its own list.</li>
+<li>Mail written over by new data can't come back.</li>
+</ol></article>
+<article class="topic" id="explorer"><h3>File Explorer and the command line</h3><ol>
+<li>In File Explorer, right-click mail files and choose Save as PDF with Inboxvault.</li>
+<li>In a terminal, inboxvault --help shows every option.</li>
+</ol></article>
+<article class="topic" id="topst"><h3>Save as PST from File Explorer</h3><ol>
+<li>Right-click an MBOX file or EML folder, then choose Save as PST with Inboxvault.</li>
+<li>The PST is saved next to it.</li>
 </ol></article>
 </section>
-<section id="features"><h2>Features</h2><ul><li>Open Outlook PST/OST, MBOX and EML archives without Outlook, read-only</li><li>Fast full-text search in subjects, people, text and attachment names</li><li>Virtual message list for archives with 100,000+ messages</li><li>Safe HTML viewer: scripts and remote images blocked, fully offline</li><li>Export to EML, MBOX, PDF (attachments embedded) and CSV (free: 50 at a time; batch PDF: Pro)</li><li>Contacts and calendar items with vCard and iCalendar export (free: 50 at a time)</li></ul></section>
+<section id="features"><h2>Features</h2><ul><li>Opens PST and OST files without classic Outlook, folder tree included</li><li>Moves mail to new Outlook or another mail app as an EML folder or MBOX</li><li>Opens .msg, .eml and .emlx files with a double-click</li><li>Shows the real files inside winmail.dat attachments</li><li>Reads MBOX from Thunderbird, Apple Mail and Google Takeout, with Gmail labels as folders</li><li>Moves MBOX, EML, MSG and OST mail into a PST</li><li>Finds the PST and OST files on this PC</li><li>Reads damaged PST files as far as possible</li><li>Finds deleted mail still inside a PST or OST file</li><li>Save as PDF with Inboxvault in the File Explorer menu</li><li>Save as PST with Inboxvault in the File Explorer menu</li><li>Searches all open archives together, including text inside attachments</li><li>Filters by date, sender and attachments</li><li>Lists the attachments of all open archives</li><li>Exports to EML, MBOX, PDF or CSV with folders kept</li><li>Contacts to vCard and the calendar to iCalendar</li><li>Blocks scripts and remote images in mails</li><li>Opens archives read-only</li><li>inboxvault search and convert on the command line</li></ul></section>
 <section id="faq"><h2>FAQ</h2>
-<details id="q-pro"><summary>What is Pro?</summary><p>Pro is a one-time add-on purchase in the Microsoft Store, not a subscription. It works on Windows PCs signed in with the same Microsoft account.</p></details>
-<details id="q-restore"><summary>How do I get Pro back on another PC or after reinstalling?</summary><p>Sign in to the Microsoft Store with the account used for the purchase, then select Help &gt; Restore purchase.</p></details>
-<details id="q-refund"><summary>How do I get a refund?</summary><p>Payments and refunds are handled by Microsoft. Go to account.microsoft.com &gt; Order history, select the order, and request a refund. Microsoft’s refund policy applies.</p></details>
-<details id="q-offline"><summary>Does the app need the internet? Is my data sent anywhere?</summary><p>No. Files and input are processed only on this PC and are never uploaded. There are no accounts, ads, or tracking. The internet is used only for Microsoft Store purchases and updates.</p></details>
-<details id="q-formats"><summary>Which file formats are supported?</summary><p>Open: Outlook PST and OST (ANSI and Unicode), EML, MBOX, vCard, iCalendar. OST caches from Outlook 2013 and later are not supported; save them as PST in Outlook first. Export: EML, MBOX, PDF, CSV, vCard, iCalendar.</p></details>
-<details id="q-update"><summary>How do I update the app?</summary><p>The Microsoft Store installs updates automatically. To check now, open Microsoft Store &gt; Library and select Get updates.</p></details></section>
+<details id="q-restore"><summary>How do I get Pro back on another PC or after reinstalling?</summary><p>Sign in to the Microsoft Store with the purchase account, then select Help &gt; Restore purchase.</p></details>
+<details id="q-refund"><summary>How do I get a refund?</summary><p>Request it at account.microsoft.com &gt; Order history.</p></details>
+<details id="q-offline"><summary>Does the app need the internet? Is my data sent anywhere?</summary><p>Only for Microsoft Store purchases and updates.</p></details>
+<details id="q-formats"><summary>Which file formats are supported?</summary><p>Open: Outlook PST and OST, MSG, winmail.dat, EML, EMLX, MBOX, vCard, iCalendar. Export: EML, MBOX, PDF, CSV, vCard, iCalendar.</p></details>
+<details id="q-update"><summary>How do I update the app?</summary><p>Microsoft Store &gt; Library &gt; Get updates.</p></details></section>
 <section id="trouble"><h2>Troubleshooting</h2>
-<details id="q-ost"><summary>An OST file won’t open.</summary><p>OST caches from Outlook 2013 and later use a format that isn’t supported yet, and Exchange-encrypted OST files can’t be read. In Outlook, export the mailbox to a PST file and open that.</p></details>
-<details id="q-fileOpen"><summary>A file won’t open.</summary><p>The file may be open in another app, damaged, or in an unsupported format. Close other apps that use it and try again. See the supported formats above.</p></details>
-<details id="q-save"><summary>The app can’t save or export.</summary><p>The folder may be read-only or the disk may be full. Choose another folder, such as Documents. If Controlled folder access is on in Windows Security, allow this app.</p></details>
-<details id="q-proLocked"><summary>I bought Pro, but features are still locked.</summary><p>Select Help &gt; Restore purchase. Make sure the Microsoft Store is signed in with the account used for the purchase. Right after buying, confirmation can take a few minutes.</p></details>
-<details id="q-reset"><summary>The app doesn’t start or stops responding.</summary><p>Close and reopen the app. If it continues, go to Settings &gt; Apps &gt; Installed apps, open the app’s Advanced options, and select Repair. Reset also clears app settings.</p></details></section>
+<details id="q-ost"><summary>An OST file won’t open.</summary><p>In Outlook, export the mailbox to a PST file and open that.</p></details>
+<details id="q-winmail"><summary>winmail.dat shows no files.</summary><p>Some winmail.dat files carry only the mail text, no attachments.</p></details>
+<details id="q-encrypted"><summary>A .msg says it is encrypted.</summary><p>S/MIME encrypted mails open only in Outlook with the recipient’s certificate.</p></details>
+<details id="q-fileOpen"><summary>A file won’t open.</summary><p>Close other apps that use it and try again; otherwise it’s damaged or unsupported.</p></details>
+<details id="q-save"><summary>The app can’t save or export.</summary><p>Choose another folder, such as Documents, or allow the app in Controlled folder access.</p></details>
+<details id="q-proLocked"><summary>I bought Pro, but features are still locked.</summary><p>Select Help &gt; Restore purchase, with the Microsoft Store signed in to the purchase account.</p></details>
+<details id="q-reset"><summary>The app doesn’t start or stops responding.</summary><p>Reopen the app, or use Settings &gt; Apps &gt; Installed apps &gt; Advanced options &gt; Repair.</p></details></section>
 <section id="contact" class="contact"><h2>Contact support</h2><p>Email hello@earntolink.com with the app name and version. In the app, Help &gt; Contact support adds this information automatically.</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BInboxvault%5D%20Support">Send email</a> <a href="privacy/">Privacy policy</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><span aria-current="true">English</span> · <a href="../../ko/inboxvault/" hreflang="ko">한국어</a> · <a href="../../ja/inboxvault/" hreflang="ja">日本語</a> · <a href="../../zh/inboxvault/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/inboxvault/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/inboxvault/" hreflang="de">Deutsch</a> · <a href="../../fr/inboxvault/" hreflang="fr">Français</a> · <a href="../../es/inboxvault/" hreflang="es">Español</a> · <a href="../../pt/inboxvault/" hreflang="pt-BR">Português</a> · <a href="../../it/inboxvault/" hreflang="it">Italiano</a></p>
+<p class="langs"><span aria-current="true">English</span> · <a href="../../ko/inboxvault/" hreflang="ko">한국어</a> · <a href="../../ja/inboxvault/" hreflang="ja">日本語</a> · <a href="../../zh/inboxvault/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/inboxvault/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/inboxvault/" hreflang="de">Deutsch</a> · <a href="../../fr/inboxvault/" hreflang="fr">Français</a> · <a href="../../es/inboxvault/" hreflang="es">Español</a> · <a href="../../pt/inboxvault/" hreflang="pt-BR">Português</a> · <a href="../../it/inboxvault/" hreflang="it">Italiano</a> · <a href="../../ru/inboxvault/" hreflang="ru">Русский</a> · <a href="../../pl/inboxvault/" hreflang="pl">Polski</a> · <a href="../../id/inboxvault/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/inboxvault/" hreflang="nl">Nederlands</a> · <a href="../../tr/inboxvault/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>

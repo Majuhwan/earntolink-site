@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Snaptack · Guida</title>
-<meta name="description" content="Snaptack · Guida">
+<title>Snaptack: Screenshot &amp; OCR · Guida</title>
+<meta name="description" content="Fai uno screenshot con un tasto e copiane il testo, annotalo con passaggi numerati o cattura un’intera pagina a scorrimento. Pro si acquista una sola volta.">
 <link rel="canonical" href="https://earntolink.com/help/it/snaptack/">
 <link rel="alternate" hreflang="en" href="https://earntolink.com/help/en/snaptack/">
 <link rel="alternate" hreflang="ko" href="https://earntolink.com/help/ko/snaptack/">
@@ -16,7 +16,85 @@
 <link rel="alternate" hreflang="es" href="https://earntolink.com/help/es/snaptack/">
 <link rel="alternate" hreflang="pt-BR" href="https://earntolink.com/help/pt/snaptack/">
 <link rel="alternate" hreflang="it" href="https://earntolink.com/help/it/snaptack/">
+<link rel="alternate" hreflang="ru" href="https://earntolink.com/help/ru/snaptack/">
+<link rel="alternate" hreflang="pl" href="https://earntolink.com/help/pl/snaptack/">
+<link rel="alternate" hreflang="id" href="https://earntolink.com/help/id/snaptack/">
+<link rel="alternate" hreflang="nl" href="https://earntolink.com/help/nl/snaptack/">
+<link rel="alternate" hreflang="tr" href="https://earntolink.com/help/tr/snaptack/">
+<link rel="alternate" hreflang="x-default" href="https://earntolink.com/help/snaptack/">
 <link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Snaptack",
+   "url": "https://earntolink.com/help/it/snaptack/",
+   "description": "Fai uno screenshot con un tasto e copiane il testo, annotalo con passaggi numerati o cattura un’intera pagina a scorrimento. Pro si acquista una sola volta.",
+   "operatingSystem": "Windows 10, Windows 11",
+   "applicationCategory": "BusinessApplication",
+   "inLanguage": "it",
+   "downloadUrl": "https://apps.microsoft.com/detail/9P2QV9T7WPTR?cid=help_snaptack",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "EarnToLink",
+    "url": "https://earntolink.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Come ripristino Pro su un altro PC o dopo la reinstallazione?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Accedi a Microsoft Store con l’account dell’acquisto, poi Guida > Ripristina acquisto."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Come ottengo un rimborso?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Richiedilo su account.microsoft.com > Cronologia ordini."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "L’app richiede Internet? I miei dati vengono inviati?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Solo per acquisti e aggiornamenti di Microsoft Store."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quali formati di file sono supportati?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Salva: PNG, JPG, WEBP, PDF. Importa: file immagine o Appunti."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Come aggiorno l’app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store > Raccolta > Ottieni aggiornamenti."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,40 +104,66 @@
 <main class="wrap">
 <p class="crumb"><a href="../">Tutte le app</a></p>
 <h1>Snaptack <span class="sub">Guida</span></h1>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9P2QV9T7WPTR">Scarica da Microsoft Store</a></p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9P2QV9T7WPTR?cid=help_snaptack"><picture><source srcset="../../badges/it-light.svg" media="(prefers-color-scheme: dark)"><img src="../../badges/it-dark.svg" alt="Scarica da Microsoft Store" width="161" height="44"></picture></a></p>
+<section id="guides"><h2>Guide</h2><ul class="plain"><li><a href="how-to-copy-text-from-screen/">Come copiare il testo da qualsiasi cosa sullo schermo</a></li><li><a href="how-to-find-screenshot-by-text/">Come trovare un vecchio screenshot dal testo che contiene</a></li><li><a href="how-to-take-scrolling-screenshot/">Come fare una cattura a scorrimento di una pagina web su Windows</a></li><li><a href="how-to-pick-color-from-screen/">Come prelevare un colore da qualsiasi punto dello schermo</a></li></ul></section>
 <nav class="toc"><a href="#how">Guide</a><a href="#features">Funzioni</a><a href="#faq">Domande frequenti</a><a href="#trouble">Risoluzione dei problemi</a><a href="#contact">Contatta l’assistenza</a></nav>
 <section id="how"><h2>Guide</h2>
 <article class="topic" id="capture"><h3>Acquisire uno screenshot</h3><ol>
-<li>Premi la scorciatoia di acquisizione o scegli area, finestra, finestra attiva o schermo intero.</li>
-<li>In modalità area, fai clic per agganciare una finestra, un pannello o un pulsante, oppure trascina. La lente aiuta a posizionare i bordi.</li>
+<li>Premi la scorciatoia di acquisizione o scegli una modalità.</li>
+<li>Fai clic su una finestra o un pulsante per agganciarlo, oppure trascina un’area.</li>
 </ol></article>
 <article class="topic" id="annotate"><h3>Annotare un’acquisizione</h3><ol>
-<li>Usa frecce, forme, evidenziatore, testo, passaggi numerati, sfocatura o riflettore. Annulla e ripeti sono illimitati.</li>
-<li>Copia, salva o trascina l’immagine in un’altra app.</li>
+<li>Scegli uno strumento nella barra e disegna sulla cattura.</li>
+<li>Copiala o trascinala in un’altra app.</li>
 </ol></article>
 <article class="topic" id="text"><h3>Copiare testo dallo schermo</h3><ol>
-<li>Seleziona Copia testo e trascina su un’area. Il riconoscimento di Windows legge offline, anche i codici QR. Gratis 10 volte al giorno.</li>
+<li>Seleziona Copia testo, poi trascina sull’area.</li>
+</ol></article>
+<article class="topic" id="tools"><h3>Strumenti schermo</h3><ol>
+<li>Seleziona Fissa sullo schermo e trascina un’area per tenerla in primo piano.</li>
+<li>Seleziona Preleva un colore e fai clic su un pixel per copiarne l’HEX.</li>
+<li>Seleziona Misura o Leggi codice QR, poi trascina sull’area.</li>
+</ol></article>
+<article class="topic" id="table"><h3>Copiare tabelle e testo</h3><ol>
+<li>Premi la scorciatoia Copia testo e trascina sul testo.</li>
+<li>Il testo in colonne viene copiato come tabella e si incolla in Excel in celle.</li>
+</ol></article>
+<article class="topic" id="history"><h3>Trovare una cattura dalle sue parole</h3><ol>
+<li>Apri la Libreria e scrivi nella casella di ricerca.</li>
+<li>Metti le parole tra virgolette per una frase esatta.</li>
+<li>Per conservare meno catture, disattiva Conserva la cronologia delle catture nelle Impostazioni.</li>
+</ol></article>
+<article class="topic" id="callout"><h3>Fumetti e sfondi</h3><ol>
+<li>Scegli lo strumento Fumetto (O), trascina un riquadro, poi la punta.</li>
+<li>Scegli uno stile di freccia o fumetto nel pannello.</li>
+<li>In Cornice ed esportazione scegli uno sfondo e un formato come 16:9.</li>
+</ol></article>
+<article class="topic" id="explorer"><h3>Modificare da Esplora file e dalla riga di comando</h3><ol>
+<li>In Esplora file fai clic destro su un’immagine e scegli Modifica con Snaptack.</li>
+<li>Nel terminale, snaptack ocr immagine.png stampa il testo di un’immagine.</li>
+<li>snaptack search parola elenca le catture corrispondenti.</li>
 </ol></article>
 </section>
-<section id="features"><h2>Funzioni</h2><ul><li>Cattura di area, finestra, schermo intero e a scorrimento, con lente e aggancio a finestre ed elementi (a scorrimento: Pro)</li><li>Frecce, testo, passi numerati, evidenziatore, sfocatura e pixel, riflettore e lente (preset di passaggi e stili: Pro)</li><li>Copia il testo di qualsiasi cosa sullo schermo con l’OCR offline di Windows; legge anche i QR (gratis: 10 al giorno)</li><li>Libreria ricercabile: riapri le catture annotate, trovale per testo, titolo o tag</li><li>Salva in PNG, JPG, WEBP o PDF, copia come immagine o file, trascina in qualsiasi app</li><li>Scorciatoie globali, area di notifica, più monitor e alta risoluzione — senza account, offline</li></ul></section>
+<section id="features"><h2>Funzioni</h2><ul><li>Cattura di area, finestra, schermo intero o monitor con il tasto Stamp</li><li>Avviso quando un’altra app ha preso il tasto Stamp, con la soluzione</li><li>Cattura a scorrimento di pagine lunghe</li><li>Copia del testo dallo schermo, tabelle con le colonne</li><li>Testo cinese, giapponese e coreano ripulito, righe mantenute o unite</li><li>Copia testo dall’immagine nel menu di Esplora file</li><li>Testo da un’intera cartella di immagini in TXT o un unico CSV</li><li>Registrazioni GIF fino a 20 secondi, tagliate prima del salvataggio</li><li>Colori giusti sugli schermi HDR</li><li>Lettura dei codici QR sullo schermo</li><li>Frecce, riquadri, passaggi numerati, testo, evidenziatore, sfocatura e faretto</li><li>Guida passo passo (PDF, HTML, Markdown) dalle tue catture</li><li>60 stili di frecce e fumetti e 50 sfondi</li><li>Ricerca delle catture dalle loro parole</li><li>Cattura fissata in primo piano, zoom e opacità</li><li>Salvataggio in PNG, JPG, WEBP o PDF con i tuoi nomi file</li></ul></section>
 <section id="faq"><h2>Domande frequenti</h2>
-<details id="q-pro"><summary>Che cos’è Pro?</summary><p>Pro è un componente aggiuntivo con acquisto una tantum su Microsoft Store, non un abbonamento. Funziona sui PC Windows con lo stesso account Microsoft.</p></details>
-<details id="q-restore"><summary>Come ripristino Pro su un altro PC o dopo la reinstallazione?</summary><p>Accedi a Microsoft Store con l’account dell’acquisto, quindi seleziona Guida &gt; Ripristina acquisto.</p></details>
-<details id="q-refund"><summary>Come ottengo un rimborso?</summary><p>Pagamenti e rimborsi sono gestiti da Microsoft. Vai su account.microsoft.com &gt; Cronologia ordini, seleziona l’ordine e richiedi il rimborso. Si applica la politica di rimborso di Microsoft.</p></details>
-<details id="q-offline"><summary>L’app richiede Internet? I miei dati vengono inviati?</summary><p>No. File e dati vengono elaborati solo su questo PC e non vengono mai caricati. Nessun account, pubblicità o tracciamento. Internet serve solo per acquisti e aggiornamenti di Microsoft Store.</p></details>
+<details id="q-restore"><summary>Come ripristino Pro su un altro PC o dopo la reinstallazione?</summary><p>Accedi a Microsoft Store con l’account dell’acquisto, poi Guida &gt; Ripristina acquisto.</p></details>
+<details id="q-refund"><summary>Come ottengo un rimborso?</summary><p>Richiedilo su account.microsoft.com &gt; Cronologia ordini.</p></details>
+<details id="q-offline"><summary>L’app richiede Internet? I miei dati vengono inviati?</summary><p>Solo per acquisti e aggiornamenti di Microsoft Store.</p></details>
 <details id="q-formats"><summary>Quali formati di file sono supportati?</summary><p>Salva: PNG, JPG, WEBP, PDF. Importa: file immagine o Appunti.</p></details>
-<details id="q-update"><summary>Come aggiorno l’app?</summary><p>Microsoft Store installa gli aggiornamenti automaticamente. Per controllare subito, apri Microsoft Store &gt; Raccolta e seleziona Ottieni aggiornamenti.</p></details></section>
+<details id="q-update"><summary>Come aggiorno l’app?</summary><p>Microsoft Store &gt; Raccolta &gt; Ottieni aggiornamenti.</p></details></section>
 <section id="trouble"><h2>Risoluzione dei problemi</h2>
-<details id="q-prtsc"><summary>Il tasto Stamp apre un altro strumento.</summary><p>In Impostazioni &gt; Accessibilità &gt; Tastiera, disattiva l’uso del tasto Stamp per l’acquisizione e attiva l’opzione in questa app.</p></details>
-<details id="q-black"><summary>Parte dell’acquisizione è nera.</summary><p>Alcune app, come i lettori video protetti, bloccano l’acquisizione. Quelle aree non si possono acquisire.</p></details>
-<details id="q-proLocked"><summary>Ho acquistato Pro, ma le funzioni sono ancora bloccate.</summary><p>Seleziona Guida &gt; Ripristina acquisto. Verifica che Microsoft Store sia connesso con l’account dell’acquisto. Subito dopo l’acquisto, la conferma può richiedere alcuni minuti.</p></details>
-<details id="q-language"><summary>Come cambio la lingua dell’app?</summary><p>L’app segue la lingua di visualizzazione di Windows. Cambiala in Impostazioni &gt; Data/ora e lingua &gt; Lingua e area geografica, quindi riavvia l’app.</p></details>
-<details id="q-reset"><summary>L’app non si avvia o non risponde.</summary><p>Chiudi e riapri l’app. Se il problema continua, vai in Impostazioni &gt; App &gt; App installate &gt; Opzioni avanzate dell’app e seleziona Ripristina. Reimposta cancella anche le impostazioni dell’app.</p></details></section>
+<details id="q-prtsc"><summary>Il tasto Stamp apre un altro strumento.</summary><p>Disattiva Impostazioni &gt; Accessibilità &gt; Tastiera &gt; Usa il tasto Stamp per aprire l’acquisizione schermo.</p></details>
+<details id="q-black"><summary>Parte dell’acquisizione è nera.</summary><p>Le app protette, come alcuni lettori video, bloccano l’acquisizione.</p></details>
+<details id="q-proLocked"><summary>Ho acquistato Pro, ma le funzioni sono ancora bloccate.</summary><p>Guida &gt; Ripristina acquisto, con Microsoft Store sull’account dell’acquisto.</p></details>
+<details id="q-language"><summary>Come cambio la lingua dell’app?</summary><p>L’app segue Windows: Impostazioni &gt; Data/ora e lingua &gt; Lingua e area geografica, poi riavvia l’app.</p></details>
+<details id="q-reset"><summary>L’app non si avvia o non risponde.</summary><p>Riapri l’app o usa Impostazioni &gt; App &gt; App installate &gt; Opzioni avanzate &gt; Ripristina.</p></details>
+<details id="q-scrollLimit"><summary>La cattura a scorrimento si ferma a 15.000 pixel.</summary><p>Acquisisci una pagina lunga in due parti.</p></details>
+<details id="q-pinClose"><summary>Come chiudo un’immagine fissata?</summary><p>Fai doppio clic o premi Esc.</p></details></section>
 <section id="contact" class="contact"><h2>Contatta l’assistenza</h2><p>Scrivi a hello@earntolink.com indicando nome e versione dell’app. Nell’app, Guida &gt; Contatta l’assistenza aggiunge queste informazioni automaticamente.</p><p><a class="btn" href="mailto:hello@earntolink.com?subject=%5BSnaptack%5D%20Support">Invia e-mail</a> <a href="privacy/">Informativa sulla privacy</a></p></section>
 
 </main>
 <footer class="foot"><div class="wrap">
-<p class="langs"><a href="../../en/snaptack/" hreflang="en">English</a> · <a href="../../ko/snaptack/" hreflang="ko">한국어</a> · <a href="../../ja/snaptack/" hreflang="ja">日本語</a> · <a href="../../zh/snaptack/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/snaptack/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/snaptack/" hreflang="de">Deutsch</a> · <a href="../../fr/snaptack/" hreflang="fr">Français</a> · <a href="../../es/snaptack/" hreflang="es">Español</a> · <a href="../../pt/snaptack/" hreflang="pt-BR">Português</a> · <span aria-current="true">Italiano</span></p>
+<p class="langs"><a href="../../en/snaptack/" hreflang="en">English</a> · <a href="../../ko/snaptack/" hreflang="ko">한국어</a> · <a href="../../ja/snaptack/" hreflang="ja">日本語</a> · <a href="../../zh/snaptack/" hreflang="zh-Hans">简体中文</a> · <a href="../../zh-Hant/snaptack/" hreflang="zh-Hant">繁體中文</a> · <a href="../../de/snaptack/" hreflang="de">Deutsch</a> · <a href="../../fr/snaptack/" hreflang="fr">Français</a> · <a href="../../es/snaptack/" hreflang="es">Español</a> · <a href="../../pt/snaptack/" hreflang="pt-BR">Português</a> · <span aria-current="true">Italiano</span> · <a href="../../ru/snaptack/" hreflang="ru">Русский</a> · <a href="../../pl/snaptack/" hreflang="pl">Polski</a> · <a href="../../id/snaptack/" hreflang="id">Bahasa Indonesia</a> · <a href="../../nl/snaptack/" hreflang="nl">Nederlands</a> · <a href="../../tr/snaptack/" hreflang="tr">Türkçe</a></p>
 <p>© 2026 EarnToLink · <a href="mailto:hello@earntolink.com?subject=Support">hello@earntolink.com</a></p>
 </div></footer>
 </body>
